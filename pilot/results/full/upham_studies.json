@@ -1,0 +1,820 @@
+[
+ {
+  "order": "PRIMATES",
+  "taxa": 208,
+  "split_taxa": 198,
+  "split_genes": 92,
+  "studies": 21,
+  "labels": {
+   "gene+accession": 2049,
+   "RefSeq backbone": 272,
+   "unlabelled": 3
+  },
+  "refine_hybrid": {
+   "used": true,
+   "studies": 20,
+   "core_sizes": [
+    82,
+    4,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 94,
+   "guide_only": 10,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9122,
+   "resolved_compatible": 0.9317,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 20,
+   "core_sizes": [
+    82,
+    4,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 94,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9077,
+   "resolved_compatible": 0.9179,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   27,
+   15,
+   11,
+   7,
+   6,
+   4,
+   4,
+   3,
+   2,
+   2
+  ],
+  "own": {
+   "cast_locus": {
+    "taxa": 208,
+    "families": [
+     13,
+     15
+    ],
+    "genera": [
+     36,
+     45
+    ]
+   },
+   "astral_locus": {
+    "taxa": 208,
+    "families": [
+     11,
+     15
+    ],
+    "genera": [
+     35,
+     45
+    ]
+   },
+   "refined_hybrid": {
+    "taxa": 208,
+    "families": [
+     8,
+     15
+    ],
+    "genera": [
+     30,
+     45
+    ]
+   },
+   "cast_split": {
+    "taxa": 198,
+    "families": [
+     8,
+     15
+    ],
+    "genera": [
+     24,
+     44
+    ]
+   },
+   "refined_split": {
+    "taxa": 198,
+    "families": [
+     5,
+     15
+    ],
+    "genera": [
+     23,
+     44
+    ]
+   },
+   "astral_split": {
+    "taxa": 198,
+    "families": [
+     5,
+     15
+    ],
+    "genera": [
+     22,
+     44
+    ]
+   }
+  },
+  "common": {
+   "cast_locus": {
+    "families": 14,
+    "genera": 36
+   },
+   "astral_locus": {
+    "families": 12,
+    "genera": 35
+   },
+   "refined_hybrid": {
+    "families": 9,
+    "genera": 30
+   },
+   "cast_split": {
+    "families": 8,
+    "genera": 24
+   },
+   "refined_split": {
+    "families": 5,
+    "genera": 23
+   },
+   "astral_split": {
+    "families": 5,
+    "genera": 22
+   }
+  },
+  "groups": {
+   "own_families": 15,
+   "own_genera": 45,
+   "common_families": 15,
+   "common_genera": 44
+  },
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.2732,
+   "split": 0.2359
+  }
+ },
+ {
+  "order": "CARNIVORA",
+  "taxa": 204,
+  "split_taxa": 200,
+  "split_genes": 125,
+  "studies": 24,
+  "labels": {
+   "gene+accession": 1484,
+   "RefSeq backbone": 137,
+   "unlabelled": 4
+  },
+  "refine_hybrid": {
+   "used": true,
+   "studies": 23,
+   "core_sizes": [
+    20,
+    18,
+    17,
+    9,
+    7,
+    5,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 114,
+   "guide_only": 4,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9453,
+   "resolved_compatible": 0.9552,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 23,
+   "core_sizes": [
+    20,
+    18,
+    17,
+    9,
+    7,
+    5,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 114,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9086,
+   "resolved_compatible": 0.9239,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   23,
+   18,
+   12,
+   9,
+   9,
+   6,
+   6,
+   6,
+   5,
+   5
+  ],
+  "own": {
+   "cast_locus": {
+    "taxa": 204,
+    "families": [
+     13,
+     13
+    ],
+    "genera": [
+     19,
+     37
+    ]
+   },
+   "astral_locus": {
+    "taxa": 204,
+    "families": [
+     13,
+     13
+    ],
+    "genera": [
+     18,
+     37
+    ]
+   },
+   "refined_hybrid": {
+    "taxa": 204,
+    "families": [
+     10,
+     13
+    ],
+    "genera": [
+     16,
+     37
+    ]
+   },
+   "cast_split": {
+    "taxa": 200,
+    "families": [
+     6,
+     13
+    ],
+    "genera": [
+     9,
+     36
+    ]
+   },
+   "refined_split": {
+    "taxa": 200,
+    "families": [
+     6,
+     13
+    ],
+    "genera": [
+     9,
+     36
+    ]
+   },
+   "astral_split": {
+    "taxa": 200,
+    "families": [
+     2,
+     13
+    ],
+    "genera": [
+     7,
+     36
+    ]
+   }
+  },
+  "common": {
+   "cast_locus": {
+    "families": 13,
+    "genera": 18
+   },
+   "astral_locus": {
+    "families": 13,
+    "genera": 17
+   },
+   "refined_hybrid": {
+    "families": 10,
+    "genera": 15
+   },
+   "cast_split": {
+    "families": 6,
+    "genera": 9
+   },
+   "refined_split": {
+    "families": 6,
+    "genera": 9
+   },
+   "astral_split": {
+    "families": 2,
+    "genera": 7
+   }
+  },
+  "groups": {
+   "own_families": 13,
+   "own_genera": 37,
+   "common_families": 13,
+   "common_genera": 36
+  },
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.2388,
+   "split": 0.2284
+  }
+ },
+ {
+  "order": "CETARTIODACTYLA",
+  "taxa": 101,
+  "split_taxa": 94,
+  "split_genes": 90,
+  "studies": 19,
+  "labels": {
+   "gene+accession": 726,
+   "RefSeq backbone": 337,
+   "unlabelled": 5
+  },
+  "refine_hybrid": {
+   "used": true,
+   "studies": 18,
+   "core_sizes": [
+    6,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 62,
+   "guide_only": 7,
+   "unplaced_by_astral": 2,
+   "resolved_gtm": 0.8571,
+   "resolved_compatible": 0.9592,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 18,
+   "core_sizes": [
+    6,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 62,
+   "guide_only": 0,
+   "unplaced_by_astral": 2,
+   "resolved_gtm": 0.9011,
+   "resolved_compatible": 0.978,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   27,
+   27,
+   12,
+   5,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "own": {
+   "cast_locus": {
+    "taxa": 101,
+    "families": [
+     15,
+     16
+    ],
+    "genera": [
+     7,
+     17
+    ]
+   },
+   "astral_locus": {
+    "taxa": 101,
+    "families": [
+     15,
+     16
+    ],
+    "genera": [
+     7,
+     17
+    ]
+   },
+   "refined_hybrid": {
+    "taxa": 101,
+    "families": [
+     14,
+     16
+    ],
+    "genera": [
+     6,
+     17
+    ]
+   },
+   "cast_split": {
+    "taxa": 94,
+    "families": [
+     0,
+     15
+    ],
+    "genera": [
+     0,
+     17
+    ]
+   },
+   "refined_split": {
+    "taxa": 94,
+    "families": [
+     0,
+     15
+    ],
+    "genera": [
+     0,
+     17
+    ]
+   },
+   "astral_split": {
+    "taxa": 94,
+    "families": [
+     0,
+     15
+    ],
+    "genera": [
+     1,
+     17
+    ]
+   }
+  },
+  "common": {
+   "cast_locus": {
+    "families": 14,
+    "genera": 7
+   },
+   "astral_locus": {
+    "families": 14,
+    "genera": 7
+   },
+   "refined_hybrid": {
+    "families": 13,
+    "genera": 6
+   },
+   "cast_split": {
+    "families": 0,
+    "genera": 0
+   },
+   "refined_split": {
+    "families": 0,
+    "genera": 0
+   },
+   "astral_split": {
+    "families": 0,
+    "genera": 1
+   }
+  },
+  "groups": {
+   "own_families": 16,
+   "own_genera": 17,
+   "common_families": 15,
+   "common_genera": 17
+  },
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.0816,
+   "split": 0.044
+  }
+ },
+ {
+  "order": "CHIROPTERA",
+  "taxa": 513,
+  "split_taxa": 502,
+  "split_genes": 134,
+  "studies": 45,
+  "labels": {
+   "gene+accession": 1939,
+   "RefSeq backbone": 140,
+   "unlabelled": 7
+  },
+  "refine_hybrid": {
+   "used": true,
+   "studies": 44,
+   "core_sizes": [
+    44,
+    27,
+    27,
+    24,
+    21,
+    17,
+    16,
+    13,
+    12,
+    10,
+    9,
+    9,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 179,
+   "guide_only": 11,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8176,
+   "resolved_compatible": 0.8353,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 44,
+   "core_sizes": [
+    44,
+    27,
+    27,
+    24,
+    21,
+    17,
+    16,
+    13,
+    12,
+    10,
+    9,
+    9,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    7,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 179,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8577,
+   "resolved_compatible": 0.8657,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   26,
+   15,
+   13,
+   9,
+   5,
+   5,
+   4,
+   4,
+   4,
+   3
+  ],
+  "own": {
+   "cast_locus": {
+    "taxa": 513,
+    "families": [
+     11,
+     14
+    ],
+    "genera": [
+     47,
+     84
+    ]
+   },
+   "astral_locus": {
+    "taxa": 513,
+    "families": [
+     11,
+     14
+    ],
+    "genera": [
+     50,
+     84
+    ]
+   },
+   "refined_hybrid": {
+    "taxa": 513,
+    "families": [
+     8,
+     14
+    ],
+    "genera": [
+     38,
+     84
+    ]
+   },
+   "cast_split": {
+    "taxa": 502,
+    "families": [
+     1,
+     14
+    ],
+    "genera": [
+     18,
+     82
+    ]
+   },
+   "refined_split": {
+    "taxa": 502,
+    "families": [
+     1,
+     14
+    ],
+    "genera": [
+     17,
+     82
+    ]
+   },
+   "astral_split": {
+    "taxa": 502,
+    "families": [
+     2,
+     14
+    ],
+    "genera": [
+     17,
+     82
+    ]
+   }
+  },
+  "common": {
+   "cast_locus": {
+    "families": 11,
+    "genera": 45
+   },
+   "astral_locus": {
+    "families": 11,
+    "genera": 48
+   },
+   "refined_hybrid": {
+    "families": 8,
+    "genera": 36
+   },
+   "cast_split": {
+    "families": 1,
+    "genera": 18
+   },
+   "refined_split": {
+    "families": 1,
+    "genera": 17
+   },
+   "astral_split": {
+    "families": 2,
+    "genera": 17
+   }
+  },
+  "groups": {
+   "own_families": 14,
+   "own_genera": 84,
+   "common_families": 14,
+   "common_genera": 82
+  },
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.5098,
+   "split": 0.3447
+  }
+ }
+]

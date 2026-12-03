@@ -1,0 +1,729 @@
+{
+ "order": "Pleuronectiformes",
+ "taxa_in_order": 780,
+ "taxa_in_supermatrix": 220,
+ "taxa_used": 112,
+ "loci": {
+  "ficd": 17,
+  "hoxc6a": 13,
+  "kiaa1239": 28,
+  "myh6": 41,
+  "panx2": 29,
+  "plagl2": 10,
+  "ptr": 19,
+  "rag1": 29,
+  "rag2": 34,
+  "rhodopsin": 51,
+  "svep1": 10,
+  "zic1": 11
+ },
+ "loci_per_taxon": {
+  "median": 2.0,
+  "one_locus": 44
+ },
+ "missing_frac": 0.508,
+ "fasttree_secs": 4,
+ "taxa_in_reference": 112,
+ "tri_fallback_pairs": 0,
+ "cast_pick": "sp",
+ "asteroid_score": {
+  "sp": -311.194,
+  "cal": -311.382,
+  "asteroid": -311.605
+ },
+ "secs": {
+  "njs": 0.1,
+  "bionjs": 0.08,
+  "mvrs": 0.12,
+  "astrid2": 0.51,
+  "astrid2p": 0.53,
+  "astrid2cal": 0.49,
+  "astral": 4.99,
+  "asteroid": 0.78,
+  "astral4": 1.07,
+  "tri": 0.6,
+  "astrid_sp": 0.59,
+  "cast_sp": 0.06,
+  "astrid_cal": 0.62,
+  "cast_cal": 0.06
+ },
+ "groups": {
+  "families": 12,
+  "genera": 28
+ },
+ "family_monophyly": {
+  "njs": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Rhombosoleidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "bionjs": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Rhombosoleidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "mvrs": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Rhombosoleidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astrid2": {
+   "monophyletic": 0,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Poecilopsettidae",
+    "Psettodidae",
+    "Rhombosoleidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astrid2p": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astrid2cal": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astral": {
+   "monophyletic": 1,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Poecilopsettidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "asteroid": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astral4": {
+   "monophyletic": 1,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Rhombosoleidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "tri": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astrid_sp": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "cast_sp": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "astrid_cal": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "cast_cal": {
+   "monophyletic": 2,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Bothidae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  },
+  "cast": {
+   "monophyletic": 3,
+   "families": 12,
+   "not": [
+    "Achiridae",
+    "Citharidae",
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Psettodidae",
+    "Samaridae",
+    "Scophthalmidae",
+    "Soleidae"
+   ]
+  }
+ },
+ "genus_monophyly": {
+  "njs": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "bionjs": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "mvrs": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "astrid2": {
+   "monophyletic": 1,
+   "families": 28,
+   "not": [
+    "Arnoglossus",
+    "Aseraggodes",
+    "Atheresthes",
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Lepidorhombus",
+    "Limanda",
+    "Microchirus",
+    "Microstomus",
+    "Paralichthys",
+    "Pegusa",
+    "Platichthys",
+    "Pleuronectes",
+    "Poecilopsetta",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus",
+    "Verasper"
+   ]
+  },
+  "astrid2p": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "astrid2cal": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "astral": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Poecilopsetta",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea"
+   ]
+  },
+  "asteroid": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Arnoglossus",
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Pleuronichthys",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "astral4": {
+   "monophyletic": 11,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "tri": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Arnoglossus",
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea"
+   ]
+  },
+  "astrid_sp": {
+   "monophyletic": 9,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "cast_sp": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "astrid_cal": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "cast_cal": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Hippoglossoides",
+    "Hippoglossus",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  },
+  "cast": {
+   "monophyletic": 10,
+   "families": 28,
+   "not": [
+    "Bothus",
+    "Citharichthys",
+    "Cynoglossus",
+    "Glyptocephalus",
+    "Gymnachirus",
+    "Hippoglossoides",
+    "Lepidopsetta",
+    "Limanda",
+    "Microstomus",
+    "Paralichthys",
+    "Platichthys",
+    "Pleuronectes",
+    "Psettodes",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus",
+    "Solea",
+    "Symphurus"
+   ]
+  }
+ },
+ "reference": {
+  "family": {
+   "monophyletic": 7,
+   "families": 12,
+   "not": [
+    "Cynoglossidae",
+    "Paralichthyidae",
+    "Pleuronectidae",
+    "Samaridae",
+    "Soleidae"
+   ]
+  },
+  "genus": {
+   "monophyletic": 22,
+   "families": 28,
+   "not": [
+    "Citharichthys",
+    "Limanda",
+    "Microstomus",
+    "Pseudorhombus",
+    "Samariscus",
+    "Scophthalmus"
+   ]
+  }
+ },
+ "nrf_to_reference": {
+  "njs": 0.642,
+  "bionjs": 0.697,
+  "mvrs": 0.651,
+  "astrid2": 0.991,
+  "astrid2p": 0.67,
+  "astrid2cal": 0.651,
+  "astral": 0.697,
+  "asteroid": 0.633,
+  "astral4": 0.679,
+  "tri": 0.661,
+  "astrid_sp": 0.661,
+  "cast_sp": 0.624,
+  "astrid_cal": 0.688,
+  "cast_cal": 0.642,
+  "cast": 0.624
+ },
+ "nrf_to_astral": {
+  "njs": 0.514,
+  "bionjs": 0.56,
+  "mvrs": 0.541,
+  "astrid2": 0.991,
+  "astrid2p": 0.477,
+  "astrid2cal": 0.477,
+  "asteroid": 0.495,
+  "astral4": 0.56,
+  "tri": 0.45,
+  "astrid_sp": 0.459,
+  "cast_sp": 0.477,
+  "astrid_cal": 0.468,
+  "cast_cal": 0.468,
+  "cast": 0.477
+ }
+}

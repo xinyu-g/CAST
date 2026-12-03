@@ -1,0 +1,114 @@
+{
+ "run": "n500_4_est_c4",
+ "ils": "n500",
+ "rep": 4,
+ "cond": "c4",
+ "ntaxa": 501,
+ "ngenes": 1000,
+ "groups": [
+  217,
+  53,
+  155,
+  76
+ ],
+ "genes_used": 1000,
+ "missing_frac": 0.6757,
+ "secs": {
+  "prep": 191.43,
+  "matrix": 6.16,
+  "cast": 263.01,
+  "refine": 124.67,
+  "astral": 288.27,
+  "astral4": 2051.66,
+  "asteroid": 4931.19
+ },
+ "fail": {},
+ "score": {
+  "cast": {
+   "nRF": 0.0361,
+   "nFN": 0.0361,
+   "nFP": 0.0361,
+   "resolved": 1.0
+  },
+  "cast_sp": {
+   "nRF": 0.0482,
+   "nFN": 0.0482,
+   "nFP": 0.0482,
+   "resolved": 1.0
+  },
+  "cast_cal": {
+   "nRF": 0.0361,
+   "nFN": 0.0361,
+   "nFP": 0.0361,
+   "resolved": 1.0
+  },
+  "astrid_sp": {
+   "nRF": 0.1205,
+   "nFN": 0.1205,
+   "nFP": 0.1205,
+   "resolved": 1.0
+  },
+  "astrid_cal": {
+   "nRF": 0.0663,
+   "nFN": 0.0663,
+   "nFP": 0.0663,
+   "resolved": 1.0
+  },
+  "refine": {
+   "nRF": 0.0422,
+   "nFN": 0.0422,
+   "nFP": 0.0422,
+   "resolved": 1.0
+  },
+  "astral": {
+   "nRF": 0.0542,
+   "nFN": 0.0542,
+   "nFP": 0.0542,
+   "resolved": 1.0
+  },
+  "astral4": {
+   "nRF": 0.1024,
+   "nFN": 0.1024,
+   "nFP": 0.1024,
+   "resolved": 1.0
+  },
+  "asteroid": {
+   "nRF": 0.3795,
+   "nFN": 0.3795,
+   "nFP": 0.3795,
+   "resolved": 1.0
+  }
+ },
+ "cast": {
+  "secs": {
+   "fill_cal": 4.04,
+   "fill_sp": 1.72,
+   "fastme_cal": 4.99,
+   "asteroid_cal": 118.23,
+   "fastme_sp": 7.35,
+   "asteroid_sp": 119.24
+  },
+  "score": {
+   "cal": -106605.0,
+   "sp": -106614.0
+  },
+  "pick": "cal"
+ },
+ "refine": {
+  "used": true,
+  "studies": 4,
+  "core_sizes": [
+   217,
+   151,
+   74,
+   51
+  ],
+  "shared": 8,
+  "guide_only": 0,
+  "unplaced_by_astral": 0,
+  "resolved_gtm": 0.998,
+  "resolved_compatible": 1.0,
+  "resolved_final": 1.0
+ },
+ "done": true
+}

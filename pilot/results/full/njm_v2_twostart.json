@@ -1,0 +1,7002 @@
+[
+ {
+  "run": "10M_10_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.307
+  },
+  "asteroid_score": {
+   "cast": -8897.05,
+   "cast_sp": -8897.05
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1224,
+    "nQD": 0.1776,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0408,
+    "nQD": 0.0312,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0408,
+    "nQD": 0.0312,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -8.231
+  },
+  "asteroid_score": {
+   "cast": -4449.0,
+   "cast_sp": -4438.63
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1939,
+    "nQD": 0.1772,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0816,
+    "nQD": 0.0786,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0816,
+    "nQD": 0.0786,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -6.208
+  },
+  "asteroid_score": {
+   "cast": -2634.8,
+   "cast_sp": -2646.03
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3878,
+    "nQD": 0.216,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.1896,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.1207,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -24083.5,
+   "cast_sp": -24083.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0204,
+    "nQD": 0.0249,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0249,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0249,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -11957.0,
+   "cast_sp": -11957.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0408,
+    "nQD": 0.0258,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0408,
+    "nQD": 0.025,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0408,
+    "nQD": 0.025,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.398
+  },
+  "asteroid_score": {
+   "cast": -7528.0,
+   "cast_sp": -7528.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1327,
+    "nQD": 0.081,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -8.27
+  },
+  "asteroid_score": {
+   "cast": -3953.44,
+   "cast_sp": -3953.44
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.2264,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.1996,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.102,
+    "nQD": 0.2033,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -7.978
+  },
+  "asteroid_score": {
+   "cast": -2421.88,
+   "cast_sp": -2421.88
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.1424,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0816,
+    "nQD": 0.0803,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1224,
+    "nQD": 0.0942,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20248.5,
+   "cast_sp": -20248.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -10315.4,
+   "cast_sp": -10315.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0245,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.319
+  },
+  "asteroid_score": {
+   "cast": -8847.94,
+   "cast_sp": -8847.94
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1531,
+    "nQD": 0.1912,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1429,
+    "nQD": 0.1426,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0459,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.302
+  },
+  "asteroid_score": {
+   "cast": -4493.24,
+   "cast_sp": -4493.24
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1939,
+    "nQD": 0.3437,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.2517,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.2913,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.317
+  },
+  "asteroid_score": {
+   "cast": -2619.72,
+   "cast_sp": -2619.72
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.2073,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.1594,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.3783,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -25294.1,
+   "cast_sp": -25294.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0708,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0708,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0708,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -12032.1,
+   "cast_sp": -12032.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0459,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0069,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0069,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.706
+  },
+  "asteroid_score": {
+   "cast": -7502.56,
+   "cast_sp": -7502.56
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2449,
+    "nQD": 0.1341,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0014,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0014,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.922
+  },
+  "asteroid_score": {
+   "cast": -3981.69,
+   "cast_sp": -3985.56
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.2717,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1122,
+    "nQD": 0.2432,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1122,
+    "nQD": 0.0821,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.732
+  },
+  "asteroid_score": {
+   "cast": -2408.88,
+   "cast_sp": -2408.88
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2551,
+    "nQD": 0.2656,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1837,
+    "nQD": 0.2082,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.3806,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20280.0,
+   "cast_sp": -20280.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -9874.12,
+   "cast_sp": -9874.12
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0002,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0002,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.14
+  },
+  "asteroid_score": {
+   "cast": -8805.81,
+   "cast_sp": -8786.82
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.0612,
+    "nQD": 0.0661,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0665,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0665,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -8.325
+  },
+  "asteroid_score": {
+   "cast": -4486.82,
+   "cast_sp": -4486.82
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1429,
+    "nQD": 0.084,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0612,
+    "nQD": 0.0115,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0673,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.471
+  },
+  "asteroid_score": {
+   "cast": -2621.83,
+   "cast_sp": -2621.83
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3878,
+    "nQD": 0.1321,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.0457,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3265,
+    "nQD": 0.1952,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -25168.3,
+   "cast_sp": -25168.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.051,
+    "nQD": 0.0095,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.051,
+    "nQD": 0.0095,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0095,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -10059.4,
+   "cast_sp": -10059.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1939,
+    "nQD": 0.0254,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1224,
+    "nQD": 0.015,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1224,
+    "nQD": 0.015,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.688
+  },
+  "asteroid_score": {
+   "cast": -7572.06,
+   "cast_sp": -7572.06
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.2845,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.051,
+    "nQD": 0.0113,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0113,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -11.945
+  },
+  "asteroid_score": {
+   "cast": -4014.09,
+   "cast_sp": -4014.09
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2143,
+    "nQD": 0.2094,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0277,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0277,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -7.72
+  },
+  "asteroid_score": {
+   "cast": -2427.88,
+   "cast_sp": -2431.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2245,
+    "nQD": 0.0833,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.0437,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0751,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20446.7,
+   "cast_sp": -20446.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8353.88,
+   "cast_sp": -8353.88
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0005,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.215
+  },
+  "asteroid_score": {
+   "cast": -8938.58,
+   "cast_sp": -8938.58
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1122,
+    "nQD": 0.1411,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0003,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0003,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.207
+  },
+  "asteroid_score": {
+   "cast": -4407.85,
+   "cast_sp": -4407.38
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.1031,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.1005,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.1005,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.483
+  },
+  "asteroid_score": {
+   "cast": -2613.47,
+   "cast_sp": -2613.47
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.1374,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1735,
+    "nQD": 0.1537,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2449,
+    "nQD": 0.293,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -24217.5,
+   "cast_sp": -24217.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0408,
+    "nQD": 0.0004,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0408,
+    "nQD": 0.0004,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0408,
+    "nQD": 0.0004,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -12426.7,
+   "cast_sp": -12426.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.051,
+    "nQD": 0.0008,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0408,
+    "nQD": 0.0005,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0408,
+    "nQD": 0.0005,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.467
+  },
+  "asteroid_score": {
+   "cast": -7516.75,
+   "cast_sp": -7516.75
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.0967,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0002,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0002,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.272
+  },
+  "asteroid_score": {
+   "cast": -3985.06,
+   "cast_sp": -3983.62
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1939,
+    "nQD": 0.1752,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1429,
+    "nQD": 0.1586,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1429,
+    "nQD": 0.1586,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.818
+  },
+  "asteroid_score": {
+   "cast": -2455.69,
+   "cast_sp": -2460.41
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3776,
+    "nQD": 0.2055,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.1256,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2959,
+    "nQD": 0.2274,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20303.6,
+   "cast_sp": -20303.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -10395.3,
+   "cast_sp": -10395.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0001,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.691
+  },
+  "asteroid_score": {
+   "cast": -9621.56,
+   "cast_sp": -9621.56
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2449,
+    "nQD": 0.239,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1429,
+    "nQD": 0.0288,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1429,
+    "nQD": 0.0288,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.767
+  },
+  "asteroid_score": {
+   "cast": -4724.69,
+   "cast_sp": -4733.52
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4592,
+    "nQD": 0.3052,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3571,
+    "nQD": 0.3216,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.3286,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.097
+  },
+  "asteroid_score": {
+   "cast": -2745.46,
+   "cast_sp": -2748.57
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2755,
+    "nQD": 0.1852,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.0535,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.2221,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -26717.4,
+   "cast_sp": -26717.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0918,
+    "nQD": 0.0241,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.0241,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0241,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -10784.2,
+   "cast_sp": -10784.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.03,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1224,
+    "nQD": 0.0247,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1224,
+    "nQD": 0.0247,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.561
+  },
+  "asteroid_score": {
+   "cast": -7625.55,
+   "cast_sp": -7609.92
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.198,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.051,
+    "nQD": 0.0234,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0234,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.377
+  },
+  "asteroid_score": {
+   "cast": -4054.69,
+   "cast_sp": -4063.06
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2857,
+    "nQD": 0.2316,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1837,
+    "nQD": 0.1585,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.2214,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -6.54
+  },
+  "asteroid_score": {
+   "cast": -2435.2,
+   "cast_sp": -2423.89
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1188,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2143,
+    "nQD": 0.0891,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2143,
+    "nQD": 0.0891,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20591.6,
+   "cast_sp": -20591.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0065,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0065,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0065,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8770.17,
+   "cast_sp": -8770.17
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0306,
+    "nQD": 0.0016,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0065,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0065,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.311
+  },
+  "asteroid_score": {
+   "cast": -9577.83,
+   "cast_sp": -9595.34
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3776,
+    "nQD": 0.2116,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3776,
+    "nQD": 0.3338,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2959,
+    "nQD": 0.287,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -10.832
+  },
+  "asteroid_score": {
+   "cast": -4729.01,
+   "cast_sp": -4728.63
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4082,
+    "nQD": 0.2012,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.1572,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2347,
+    "nQD": 0.1572,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.756
+  },
+  "asteroid_score": {
+   "cast": -2823.48,
+   "cast_sp": -2821.21
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4082,
+    "nQD": 0.1819,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2449,
+    "nQD": 0.1501,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2449,
+    "nQD": 0.1501,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -27546.7,
+   "cast_sp": -27546.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2245,
+    "nQD": 0.1323,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.1323,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2245,
+    "nQD": 0.1323,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -10985.3,
+   "cast_sp": -10985.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1623,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2857,
+    "nQD": 0.1576,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.1576,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.821
+  },
+  "asteroid_score": {
+   "cast": -7533.75,
+   "cast_sp": -7533.75
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1939,
+    "nQD": 0.2889,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.022,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.022,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -16.351
+  },
+  "asteroid_score": {
+   "cast": -3990.62,
+   "cast_sp": -3990.62
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0918,
+    "nQD": 0.0425,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0612,
+    "nQD": 0.0599,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.162,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.514
+  },
+  "asteroid_score": {
+   "cast": -2447.19,
+   "cast_sp": -2458.53
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.1705,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.0997,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.1285,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20324.3,
+   "cast_sp": -20324.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8289.08,
+   "cast_sp": -8289.08
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0306,
+    "nQD": 0.0004,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.23
+  },
+  "asteroid_score": {
+   "cast": -9142.35,
+   "cast_sp": -9106.85
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.0918,
+    "nQD": 0.0227,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0013,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0013,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.648
+  },
+  "asteroid_score": {
+   "cast": -4446.64,
+   "cast_sp": -4457.39
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2449,
+    "nQD": 0.264,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.1809,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0993,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.271
+  },
+  "asteroid_score": {
+   "cast": -2654.66,
+   "cast_sp": -2652.35
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3061,
+    "nQD": 0.2006,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1122,
+    "nQD": 0.0625,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1122,
+    "nQD": 0.0625,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -25034.9,
+   "cast_sp": -25034.9
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -11403.6,
+   "cast_sp": -11403.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0612,
+    "nQD": 0.0015,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0005,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0005,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.777
+  },
+  "asteroid_score": {
+   "cast": -7504.66,
+   "cast_sp": -7504.66
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.1772,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0408,
+    "nQD": 0.009,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.007,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -6.5
+  },
+  "asteroid_score": {
+   "cast": -3965.08,
+   "cast_sp": -3948.23
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1327,
+    "nQD": 0.1792,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.1192,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.1192,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.689
+  },
+  "asteroid_score": {
+   "cast": -2431.94,
+   "cast_sp": -2428.19
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.2061,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.082,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.082,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20206.8,
+   "cast_sp": -20206.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8989.3,
+   "cast_sp": -8989.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.849
+  },
+  "asteroid_score": {
+   "cast": -9556.65,
+   "cast_sp": -9555.34
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.2245,
+    "nQD": 0.2111,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.0689,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0689,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.094
+  },
+  "asteroid_score": {
+   "cast": -4745.46,
+   "cast_sp": -4754.03
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.2121,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.2701,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2245,
+    "nQD": 0.3085,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.395
+  },
+  "asteroid_score": {
+   "cast": -2767.39,
+   "cast_sp": -2767.39
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2959,
+    "nQD": 0.1049,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0893,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2143,
+    "nQD": 0.1156,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -27251.4,
+   "cast_sp": -27251.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0918,
+    "nQD": 0.0653,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.0653,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0653,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -11177.0,
+   "cast_sp": -11177.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.0661,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0661,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0661,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.28
+  },
+  "asteroid_score": {
+   "cast": -7463.22,
+   "cast_sp": -7463.22
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.102,
+    "nQD": 0.1681,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0008,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0008,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -8.934
+  },
+  "asteroid_score": {
+   "cast": -3989.88,
+   "cast_sp": -3987.38
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.1702,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0074,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0074,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.742
+  },
+  "asteroid_score": {
+   "cast": -2407.25,
+   "cast_sp": -2407.25
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2551,
+    "nQD": 0.1523,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1122,
+    "nQD": 0.0963,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0816,
+    "nQD": 0.1312,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20241.0,
+   "cast_sp": -20241.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0003,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0003,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0003,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8277.06,
+   "cast_sp": -8277.06
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0204,
+    "nQD": 0.0003,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0204,
+    "nQD": 0.0003,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0204,
+    "nQD": 0.0003,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.207
+  },
+  "asteroid_score": {
+   "cast": -9428.88,
+   "cast_sp": -9436.11
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.2333,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.1316,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.1417,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -11.724
+  },
+  "asteroid_score": {
+   "cast": -4761.18,
+   "cast_sp": -4761.18
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1682,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.2594,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.2265,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.222
+  },
+  "asteroid_score": {
+   "cast": -2748.07,
+   "cast_sp": -2748.07
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.2172,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.1731,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.3274,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -27018.6,
+   "cast_sp": -27018.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.1453,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1735,
+    "nQD": 0.1453,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.1453,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -11708.7,
+   "cast_sp": -11708.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.153,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.1486,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2245,
+    "nQD": 0.1486,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.571
+  },
+  "asteroid_score": {
+   "cast": -7493.77,
+   "cast_sp": -7493.77
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.2766,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -17.944
+  },
+  "asteroid_score": {
+   "cast": -3999.56,
+   "cast_sp": -3988.88
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.1429,
+    "nQD": 0.1637,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.1484,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.1484,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -7.265
+  },
+  "asteroid_score": {
+   "cast": -2435.94,
+   "cast_sp": -2435.94
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.1939,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0816,
+    "nQD": 0.0502,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2551,
+    "nQD": 0.2454,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20262.2,
+   "cast_sp": -20262.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -9038.52,
+   "cast_sp": -9038.52
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0,
+    "nQD": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.659
+  },
+  "asteroid_score": {
+   "cast": -9524.26,
+   "cast_sp": -9534.64
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2755,
+    "nQD": 0.2049,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1837,
+    "nQD": 0.2195,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.1876,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -6.591
+  },
+  "asteroid_score": {
+   "cast": -4695.61,
+   "cast_sp": -4695.61
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3776,
+    "nQD": 0.2273,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2449,
+    "nQD": 0.1395,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2653,
+    "nQD": 0.1405,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.233
+  },
+  "asteroid_score": {
+   "cast": -2688.63,
+   "cast_sp": -2688.63
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.1454,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.0986,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3265,
+    "nQD": 0.3022,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -27675.5,
+   "cast_sp": -27675.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1327,
+    "nQD": 0.0339,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.0339,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.0339,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -11097.1,
+   "cast_sp": -11097.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2347,
+    "nQD": 0.073,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1327,
+    "nQD": 0.0353,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.0353,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.048
+  },
+  "asteroid_score": {
+   "cast": -7648.25,
+   "cast_sp": -7720.78
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2143,
+    "nQD": 0.1992,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1837,
+    "nQD": 0.2542,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0279,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -8.172
+  },
+  "asteroid_score": {
+   "cast": -4016.38,
+   "cast_sp": -4008.62
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3061,
+    "nQD": 0.2156,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.0394,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.0394,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -6.682
+  },
+  "asteroid_score": {
+   "cast": -2451.09,
+   "cast_sp": -2441.47
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.2959,
+    "nQD": 0.111,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1735,
+    "nQD": 0.0579,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.0579,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -20584.4,
+   "cast_sp": -20584.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0102,
+    "nQD": 0.0006,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0006,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0006,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -8471.58,
+   "cast_sp": -8471.58
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0408,
+    "nQD": 0.0088,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0102,
+    "nQD": 0.0,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.194
+  },
+  "asteroid_score": {
+   "cast": -13927.0,
+   "cast_sp": -13922.1
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3673,
+    "nQD": 0.2427,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.0773,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2347,
+    "nQD": 0.0773,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.155
+  },
+  "asteroid_score": {
+   "cast": -6036.6,
+   "cast_sp": -6030.73
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1133,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2653,
+    "nQD": 0.1815,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2653,
+    "nQD": 0.1815,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.041
+  },
+  "asteroid_score": {
+   "cast": -3296.39,
+   "cast_sp": -3295.5
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.5306,
+    "nQD": 0.1102,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.4286,
+    "nQD": 0.2359,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.4286,
+    "nQD": 0.2359,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -43271.3,
+   "cast_sp": -43271.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.102,
+    "nQD": 0.0274,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.102,
+    "nQD": 0.0274,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.102,
+    "nQD": 0.0274,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -18021.9,
+   "cast_sp": -18021.9
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2857,
+    "nQD": 0.0662,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.0562,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2245,
+    "nQD": 0.0562,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.295
+  },
+  "asteroid_score": {
+   "cast": -12389.2,
+   "cast_sp": -12389.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.1306,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.0738,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1837,
+    "nQD": 0.0687,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.945
+  },
+  "asteroid_score": {
+   "cast": -5659.66,
+   "cast_sp": -5632.3
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.449,
+    "nQD": 0.2336,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3673,
+    "nQD": 0.3291,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3673,
+    "nQD": 0.3291,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.323
+  },
+  "asteroid_score": {
+   "cast": -3154.43,
+   "cast_sp": -3144.6
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4082,
+    "nQD": 0.103,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2959,
+    "nQD": 0.065,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2959,
+    "nQD": 0.065,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -37092.1,
+   "cast_sp": -37092.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0114,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0114,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0114,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -16123.9,
+   "cast_sp": -16123.9
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2041,
+    "nQD": 0.0435,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.0402,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.0402,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.093
+  },
+  "asteroid_score": {
+   "cast": -14169.0,
+   "cast_sp": -14149.1
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.3214,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1939,
+    "nQD": 0.2782,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.2782,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.698
+  },
+  "asteroid_score": {
+   "cast": -6021.59,
+   "cast_sp": -6020.9
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.1745,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.2036,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2551,
+    "nQD": 0.2036,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.286
+  },
+  "asteroid_score": {
+   "cast": -3323.92,
+   "cast_sp": -3320.58
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.5204,
+    "nQD": 0.2364,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3878,
+    "nQD": 0.3559,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3878,
+    "nQD": 0.3559,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -42650.4,
+   "cast_sp": -42650.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1122,
+    "nQD": 0.139,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1122,
+    "nQD": 0.139,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1122,
+    "nQD": 0.139,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -18891.1,
+   "cast_sp": -18891.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3061,
+    "nQD": 0.2857,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.0939,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2755,
+    "nQD": 0.0939,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.334
+  },
+  "asteroid_score": {
+   "cast": -11926.3,
+   "cast_sp": -11926.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2653,
+    "nQD": 0.1804,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1837,
+    "nQD": 0.2131,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1122,
+    "nQD": 0.112,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.546
+  },
+  "asteroid_score": {
+   "cast": -5387.38,
+   "cast_sp": -5387.38
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.2755,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.3865,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2449,
+    "nQD": 0.2797,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.552
+  },
+  "asteroid_score": {
+   "cast": -3060.47,
+   "cast_sp": -3056.35
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4898,
+    "nQD": 0.2442,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3673,
+    "nQD": 0.2169,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3673,
+    "nQD": 0.2169,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -34914.6,
+   "cast_sp": -34914.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.102,
+    "nQD": 0.1066,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.102,
+    "nQD": 0.1066,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.102,
+    "nQD": 0.1066,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -15722.3,
+   "cast_sp": -15722.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2245,
+    "nQD": 0.0277,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1939,
+    "nQD": 0.0661,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.0661,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.156
+  },
+  "asteroid_score": {
+   "cast": -13842.2,
+   "cast_sp": -13842.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.198,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.102,
+    "nQD": 0.0202,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.102,
+    "nQD": 0.0202,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.831
+  },
+  "asteroid_score": {
+   "cast": -5918.56,
+   "cast_sp": -5917.16
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3878,
+    "nQD": 0.3107,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2449,
+    "nQD": 0.1968,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2449,
+    "nQD": 0.1968,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.974
+  },
+  "asteroid_score": {
+   "cast": -3257.07,
+   "cast_sp": -3254.63
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.1588,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.1086,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3163,
+    "nQD": 0.1086,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -38954.6,
+   "cast_sp": -38954.6
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.018,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.018,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.018,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -19650.2,
+   "cast_sp": -19650.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1633,
+    "nQD": 0.0267,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.0307,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.0307,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.046
+  },
+  "asteroid_score": {
+   "cast": -12451.2,
+   "cast_sp": -12451.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.0533,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.024,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.024,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.315
+  },
+  "asteroid_score": {
+   "cast": -5530.19,
+   "cast_sp": -5530.19
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3571,
+    "nQD": 0.2156,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1939,
+    "nQD": 0.1506,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1837,
+    "nQD": 0.1503,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.371
+  },
+  "asteroid_score": {
+   "cast": -3082.89,
+   "cast_sp": -3082.13
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4796,
+    "nQD": 0.2013,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3469,
+    "nQD": 0.1226,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3469,
+    "nQD": 0.1226,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -34266.7,
+   "cast_sp": -34266.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.051,
+    "nQD": 0.0038,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.051,
+    "nQD": 0.0038,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0038,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -17632.4,
+   "cast_sp": -17632.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1327,
+    "nQD": 0.0073,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0816,
+    "nQD": 0.0101,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0816,
+    "nQD": 0.0101,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.16
+  },
+  "asteroid_score": {
+   "cast": -13590.5,
+   "cast_sp": -13591.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.233,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3571,
+    "nQD": 0.3353,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2551,
+    "nQD": 0.229,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.465
+  },
+  "asteroid_score": {
+   "cast": -5894.81,
+   "cast_sp": -5889.59
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4082,
+    "nQD": 0.1985,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.2135,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3163,
+    "nQD": 0.2135,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.03
+  },
+  "asteroid_score": {
+   "cast": -3242.75,
+   "cast_sp": -3242.43
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4796,
+    "nQD": 0.1226,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3367,
+    "nQD": 0.317,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3367,
+    "nQD": 0.317,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -41059.2,
+   "cast_sp": -41059.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1633,
+    "nQD": 0.1369,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.1369,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.1369,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -17775.7,
+   "cast_sp": -17775.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3061,
+    "nQD": 0.2102,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.103,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2551,
+    "nQD": 0.103,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.108
+  },
+  "asteroid_score": {
+   "cast": -12126.2,
+   "cast_sp": -12126.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3061,
+    "nQD": 0.176,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1531,
+    "nQD": 0.0565,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1531,
+    "nQD": 0.0565,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.743
+  },
+  "asteroid_score": {
+   "cast": -5522.21,
+   "cast_sp": -5522.34
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3776,
+    "nQD": 0.2743,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.2961,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3367,
+    "nQD": 0.4542,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.452
+  },
+  "asteroid_score": {
+   "cast": -3141.09,
+   "cast_sp": -3141.39
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.2244,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3367,
+    "nQD": 0.2549,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3878,
+    "nQD": 0.3288,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -35492.2,
+   "cast_sp": -35492.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0596,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0596,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0596,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -15842.3,
+   "cast_sp": -15842.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.0491,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0461,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0461,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.234
+  },
+  "asteroid_score": {
+   "cast": -13878.5,
+   "cast_sp": -13872.2
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3673,
+    "nQD": 0.1415,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.1616,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3163,
+    "nQD": 0.1616,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.448
+  },
+  "asteroid_score": {
+   "cast": -6378.26,
+   "cast_sp": -6376.26
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4592,
+    "nQD": 0.2236,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3367,
+    "nQD": 0.1827,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3367,
+    "nQD": 0.1827,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.323
+  },
+  "asteroid_score": {
+   "cast": -3344.39,
+   "cast_sp": -3343.08
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.5,
+    "nQD": 0.1171,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3878,
+    "nQD": 0.2134,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3878,
+    "nQD": 0.2134,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -42558.2,
+   "cast_sp": -42558.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0361,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0361,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0361,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -15793.8,
+   "cast_sp": -15793.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2857,
+    "nQD": 0.0542,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2857,
+    "nQD": 0.103,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.103,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.254
+  },
+  "asteroid_score": {
+   "cast": -11905.4,
+   "cast_sp": -11908.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.257,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2653,
+    "nQD": 0.1551,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.124,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -5.936
+  },
+  "asteroid_score": {
+   "cast": -5727.17,
+   "cast_sp": -5719.27
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3878,
+    "nQD": 0.1989,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3061,
+    "nQD": 0.15,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.15,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.259
+  },
+  "asteroid_score": {
+   "cast": -3243.82,
+   "cast_sp": -3241.01
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4898,
+    "nQD": 0.1916,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3061,
+    "nQD": 0.1677,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.1677,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -35805.3,
+   "cast_sp": -35805.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.051,
+    "nQD": 0.0078,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.051,
+    "nQD": 0.0078,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.051,
+    "nQD": 0.0078,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -13791.3,
+   "cast_sp": -13791.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.0548,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2857,
+    "nQD": 0.0707,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2857,
+    "nQD": 0.0707,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.402
+  },
+  "asteroid_score": {
+   "cast": -12736.4,
+   "cast_sp": -12752.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3367,
+    "nQD": 0.1613,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3367,
+    "nQD": 0.2697,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1429,
+    "nQD": 0.0251,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.108
+  },
+  "asteroid_score": {
+   "cast": -5786.8,
+   "cast_sp": -5784.07
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.2782,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2245,
+    "nQD": 0.2747,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2245,
+    "nQD": 0.2747,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.78
+  },
+  "asteroid_score": {
+   "cast": -3165.18,
+   "cast_sp": -3164.77
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4898,
+    "nQD": 0.1169,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3469,
+    "nQD": 0.0757,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3469,
+    "nQD": 0.0757,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -39138.8,
+   "cast_sp": -39138.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.0167,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.0167,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.0167,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -15235.3,
+   "cast_sp": -15235.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2347,
+    "nQD": 0.034,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0056,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0056,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.291
+  },
+  "asteroid_score": {
+   "cast": -11217.9,
+   "cast_sp": -11232.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3776,
+    "nQD": 0.1905,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.1255,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1531,
+    "nQD": 0.0243,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.351
+  },
+  "asteroid_score": {
+   "cast": -5359.4,
+   "cast_sp": -5355.51
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1075,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0162,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0162,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.487
+  },
+  "asteroid_score": {
+   "cast": -3084.08,
+   "cast_sp": -3078.29
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.1077,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2959,
+    "nQD": 0.1659,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2959,
+    "nQD": 0.1659,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -33272.4,
+   "cast_sp": -33272.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0306,
+    "nQD": 0.0162,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0306,
+    "nQD": 0.0162,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0306,
+    "nQD": 0.0162,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -13505.7,
+   "cast_sp": -13505.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1122,
+    "nQD": 0.002,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0179,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0179,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.158
+  },
+  "asteroid_score": {
+   "cast": -14941.8,
+   "cast_sp": -14939.3
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.3916,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2959,
+    "nQD": 0.3814,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2959,
+    "nQD": 0.3814,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.312
+  },
+  "asteroid_score": {
+   "cast": -6028.03,
+   "cast_sp": -6029.34
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.5306,
+    "nQD": 0.1602,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.4388,
+    "nQD": 0.3924,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.5,
+    "nQD": 0.4372,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.608
+  },
+  "asteroid_score": {
+   "cast": -3268.48,
+   "cast_sp": -3268.72
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.5714,
+    "nQD": 0.2418,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.5204,
+    "nQD": 0.399,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.5918,
+    "nQD": 0.4437,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -41646.4,
+   "cast_sp": -41646.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.2721,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.2721,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3163,
+    "nQD": 0.2721,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -21314.4,
+   "cast_sp": -21314.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.3125,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.398,
+    "nQD": 0.3095,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.398,
+    "nQD": 0.3095,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.204
+  },
+  "asteroid_score": {
+   "cast": -11935.1,
+   "cast_sp": -11942.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2551,
+    "nQD": 0.2472,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.1265,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1429,
+    "nQD": 0.1277,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.035
+  },
+  "asteroid_score": {
+   "cast": -5443.15,
+   "cast_sp": -5443.15
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.3769,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.3796,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.462,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.305
+  },
+  "asteroid_score": {
+   "cast": -3064.02,
+   "cast_sp": -3064.13
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4694,
+    "nQD": 0.2706,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3265,
+    "nQD": 0.2284,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3469,
+    "nQD": 0.2873,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -33469.8,
+   "cast_sp": -33469.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1224,
+    "nQD": 0.0943,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1224,
+    "nQD": 0.0943,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1224,
+    "nQD": 0.0943,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -17349.8,
+   "cast_sp": -17349.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1837,
+    "nQD": 0.1279,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1735,
+    "nQD": 0.0947,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.0947,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.261
+  },
+  "asteroid_score": {
+   "cast": -12779.8,
+   "cast_sp": -12792.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.2465,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2347,
+    "nQD": 0.3323,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.2532,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.42
+  },
+  "asteroid_score": {
+   "cast": -5803.6,
+   "cast_sp": -5800.32
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.2517,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1735,
+    "nQD": 0.038,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1735,
+    "nQD": 0.038,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.53
+  },
+  "asteroid_score": {
+   "cast": -3295.91,
+   "cast_sp": -3291.11
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.1619,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.2821,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3163,
+    "nQD": 0.2821,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -39755.7,
+   "cast_sp": -39755.7
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1224,
+    "nQD": 0.0803,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1224,
+    "nQD": 0.0803,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1224,
+    "nQD": 0.0803,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -15181.5,
+   "cast_sp": -15181.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2347,
+    "nQD": 0.1092,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.0831,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.0831,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.47
+  },
+  "asteroid_score": {
+   "cast": -11317.8,
+   "cast_sp": -11317.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.2474,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1429,
+    "nQD": 0.2191,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1531,
+    "nQD": 0.2415,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.886
+  },
+  "asteroid_score": {
+   "cast": -5452.53,
+   "cast_sp": -5452.53
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.2217,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.2224,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.0961,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -4.457
+  },
+  "asteroid_score": {
+   "cast": -3080.54,
+   "cast_sp": -3077.66
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4592,
+    "nQD": 0.1576,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3367,
+    "nQD": 0.2285,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3367,
+    "nQD": 0.2285,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -33686.5,
+   "cast_sp": -33686.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0612,
+    "nQD": 0.066,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0612,
+    "nQD": 0.066,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0612,
+    "nQD": 0.066,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -13591.8,
+   "cast_sp": -13591.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1735,
+    "nQD": 0.0837,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1122,
+    "nQD": 0.0596,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1122,
+    "nQD": 0.0596,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.143
+  },
+  "asteroid_score": {
+   "cast": -13605.4,
+   "cast_sp": -13605.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4388,
+    "nQD": 0.2542,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2959,
+    "nQD": 0.0997,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2653,
+    "nQD": 0.0942,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.593
+  },
+  "asteroid_score": {
+   "cast": -5833.45,
+   "cast_sp": -5834.67
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.5,
+    "nQD": 0.2853,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.398,
+    "nQD": 0.47,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.4286,
+    "nQD": 0.4488,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -1.849
+  },
+  "asteroid_score": {
+   "cast": -3192.19,
+   "cast_sp": -3185.54
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.5,
+    "nQD": 0.0689,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.4796,
+    "nQD": 0.3143,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.4796,
+    "nQD": 0.3143,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -39868.3,
+   "cast_sp": -39868.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1429,
+    "nQD": 0.0772,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1429,
+    "nQD": 0.0772,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1429,
+    "nQD": 0.0772,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -18791.1,
+   "cast_sp": -18791.1
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2449,
+    "nQD": 0.135,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2041,
+    "nQD": 0.1078,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.1078,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.076
+  },
+  "asteroid_score": {
+   "cast": -12232.6,
+   "cast_sp": -12244.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3163,
+    "nQD": 0.2649,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2551,
+    "nQD": 0.1317,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2041,
+    "nQD": 0.0896,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.109
+  },
+  "asteroid_score": {
+   "cast": -5576.04,
+   "cast_sp": -5577.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4184,
+    "nQD": 0.2234,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3163,
+    "nQD": 0.2491,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2755,
+    "nQD": 0.3245,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.228
+  },
+  "asteroid_score": {
+   "cast": -3107.6,
+   "cast_sp": -3109.44
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4286,
+    "nQD": 0.1478,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3878,
+    "nQD": 0.237,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.4082,
+    "nQD": 0.3154,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -34893.5,
+   "cast_sp": -34893.5
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.102,
+    "nQD": 0.1319,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.102,
+    "nQD": 0.1319,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.102,
+    "nQD": 0.1319,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -16387.4,
+   "cast_sp": -16387.4
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.1633,
+    "nQD": 0.074,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1633,
+    "nQD": 0.0681,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1633,
+    "nQD": 0.0681,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.511
+  },
+  "asteroid_score": {
+   "cast": -12895.1,
+   "cast_sp": -12897.3
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.4388,
+    "nQD": 0.2442,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3776,
+    "nQD": 0.2478,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2755,
+    "nQD": 0.2811,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.913
+  },
+  "asteroid_score": {
+   "cast": -5923.3,
+   "cast_sp": -5915.08
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4898,
+    "nQD": 0.2328,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3469,
+    "nQD": 0.2648,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3469,
+    "nQD": 0.2648,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.617
+  },
+  "asteroid_score": {
+   "cast": -3272.0,
+   "cast_sp": -3271.48
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.4796,
+    "nQD": 0.0821,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.398,
+    "nQD": 0.3646,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.398,
+    "nQD": 0.3646,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -41305.2,
+   "cast_sp": -41305.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0918,
+    "nQD": 0.1789,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0918,
+    "nQD": 0.1789,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0918,
+    "nQD": 0.1789,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -16183.9,
+   "cast_sp": -16183.9
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.3265,
+    "nQD": 0.1853,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2755,
+    "nQD": 0.2048,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.2755,
+    "nQD": 0.2048,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_c2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -0.49
+  },
+  "asteroid_score": {
+   "cast": -11518.0,
+   "cast_sp": -11520.2
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2959,
+    "nQD": 0.3019,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2959,
+    "nQD": 0.3283,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1327,
+    "nQD": 0.2771,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_c4",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -2.87
+  },
+  "asteroid_score": {
+   "cast": -5443.93,
+   "cast_sp": -5443.91
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.3469,
+    "nQD": 0.2178,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1939,
+    "nQD": 0.2661,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.2661,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_c8",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": -3.26
+  },
+  "asteroid_score": {
+   "cast": -3057.36,
+   "cast_sp": -3051.29
+  },
+  "pick": "cast_sp",
+  "score": {
+   "spfill": {
+    "nRF": 0.398,
+    "nQD": 0.187,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3061,
+    "nQD": 0.2064,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.3061,
+    "nQD": 0.2064,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_full",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -35206.8,
+   "cast_sp": -35206.8
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.0714,
+    "nQD": 0.1447,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0714,
+    "nQD": 0.1447,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.0714,
+    "nQD": 0.1447,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_u2",
+  "spfill_info": {
+   "unreachable_pairs": 0,
+   "mean_over_triangle": 0.0
+  },
+  "asteroid_score": {
+   "cast": -14172.0,
+   "cast_sp": -14172.0
+  },
+  "pick": "cast",
+  "score": {
+   "spfill": {
+    "nRF": 0.2143,
+    "nQD": 0.0775,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1939,
+    "nQD": 0.1407,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "cast2": {
+    "nRF": 0.1939,
+    "nQD": 0.1407,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  }
+ }
+]

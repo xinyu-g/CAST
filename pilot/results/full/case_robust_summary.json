@@ -1,0 +1,527 @@
+{
+ "fish_Cichliformes_nuc": {
+  "seeds": {
+   "cast_family": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "asteroid_family": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "cast_nrf": [
+    0.748,
+    0.748,
+    0.748,
+    0.748,
+    0.748
+   ],
+   "asteroid_nrf": [
+    0.765,
+    0.739,
+    0.763,
+    0.761,
+    0.768
+   ],
+   "fam_wtl": [
+    0,
+    5,
+    0
+   ],
+   "nrf_wtl": [
+    4,
+    0,
+    1
+   ]
+  },
+  "jack": {
+   "n": 13,
+   "pick": {
+    "cast_sp": 9,
+    "cast_cal": 4
+   },
+   "asteroid": {
+    "fam_wtl": [
+     0,
+     13,
+     0
+    ],
+    "nrf_wtl": [
+     11,
+     0,
+     2
+    ],
+    "mean_nrf_diff": -0.0146
+   },
+   "astral": {
+    "fam_wtl": [
+     0,
+     13,
+     0
+    ],
+    "nrf_wtl": [
+     11,
+     1,
+     1
+    ],
+    "mean_nrf_diff": -0.0045
+   }
+  }
+ },
+ "fish_Cyprinodontiformes_nuc": {
+  "seeds": {
+   "cast_family": [
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "asteroid_family": [
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "cast_nrf": [
+    0.366,
+    0.366,
+    0.366,
+    0.366,
+    0.366
+   ],
+   "asteroid_nrf": [
+    0.371,
+    0.366,
+    0.377,
+    0.371,
+    0.394
+   ],
+   "fam_wtl": [
+    0,
+    5,
+    0
+   ],
+   "nrf_wtl": [
+    4,
+    1,
+    0
+   ]
+  },
+  "jack": {
+   "n": 11,
+   "pick": {
+    "cast_cal": 10,
+    "cast_sp": 1
+   },
+   "asteroid": {
+    "fam_wtl": [
+     3,
+     8,
+     0
+    ],
+    "nrf_wtl": [
+     8,
+     1,
+     2
+    ],
+    "mean_nrf_diff": -0.0245
+   },
+   "astral": {
+    "fam_wtl": [
+     2,
+     9,
+     0
+    ],
+    "nrf_wtl": [
+     10,
+     0,
+     1
+    ],
+    "mean_nrf_diff": -0.0174
+   }
+  }
+ },
+ "fish_Perciformes_nuc": {
+  "seeds": {
+   "cast_family": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "asteroid_family": [
+    11,
+    10,
+    11,
+    10,
+    12
+   ],
+   "cast_nrf": [
+    0.695,
+    0.695,
+    0.695,
+    0.695,
+    0.695
+   ],
+   "asteroid_nrf": [
+    0.712,
+    0.719,
+    0.698,
+    0.715,
+    0.701
+   ],
+   "fam_wtl": [
+    4,
+    1,
+    0
+   ],
+   "nrf_wtl": [
+    5,
+    0,
+    0
+   ]
+  },
+  "jack": {
+   "n": 21,
+   "pick": {
+    "cast_sp": 11,
+    "cast_cal": 10
+   },
+   "asteroid": {
+    "fam_wtl": [
+     14,
+     6,
+     1
+    ],
+    "nrf_wtl": [
+     20,
+     0,
+     1
+    ],
+    "mean_nrf_diff": -0.0179
+   },
+   "astral": {
+    "fam_wtl": [
+     8,
+     6,
+     7
+    ],
+    "nrf_wtl": [
+     13,
+     2,
+     6
+    ],
+    "mean_nrf_diff": -0.0036
+   }
+  }
+ },
+ "fish_Pleuronectiformes_nuc": {
+  "seeds": {
+   "cast_family": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "asteroid_family": [
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "cast_nrf": [
+    0.624,
+    0.624,
+    0.624,
+    0.624,
+    0.624
+   ],
+   "asteroid_nrf": [
+    0.633,
+    0.633,
+    0.615,
+    0.624,
+    0.615
+   ],
+   "fam_wtl": [
+    4,
+    1,
+    0
+   ],
+   "nrf_wtl": [
+    2,
+    1,
+    2
+   ]
+  },
+  "jack": {
+   "n": 12,
+   "pick": {
+    "cast_cal": 10,
+    "cast_sp": 2
+   },
+   "asteroid": {
+    "fam_wtl": [
+     9,
+     2,
+     1
+    ],
+    "nrf_wtl": [
+     9,
+     0,
+     3
+    ],
+    "mean_nrf_diff": -0.0238
+   },
+   "astral": {
+    "fam_wtl": [
+     12,
+     0,
+     0
+    ],
+    "nrf_wtl": [
+     12,
+     0,
+     0
+    ],
+    "mean_nrf_diff": -0.0719
+   }
+  }
+ },
+ "pyron_Iguania": {
+  "seeds": {
+   "cast_family": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "asteroid_family": [
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "cast_nrf": [
+    0.571,
+    0.571,
+    0.571,
+    0.571,
+    0.571
+   ],
+   "asteroid_nrf": [
+    0.583,
+    0.564,
+    0.576,
+    0.573,
+    0.573
+   ],
+   "fam_wtl": [
+    0,
+    5,
+    0
+   ],
+   "nrf_wtl": [
+    4,
+    0,
+    1
+   ]
+  },
+  "jack": {
+   "n": 6,
+   "pick": {
+    "cast_cal": 4,
+    "cast_sp": 2
+   },
+   "asteroid": {
+    "fam_wtl": [
+     1,
+     3,
+     2
+    ],
+    "nrf_wtl": [
+     5,
+     0,
+     1
+    ],
+    "mean_nrf_diff": -0.0103
+   },
+   "astral": {
+    "fam_wtl": [
+     4,
+     1,
+     1
+    ],
+    "nrf_wtl": [
+     5,
+     0,
+     1
+    ],
+    "mean_nrf_diff": -0.0228
+   }
+  }
+ },
+ "pyron_Serpentes": {
+  "seeds": {
+   "cast_family": [
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "asteroid_family": [
+    21,
+    19,
+    20,
+    17,
+    19
+   ],
+   "cast_nrf": [
+    0.598,
+    0.598,
+    0.598,
+    0.598,
+    0.598
+   ],
+   "asteroid_nrf": [
+    0.596,
+    0.59,
+    0.607,
+    0.613,
+    0.592
+   ],
+   "fam_wtl": [
+    1,
+    0,
+    4
+   ],
+   "nrf_wtl": [
+    2,
+    0,
+    3
+   ]
+  },
+  "jack": {
+   "n": 6,
+   "pick": {
+    "cast_cal": 3,
+    "cast_sp": 3
+   },
+   "asteroid": {
+    "fam_wtl": [
+     1,
+     2,
+     3
+    ],
+    "nrf_wtl": [
+     3,
+     0,
+     3
+    ],
+    "mean_nrf_diff": -0.0028
+   },
+   "astral": {
+    "fam_wtl": [
+     4,
+     2,
+     0
+    ],
+    "nrf_wtl": [
+     5,
+     0,
+     1
+    ],
+    "mean_nrf_diff": -0.012
+   }
+  }
+ },
+ "pyron_Squamata": {
+  "seeds": {
+   "cast_family": [
+    47,
+    47,
+    47,
+    47,
+    47
+   ],
+   "asteroid_family": [
+    43,
+    48,
+    45,
+    46,
+    45
+   ],
+   "cast_nrf": [
+    0.556,
+    0.556,
+    0.556,
+    0.556,
+    0.556
+   ],
+   "asteroid_nrf": [
+    0.568,
+    0.563,
+    0.565,
+    0.558,
+    0.568
+   ],
+   "fam_wtl": [
+    4,
+    0,
+    1
+   ],
+   "nrf_wtl": [
+    5,
+    0,
+    0
+   ]
+  },
+  "jack": {
+   "n": 7,
+   "pick": {
+    "cast_sp": 5,
+    "cast_cal": 2
+   },
+   "asteroid": {
+    "fam_wtl": [
+     4,
+     2,
+     1
+    ],
+    "nrf_wtl": [
+     7,
+     0,
+     0
+    ],
+    "mean_nrf_diff": -0.0133
+   },
+   "astral": {
+    "fam_wtl": [
+     7,
+     0,
+     0
+    ],
+    "nrf_wtl": [
+     7,
+     0,
+     0
+    ],
+    "mean_nrf_diff": -0.0384
+   }
+  }
+ }
+}

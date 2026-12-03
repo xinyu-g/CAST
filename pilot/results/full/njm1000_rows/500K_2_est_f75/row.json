@@ -1,0 +1,72 @@
+{
+ "run": "500K_2_est_f75",
+ "ils": "500K",
+ "rep": 2,
+ "cond": "f75",
+ "ntaxa": 1001,
+ "ngenes": 1000,
+ "groups": null,
+ "genes_used": 1000,
+ "missing_frac": 0.4984,
+ "secs": {
+  "prep": 128.92,
+  "matrix": 5.48,
+  "cast": 70170.69,
+  "astral": 35053.32
+ },
+ "fail": {},
+ "score": {
+  "cast": {
+   "nRF": 0.8407,
+   "nFN": 0.8407,
+   "nFP": 0.8407,
+   "resolved": 1.0
+  },
+  "cast_sp": {
+   "nRF": 0.8407,
+   "nFN": 0.8407,
+   "nFP": 0.8407,
+   "resolved": 1.0
+  },
+  "cast_cal": {
+   "nRF": 0.8407,
+   "nFN": 0.8407,
+   "nFP": 0.8407,
+   "resolved": 1.0
+  },
+  "astrid_sp": {
+   "nRF": 0.9329,
+   "nFN": 0.9329,
+   "nFP": 0.9329,
+   "resolved": 1.0
+  },
+  "astrid_cal": {
+   "nRF": 0.9309,
+   "nFN": 0.9309,
+   "nFP": 0.9309,
+   "resolved": 1.0
+  },
+  "astral": {
+   "nRF": 0.9489,
+   "nFN": 0.9489,
+   "nFP": 0.9489,
+   "resolved": 1.0
+  }
+ },
+ "cast": {
+  "secs": {
+   "fill_cal": 26.66,
+   "fill_sp": 6.32,
+   "fastme_cal": 220.4,
+   "asteroid_cal": 60366.37,
+   "fastme_sp": 264.32,
+   "asteroid_sp": 9279.82
+  },
+  "score": {
+   "cal": -774110.0,
+   "sp": -774149.0
+  },
+  "pick": "cal"
+ },
+ "done": true
+}

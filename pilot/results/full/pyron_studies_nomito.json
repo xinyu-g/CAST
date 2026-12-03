@@ -1,0 +1,660 @@
+[
+ {
+  "clade": "Laterata",
+  "taxa": 382,
+  "genes": 7,
+  "split_taxa": 204,
+  "split_genes": 29,
+  "studies": 20,
+  "labels": {
+   "published": 436
+  },
+  "published_taxa": 382,
+  "refine_hybrid": {
+   "used": true,
+   "studies": 19,
+   "core_sizes": [
+    40,
+    39,
+    26,
+    14,
+    10,
+    9,
+    8,
+    8,
+    6,
+    6,
+    4,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "shared": 24,
+   "guide_only": 16,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8756,
+   "resolved_compatible": 0.9124,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 19,
+   "core_sizes": [
+    40,
+    39,
+    26,
+    14,
+    10,
+    9,
+    8,
+    8,
+    6,
+    6,
+    4,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "shared": 24,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9104,
+   "resolved_compatible": 0.9204,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "largest_study_taxa": 44,
+  "common": {
+   "cast_locus": {
+    "family": 7,
+    "subfamily": 0,
+    "genus": 35,
+    "nrf_published": 0.4826
+   },
+   "astral_locus": {
+    "family": 5,
+    "subfamily": 0,
+    "genus": 34,
+    "nrf_published": 0.4925
+   },
+   "refined_hybrid": {
+    "family": 5,
+    "subfamily": 0,
+    "genus": 24,
+    "nrf_published": 0.602
+   },
+   "cast_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 17,
+    "nrf_published": 0.7164
+   },
+   "refined_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 17,
+    "nrf_published": 0.7065
+   },
+   "astral_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 15,
+    "nrf_published": 0.7313
+   },
+   "published": {
+    "family": 8,
+    "subfamily": 0,
+    "genus": 36,
+    "nrf_published": 0.0
+   }
+  },
+  "groups": {
+   "family": 8,
+   "subfamily": 1,
+   "genus": 47
+  },
+  "common_taxa": 204,
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.2467,
+   "split": 0.2139
+  }
+ },
+ {
+  "clade": "Gekkota",
+  "taxa": 660,
+  "genes": 7,
+  "split_taxa": 511,
+  "split_genes": 78,
+  "studies": 45,
+  "labels": {
+   "published": 1527
+  },
+  "published_taxa": 657,
+  "refine_hybrid": {
+   "used": true,
+   "studies": 44,
+   "core_sizes": [
+    31,
+    27,
+    26,
+    22,
+    18,
+    17,
+    16,
+    16,
+    13,
+    13,
+    11,
+    10,
+    10,
+    10,
+    7,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 194,
+   "guide_only": 5,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8402,
+   "resolved_compatible": 0.8558,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 44,
+   "core_sizes": [
+    31,
+    27,
+    26,
+    22,
+    18,
+    17,
+    16,
+    16,
+    13,
+    13,
+    11,
+    10,
+    10,
+    10,
+    7,
+    6,
+    5,
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 194,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.872,
+   "resolved_compatible": 0.8839,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   4,
+   4,
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "largest_study_taxa": 99,
+  "common": {
+   "cast_locus": {
+    "family": 7,
+    "subfamily": 0,
+    "genus": 38,
+    "nrf_published": 0.4396
+   },
+   "astral_locus": {
+    "family": 5,
+    "subfamily": 0,
+    "genus": 36,
+    "nrf_published": 0.5228
+   },
+   "refined_hybrid": {
+    "family": 2,
+    "subfamily": 0,
+    "genus": 26,
+    "nrf_published": 0.6317
+   },
+   "cast_split": {
+    "family": 1,
+    "subfamily": 0,
+    "genus": 12,
+    "nrf_published": 0.7347
+   },
+   "refined_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 12,
+    "nrf_published": 0.7505
+   },
+   "astral_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 12,
+    "nrf_published": 0.7663
+   },
+   "published": {
+    "family": 7,
+    "subfamily": 0,
+    "genus": 47,
+    "nrf_published": 0.0
+   }
+  },
+  "groups": {
+   "family": 7,
+   "subfamily": 2,
+   "genus": 67
+  },
+  "common_taxa": 508,
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.3417,
+   "split": 0.311
+  }
+ },
+ {
+  "clade": "Scinciformata",
+  "taxa": 779,
+  "genes": 7,
+  "split_taxa": 408,
+  "split_genes": 40,
+  "studies": 26,
+  "labels": {
+   "published": 893,
+   "direct submission only": 4
+  },
+  "published_taxa": 776,
+  "refine_hybrid": {
+   "used": true,
+   "studies": 25,
+   "core_sizes": [
+    41,
+    39,
+    36,
+    27,
+    24,
+    24,
+    23,
+    18,
+    17,
+    17,
+    16,
+    9,
+    7,
+    6,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "shared": 82,
+   "guide_only": 12,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8849,
+   "resolved_compatible": 0.8945,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 25,
+   "core_sizes": [
+    41,
+    39,
+    36,
+    27,
+    24,
+    24,
+    23,
+    18,
+    17,
+    17,
+    16,
+    9,
+    7,
+    6,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "shared": 82,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.9012,
+   "resolved_compatible": 0.9136,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   4,
+   4,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "largest_study_taxa": 55,
+  "common": {
+   "cast_locus": {
+    "family": 4,
+    "subfamily": 4,
+    "genus": 26,
+    "nrf_published": 0.5608
+   },
+   "astral_locus": {
+    "family": 4,
+    "subfamily": 4,
+    "genus": 21,
+    "nrf_published": 0.6154
+   },
+   "refined_hybrid": {
+    "family": 1,
+    "subfamily": 1,
+    "genus": 17,
+    "nrf_published": 0.665
+   },
+   "cast_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 9,
+    "nrf_published": 0.7295
+   },
+   "refined_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 9,
+    "nrf_published": 0.737
+   },
+   "astral_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 9,
+    "nrf_published": 0.7643
+   },
+   "published": {
+    "family": 4,
+    "subfamily": 5,
+    "genus": 35,
+    "nrf_published": 0.0
+   }
+  },
+  "groups": {
+   "family": 4,
+   "subfamily": 8,
+   "genus": 52
+  },
+  "common_taxa": 406,
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.279,
+   "split": 0.3037
+  }
+ },
+ {
+  "clade": "Iguania",
+  "taxa": 969,
+  "genes": 7,
+  "split_taxa": 412,
+  "split_genes": 53,
+  "studies": 35,
+  "labels": {
+   "published": 905,
+   "RefSeq/genome backbone": 2
+  },
+  "published_taxa": 969,
+  "refine_hybrid": {
+   "used": true,
+   "studies": 34,
+   "core_sizes": [
+    42,
+    35,
+    27,
+    19,
+    17,
+    15,
+    15,
+    12,
+    10,
+    10,
+    9,
+    9,
+    9,
+    8,
+    7,
+    6,
+    6,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 112,
+   "guide_only": 14,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8676,
+   "resolved_compatible": 0.8889,
+   "resolved_final": 1.0
+  },
+  "refine_split": {
+   "used": true,
+   "studies": 34,
+   "core_sizes": [
+    42,
+    35,
+    27,
+    19,
+    17,
+    15,
+    15,
+    12,
+    10,
+    10,
+    9,
+    9,
+    9,
+    8,
+    7,
+    6,
+    6,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "shared": 112,
+   "guide_only": 0,
+   "unplaced_by_astral": 0,
+   "resolved_gtm": 0.8851,
+   "resolved_compatible": 0.8949,
+   "resolved_final": 1.0
+  },
+  "genes_per_study": [
+   4,
+   4,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "largest_study_taxa": 53,
+  "common": {
+   "cast_locus": {
+    "family": 10,
+    "subfamily": 4,
+    "genus": 21,
+    "nrf_published": 0.511
+   },
+   "astral_locus": {
+    "family": 9,
+    "subfamily": 5,
+    "genus": 19,
+    "nrf_published": 0.5501
+   },
+   "refined_hybrid": {
+    "family": 7,
+    "subfamily": 2,
+    "genus": 15,
+    "nrf_published": 0.6333
+   },
+   "cast_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 5,
+    "nrf_published": 0.7311
+   },
+   "refined_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 6,
+    "nrf_published": 0.7384
+   },
+   "astral_split": {
+    "family": 0,
+    "subfamily": 0,
+    "genus": 7,
+    "nrf_published": 0.7188
+   },
+   "published": {
+    "family": 11,
+    "subfamily": 6,
+    "genus": 36,
+    "nrf_published": 0.0
+   }
+  },
+  "groups": {
+   "family": 13,
+   "subfamily": 7,
+   "genus": 46
+  },
+  "common_taxa": 412,
+  "nrf_refined_vs_cast": {
+   "hybrid": 0.1651,
+   "split": 0.2494
+  }
+ }
+]

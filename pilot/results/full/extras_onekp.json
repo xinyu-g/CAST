@@ -1,0 +1,2622 @@
+[
+ {
+  "cond": "c2",
+  "rep": 1,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_1/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_1/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_1/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_1/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_1/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.02,
+   "tqmc": 13.96,
+   "q_full": 4.7,
+   "q_part": 4.64
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.22,
+    "nQD": 0.0845
+   },
+   "mvrs_emp": {
+    "nRF": 0.24,
+    "nQD": 0.0839
+   },
+   "tqmc": {
+    "nRF": 0.15,
+    "nQD": 0.024
+   },
+   "q_full": {
+    "nRF": 0.155,
+    "nQD": 0.0568
+   },
+   "q_part": {
+    "nRF": 0.19,
+    "nQD": 0.0727
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 10,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_10/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_10/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_10/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_10/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_10/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.01,
+   "tqmc": 13.57,
+   "q_full": 4.66,
+   "q_part": 4.66
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.19,
+    "nQD": 0.0251
+   },
+   "mvrs_emp": {
+    "nRF": 0.17,
+    "nQD": 0.0254
+   },
+   "tqmc": {
+    "nRF": 0.105,
+    "nQD": 0.0067
+   },
+   "q_full": {
+    "nRF": 0.2,
+    "nQD": 0.0683
+   },
+   "q_part": {
+    "nRF": 0.14,
+    "nQD": 0.0099
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 2,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c2_2/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c2_2/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_2/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_2/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_2/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_2/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_2/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.2,
+   "tqmc": 13.69,
+   "q_full": 4.61,
+   "q_part": 4.63
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.21,
+    "nQD": 0.0285
+   },
+   "mvrs_emp": {
+    "nRF": 0.18,
+    "nQD": 0.0348
+   },
+   "tqmc": {
+    "nRF": 0.11,
+    "nQD": 0.0086
+   },
+   "q_full": {
+    "nRF": 0.22,
+    "nQD": 0.0655
+   },
+   "q_part": {
+    "nRF": 0.16,
+    "nQD": 0.0422
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 3,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c2_3/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c2_3/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_3/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_3/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_3/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_3/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_3/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.2,
+   "tqmc": 14.14,
+   "q_full": 4.67,
+   "q_part": 4.74
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.25,
+    "nQD": 0.0671
+   },
+   "mvrs_emp": {
+    "nRF": 0.21,
+    "nQD": 0.0389
+   },
+   "tqmc": {
+    "nRF": 0.115,
+    "nQD": 0.0243
+   },
+   "q_full": {
+    "nRF": 0.165,
+    "nQD": 0.0773
+   },
+   "q_part": {
+    "nRF": 0.14,
+    "nQD": 0.0197
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 4,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_4/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_4/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_4/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_4/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_4/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.03,
+   "tqmc": 13.62,
+   "q_full": 4.51,
+   "q_part": 4.64
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.25,
+    "nQD": 0.0765
+   },
+   "mvrs_emp": {
+    "nRF": 0.25,
+    "nQD": 0.0726
+   },
+   "tqmc": {
+    "nRF": 0.055,
+    "nQD": 0.0154
+   },
+   "q_full": {
+    "nRF": 0.205,
+    "nQD": 0.0455
+   },
+   "q_part": {
+    "nRF": 0.23,
+    "nQD": 0.0399
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 5,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c2_5/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c2_5/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_5/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_5/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_5/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_5/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_5/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.18,
+   "tqmc": 13.74,
+   "q_full": 4.49,
+   "q_part": 4.75
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.2,
+    "nQD": 0.0725
+   },
+   "mvrs_emp": {
+    "nRF": 0.22,
+    "nQD": 0.0801
+   },
+   "tqmc": {
+    "nRF": 0.07,
+    "nQD": 0.0029
+   },
+   "q_full": {
+    "nRF": 0.21,
+    "nQD": 0.0642
+   },
+   "q_part": {
+    "nRF": 0.16,
+    "nQD": 0.0634
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 6,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_6/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_6/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_6/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_6/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_6/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.02,
+   "tqmc": 13.92,
+   "q_full": 5.0,
+   "q_part": 4.66
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.22,
+    "nQD": 0.1055
+   },
+   "mvrs_emp": {
+    "nRF": 0.22,
+    "nQD": 0.063
+   },
+   "tqmc": {
+    "nRF": 0.12,
+    "nQD": 0.038
+   },
+   "q_full": {
+    "nRF": 0.2,
+    "nQD": 0.1129
+   },
+   "q_part": {
+    "nRF": 0.2,
+    "nQD": 0.0872
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 7,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c2_7/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c2_7/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_7/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_7/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_7/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_7/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_7/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.23,
+   "tqmc": 13.5,
+   "q_full": 4.67,
+   "q_part": 4.58
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.22,
+    "nQD": 0.0714
+   },
+   "mvrs_emp": {
+    "nRF": 0.22,
+    "nQD": 0.0712
+   },
+   "tqmc": {
+    "nRF": 0.115,
+    "nQD": 0.0093
+   },
+   "q_full": {
+    "nRF": 0.19,
+    "nQD": 0.0738
+   },
+   "q_part": {
+    "nRF": 0.19,
+    "nQD": 0.0813
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 8,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_8/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_8/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_8/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_8/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_8/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.09,
+   "tqmc": 13.62,
+   "q_full": 4.76,
+   "q_part": 4.51
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.2,
+    "nQD": 0.0802
+   },
+   "mvrs_emp": {
+    "nRF": 0.25,
+    "nQD": 0.1285
+   },
+   "tqmc": {
+    "nRF": 0.08,
+    "nQD": 0.0026
+   },
+   "q_full": {
+    "nRF": 0.205,
+    "nQD": 0.1129
+   },
+   "q_part": {
+    "nRF": 0.2,
+    "nQD": 0.1051
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 9,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c2_9/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c2_9/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c2_9/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c2_9/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c2_9/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.03,
+   "tqmc": 13.69,
+   "q_full": 4.77,
+   "q_part": 4.64
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.23,
+    "nQD": 0.0584
+   },
+   "mvrs_emp": {
+    "nRF": 0.23,
+    "nQD": 0.0554
+   },
+   "tqmc": {
+    "nRF": 0.085,
+    "nQD": 0.0079
+   },
+   "q_full": {
+    "nRF": 0.16,
+    "nQD": 0.0515
+   },
+   "q_part": {
+    "nRF": 0.14,
+    "nQD": 0.0329
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 1,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "data/full/onekp/c4_1/x.mvrs_d2.tre",
+   "mvrs_emp": "data/full/onekp/c4_1/x.mvrs_emp.tre",
+   "tqmc": "data/full/onekp/c4_1/x.tqmc.tre",
+   "q_full": "data/full/onekp/c4_1/x.q_full.tre",
+   "q_part": "data/full/onekp/c4_1/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.37,
+   "tqmc": 14.63,
+   "q_full": 3.44,
+   "q_part": 2.24
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.35,
+    "nQD": 0.1601
+   },
+   "mvrs_emp": {
+    "nRF": 0.34,
+    "nQD": 0.1587
+   },
+   "tqmc": {
+    "nRF": 0.205,
+    "nQD": 0.091
+   },
+   "q_full": {
+    "nRF": 0.275,
+    "nQD": 0.1042
+   },
+   "q_part": {
+    "nRF": 0.32,
+    "nQD": 0.2397
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 10,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_10/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_10/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_10/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_10/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_10/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.33,
+   "tqmc": 14.02,
+   "q_full": 2.49,
+   "q_part": 2.55
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.31,
+    "nQD": 0.303
+   },
+   "mvrs_emp": {
+    "nRF": 0.29,
+    "nQD": 0.2977
+   },
+   "tqmc": {
+    "nRF": 0.285,
+    "nQD": 0.3259
+   },
+   "q_full": {
+    "nRF": 0.3,
+    "nQD": 0.3644
+   },
+   "q_part": {
+    "nRF": 0.285,
+    "nQD": 0.3177
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 2,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_2/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_2/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_2/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_2/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_2/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.4,
+   "tqmc": 13.18,
+   "q_full": 2.39,
+   "q_part": 2.15
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.28,
+    "nQD": 0.2338
+   },
+   "mvrs_emp": {
+    "nRF": 0.32,
+    "nQD": 0.2283
+   },
+   "tqmc": {
+    "nRF": 0.15,
+    "nQD": 0.0728
+   },
+   "q_full": {
+    "nRF": 0.2,
+    "nQD": 0.2108
+   },
+   "q_part": {
+    "nRF": 0.355,
+    "nQD": 0.2746
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 3,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c4_3/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c4_3/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_3/x.mvrs_d2.tre",
+   "mvrs_emp": null,
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_3/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_3/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_3/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.63,
+   "tqmc": 12.39,
+   "q_full": 2.73,
+   "q_part": 2.24
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.23,
+    "nQD": 0.2542
+   },
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": 0.3,
+    "nQD": 0.189
+   },
+   "q_full": {
+    "nRF": 0.29,
+    "nQD": 0.2783
+   },
+   "q_part": {
+    "nRF": 0.295,
+    "nQD": 0.2326
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 4,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_4/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_4/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_4/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_4/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_4/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.36,
+   "tqmc": 13.13,
+   "q_full": 2.74,
+   "q_part": 2.13
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.38,
+    "nQD": 0.2778
+   },
+   "mvrs_emp": {
+    "nRF": 0.38,
+    "nQD": 0.2846
+   },
+   "tqmc": {
+    "nRF": 0.15,
+    "nQD": 0.0913
+   },
+   "q_full": {
+    "nRF": 0.34,
+    "nQD": 0.3467
+   },
+   "q_part": {
+    "nRF": 0.315,
+    "nQD": 0.2811
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 5,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_5/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_5/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_5/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_5/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_5/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.55,
+   "tqmc": 12.51,
+   "q_full": 2.82,
+   "q_part": 2.15
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.28,
+    "nQD": 0.2162
+   },
+   "mvrs_emp": {
+    "nRF": 0.27,
+    "nQD": 0.207
+   },
+   "tqmc": {
+    "nRF": 0.255,
+    "nQD": 0.1109
+   },
+   "q_full": {
+    "nRF": 0.18,
+    "nQD": 0.1751
+   },
+   "q_part": {
+    "nRF": 0.27,
+    "nQD": 0.1468
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 6,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_6/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_6/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_6/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_6/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_6/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.28,
+   "tqmc": 14.23,
+   "q_full": 2.79,
+   "q_part": 2.49
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.32,
+    "nQD": 0.2706
+   },
+   "mvrs_emp": {
+    "nRF": 0.29,
+    "nQD": 0.205
+   },
+   "tqmc": {
+    "nRF": 0.175,
+    "nQD": 0.0468
+   },
+   "q_full": {
+    "nRF": 0.35,
+    "nQD": 0.3557
+   },
+   "q_part": {
+    "nRF": 0.335,
+    "nQD": 0.2466
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 7,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_7/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_7/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_7/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_7/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_7/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.3,
+   "tqmc": 15.49,
+   "q_full": 2.15,
+   "q_part": 2.08
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.27,
+    "nQD": 0.3067
+   },
+   "mvrs_emp": {
+    "nRF": 0.28,
+    "nQD": 0.3062
+   },
+   "tqmc": {
+    "nRF": 0.17,
+    "nQD": 0.1448
+   },
+   "q_full": {
+    "nRF": 0.34,
+    "nQD": 0.3365
+   },
+   "q_part": {
+    "nRF": 0.365,
+    "nQD": 0.3161
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 8,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": null,
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_8/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_8/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_8/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.29,
+   "tqmc": 14.84,
+   "q_full": 2.91,
+   "q_part": 2.26
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": 0.11,
+    "nQD": 0.0239
+   },
+   "q_full": {
+    "nRF": 0.265,
+    "nQD": 0.207
+   },
+   "q_part": {
+    "nRF": 0.285,
+    "nQD": 0.1772
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 9,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c4_9/x.sdm_mvrs.tre",
+   "sdm_bionjs": "/tmp/proj_pilot/data/full/onekp/c4_9/x.sdm_bionjs.tre",
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c4_9/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c4_9/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c4_9/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c4_9/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c4_9/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 1.41,
+   "tqmc": 13.58,
+   "q_full": 2.18,
+   "q_part": 2.1
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": {
+    "nRF": null
+   },
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.26,
+    "nQD": 0.3134
+   },
+   "mvrs_emp": {
+    "nRF": 0.25,
+    "nQD": 0.3399
+   },
+   "tqmc": {
+    "nRF": 0.275,
+    "nQD": 0.1774
+   },
+   "q_full": {
+    "nRF": 0.2,
+    "nQD": 0.2206
+   },
+   "q_part": {
+    "nRF": 0.3,
+    "nQD": 0.3033
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 1,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_1/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_1/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_1/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_1/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.43,
+   "tqmc": 16.95,
+   "q_full": 0.87,
+   "q_part": 0.92
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": 0.5,
+    "nQD": 0.3668
+   },
+   "tqmc": {
+    "nRF": 0.46,
+    "nQD": 0.1875
+   },
+   "q_full": {
+    "nRF": 0.515,
+    "nQD": 0.352
+   },
+   "q_part": {
+    "nRF": 0.47,
+    "nQD": 0.2541
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 10,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_10/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_10/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_10/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_10/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.24,
+   "tqmc": 13.2,
+   "q_full": 0.94,
+   "q_part": 0.99
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": 0.45,
+    "nQD": 0.3817
+   },
+   "tqmc": {
+    "nRF": 0.365,
+    "nQD": 0.3626
+   },
+   "q_full": {
+    "nRF": 0.43,
+    "nQD": 0.2687
+   },
+   "q_part": {
+    "nRF": 0.51,
+    "nQD": 0.5369
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 2,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": null,
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_2/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_2/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_2/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.36,
+   "tqmc": 13.99,
+   "q_full": 0.81,
+   "q_part": 1.18
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": 0.495,
+    "nQD": 0.2716
+   },
+   "q_full": {
+    "nRF": 0.43,
+    "nQD": 0.199
+   },
+   "q_part": {
+    "nRF": 0.41,
+    "nQD": 0.3353
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 3,
+  "trees": {
+   "sdm_mvrs": "/tmp/proj_pilot/data/full/onekp/c8_3/x.sdm_mvrs.tre",
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": null,
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_3/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_3/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_3/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.6,
+   "tqmc": 12.75,
+   "q_full": 0.74,
+   "q_part": 1.01
+  },
+  "score": {
+   "sdm_mvrs": {
+    "nRF": null
+   },
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": 0.365,
+    "nQD": 0.2588
+   },
+   "q_full": {
+    "nRF": 0.505,
+    "nQD": 0.3666
+   },
+   "q_part": {
+    "nRF": 0.52,
+    "nQD": 0.5002
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 4,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_4/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_4/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_4/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_4/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.19,
+   "tqmc": 16.63,
+   "q_full": 0.76,
+   "q_part": 0.76
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": 0.53,
+    "nQD": 0.2531
+   },
+   "tqmc": {
+    "nRF": 0.54,
+    "nQD": 0.2567
+   },
+   "q_full": {
+    "nRF": 0.49,
+    "nQD": 0.3226
+   },
+   "q_part": {
+    "nRF": 0.5,
+    "nQD": 0.3175
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 5,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c8_5/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_5/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_5/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_5/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_5/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.43,
+   "tqmc": 15.8,
+   "q_full": 0.93,
+   "q_part": 0.9
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.44,
+    "nQD": 0.2078
+   },
+   "mvrs_emp": {
+    "nRF": 0.45,
+    "nQD": 0.2291
+   },
+   "tqmc": {
+    "nRF": 0.39,
+    "nQD": 0.1868
+   },
+   "q_full": {
+    "nRF": 0.485,
+    "nQD": 0.3078
+   },
+   "q_part": {
+    "nRF": 0.455,
+    "nQD": 0.3226
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 6,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c8_6/x.mvrs_d2.tre",
+   "mvrs_emp": null,
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_6/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_6/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_6/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.29,
+   "tqmc": 12.85,
+   "q_full": 0.91,
+   "q_part": 0.98
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.38,
+    "nQD": 0.2412
+   },
+   "mvrs_emp": "FAIL",
+   "tqmc": {
+    "nRF": 0.3,
+    "nQD": 0.3021
+   },
+   "q_full": {
+    "nRF": 0.48,
+    "nQD": 0.3468
+   },
+   "q_part": {
+    "nRF": 0.485,
+    "nQD": 0.4897
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 7,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c8_7/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_7/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_7/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_7/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_7/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.22,
+   "tqmc": 16.42,
+   "q_full": 0.67,
+   "q_part": 0.8
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.45,
+    "nQD": 0.258
+   },
+   "mvrs_emp": {
+    "nRF": 0.46,
+    "nQD": 0.1998
+   },
+   "tqmc": {
+    "nRF": 0.505,
+    "nQD": 0.2547
+   },
+   "q_full": {
+    "nRF": 0.405,
+    "nQD": 0.2025
+   },
+   "q_part": {
+    "nRF": 0.415,
+    "nQD": 0.1505
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 8,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": null,
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_8/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_8/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_8/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_8/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.33,
+   "tqmc": 12.82,
+   "q_full": 0.73,
+   "q_part": 0.96
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": "FAIL",
+   "mvrs_emp": {
+    "nRF": 0.49,
+    "nQD": 0.4464
+   },
+   "tqmc": {
+    "nRF": 0.27,
+    "nQD": 0.2981
+   },
+   "q_full": {
+    "nRF": 0.47,
+    "nQD": 0.344
+   },
+   "q_part": {
+    "nRF": 0.47,
+    "nQD": 0.4478
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 9,
+  "trees": {
+   "sdm_mvrs": null,
+   "sdm_bionjs": null,
+   "add_fme": null,
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/c8_9/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/c8_9/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/c8_9/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/c8_9/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/c8_9/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 2.34,
+   "tqmc": 15.84,
+   "q_full": 0.78,
+   "q_part": 0.95
+  },
+  "score": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "sdm_mvrs": "FAIL",
+   "sdm_bionjs": "FAIL",
+   "add_fme": "FAIL",
+   "mvrs_d2": {
+    "nRF": 0.55,
+    "nQD": 0.2534
+   },
+   "mvrs_emp": {
+    "nRF": 0.52,
+    "nQD": 0.3528
+   },
+   "tqmc": {
+    "nRF": 0.425,
+    "nQD": 0.2099
+   },
+   "q_full": {
+    "nRF": 0.465,
+    "nQD": 0.2294
+   },
+   "q_part": {
+    "nRF": 0.38,
+    "nQD": 0.218
+   }
+  }
+ },
+ {
+  "cond": "full",
+  "rep": 1,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/full_1/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/full_1/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/full_1/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/full_1/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/full_1/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/full_1/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.51,
+   "tqmc": 25.64,
+   "q_full": 5.62,
+   "q_part": 5.53
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "mvrs_d2": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "mvrs_emp": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "tqmc": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "q_full": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "q_part": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 1,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_1/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_1/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_1/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_1/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_1/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_1/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.47,
+   "tqmc": 15.94,
+   "q_full": 5.44,
+   "q_part": 5.43
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.12,
+    "nQD": 0.0148
+   },
+   "mvrs_d2": {
+    "nRF": 0.09,
+    "nQD": 0.0115
+   },
+   "mvrs_emp": {
+    "nRF": 0.09,
+    "nQD": 0.0115
+   },
+   "tqmc": {
+    "nRF": 0.05,
+    "nQD": 0.0112
+   },
+   "q_full": {
+    "nRF": 0.1,
+    "nQD": 0.0114
+   },
+   "q_part": {
+    "nRF": 0.1,
+    "nQD": 0.0114
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 10,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_10/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_10/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_10/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_10/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_10/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_10/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.48,
+   "tqmc": 16.01,
+   "q_full": 5.36,
+   "q_part": 5.37
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "mvrs_d2": {
+    "nRF": 0.12,
+    "nQD": 0.0126
+   },
+   "mvrs_emp": {
+    "nRF": 0.1,
+    "nQD": 0.0115
+   },
+   "tqmc": {
+    "nRF": 0.05,
+    "nQD": 0.001
+   },
+   "q_full": {
+    "nRF": 0.08,
+    "nQD": 0.012
+   },
+   "q_part": {
+    "nRF": 0.08,
+    "nQD": 0.012
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 2,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_2/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_2/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_2/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_2/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_2/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_2/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.47,
+   "tqmc": 16.42,
+   "q_full": 5.45,
+   "q_part": 5.49
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.12,
+    "nQD": 0.0177
+   },
+   "mvrs_d2": {
+    "nRF": 0.09,
+    "nQD": 0.001
+   },
+   "mvrs_emp": {
+    "nRF": 0.1,
+    "nQD": 0.0019
+   },
+   "tqmc": {
+    "nRF": 0.11,
+    "nQD": 0.0168
+   },
+   "q_full": {
+    "nRF": 0.08,
+    "nQD": 0.0012
+   },
+   "q_part": {
+    "nRF": 0.08,
+    "nQD": 0.0012
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 3,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_3/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_3/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_3/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_3/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_3/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_3/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.5,
+   "tqmc": 16.23,
+   "q_full": 5.53,
+   "q_part": 5.42
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "mvrs_d2": {
+    "nRF": 0.05,
+    "nQD": 0.0021
+   },
+   "mvrs_emp": {
+    "nRF": 0.09,
+    "nQD": 0.0035
+   },
+   "tqmc": {
+    "nRF": 0.08,
+    "nQD": 0.0017
+   },
+   "q_full": {
+    "nRF": 0.07,
+    "nQD": 0.0048
+   },
+   "q_part": {
+    "nRF": 0.07,
+    "nQD": 0.0048
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 4,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_4/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_4/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_4/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_4/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_4/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_4/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.73,
+   "tqmc": 15.75,
+   "q_full": 5.49,
+   "q_part": 5.45
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "mvrs_d2": {
+    "nRF": 0.11,
+    "nQD": 0.0012
+   },
+   "mvrs_emp": {
+    "nRF": 0.12,
+    "nQD": 0.016
+   },
+   "tqmc": {
+    "nRF": 0.06,
+    "nQD": 0.0017
+   },
+   "q_full": {
+    "nRF": 0.08,
+    "nQD": 0.0006
+   },
+   "q_part": {
+    "nRF": 0.08,
+    "nQD": 0.0006
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 5,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_5/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_5/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_5/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_5/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_5/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_5/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.48,
+   "tqmc": 16.19,
+   "q_full": 5.57,
+   "q_part": 5.38
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.1,
+    "nQD": 0.0142
+   },
+   "mvrs_d2": {
+    "nRF": 0.11,
+    "nQD": 0.0168
+   },
+   "mvrs_emp": {
+    "nRF": 0.11,
+    "nQD": 0.0168
+   },
+   "tqmc": {
+    "nRF": 0.1,
+    "nQD": 0.0149
+   },
+   "q_full": {
+    "nRF": 0.09,
+    "nQD": 0.0158
+   },
+   "q_part": {
+    "nRF": 0.09,
+    "nQD": 0.0158
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 6,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_6/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_6/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_6/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_6/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_6/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_6/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.46,
+   "tqmc": 16.03,
+   "q_full": 5.54,
+   "q_part": 5.4
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.12,
+    "nQD": 0.0188
+   },
+   "mvrs_d2": {
+    "nRF": 0.08,
+    "nQD": 0.0006
+   },
+   "mvrs_emp": {
+    "nRF": 0.09,
+    "nQD": 0.0007
+   },
+   "tqmc": {
+    "nRF": 0.04,
+    "nQD": 0.0004
+   },
+   "q_full": {
+    "nRF": 0.05,
+    "nQD": 0.0002
+   },
+   "q_part": {
+    "nRF": 0.05,
+    "nQD": 0.0002
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 7,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_7/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_7/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_7/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_7/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_7/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_7/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.46,
+   "tqmc": 16.11,
+   "q_full": 5.54,
+   "q_part": 5.38
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "mvrs_d2": {
+    "nRF": 0.1,
+    "nQD": 0.0019
+   },
+   "mvrs_emp": {
+    "nRF": 0.11,
+    "nQD": 0.0059
+   },
+   "tqmc": {
+    "nRF": 0.03,
+    "nQD": 0.0001
+   },
+   "q_full": {
+    "nRF": 0.09,
+    "nQD": 0.0059
+   },
+   "q_part": {
+    "nRF": 0.09,
+    "nQD": 0.0059
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 8,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_8/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_8/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_8/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_8/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_8/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_8/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.48,
+   "tqmc": 15.78,
+   "q_full": 5.45,
+   "q_part": 5.57
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.12,
+    "nQD": 0.029
+   },
+   "mvrs_d2": {
+    "nRF": 0.11,
+    "nQD": 0.0056
+   },
+   "mvrs_emp": {
+    "nRF": 0.11,
+    "nQD": 0.0056
+   },
+   "tqmc": {
+    "nRF": 0.04,
+    "nQD": 0.0004
+   },
+   "q_full": {
+    "nRF": 0.09,
+    "nQD": 0.0049
+   },
+   "q_part": {
+    "nRF": 0.09,
+    "nQD": 0.0049
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 9,
+  "trees": {
+   "add_fme": "/tmp/proj_pilot/data/full/onekp/u2_9/x.add_fme.tre",
+   "mvrs_d2": "/tmp/proj_pilot/data/full/onekp/u2_9/x.mvrs_d2.tre",
+   "mvrs_emp": "/tmp/proj_pilot/data/full/onekp/u2_9/x.mvrs_emp.tre",
+   "tqmc": "/tmp/proj_pilot/data/full/onekp/u2_9/x.tqmc.tre",
+   "q_full": "/tmp/proj_pilot/data/full/onekp/u2_9/x.q_full.tre",
+   "q_part": "/tmp/proj_pilot/data/full/onekp/u2_9/x.q_part.tre"
+  },
+  "secs": {
+   "r_all": 0.46,
+   "tqmc": 15.96,
+   "q_full": 5.43,
+   "q_part": 5.57
+  },
+  "score": {
+   "add_fme": {
+    "nRF": null
+   },
+   "mvrs_d2": {
+    "nRF": null
+   },
+   "mvrs_emp": {
+    "nRF": null
+   },
+   "tqmc": {
+    "nRF": null
+   },
+   "q_full": {
+    "nRF": null
+   },
+   "q_part": {
+    "nRF": null
+   }
+  },
+  "self": {
+   "add_fme": {
+    "nRF": 0.09,
+    "nQD": 0.0015
+   },
+   "mvrs_d2": {
+    "nRF": 0.06,
+    "nQD": 0.0005
+   },
+   "mvrs_emp": {
+    "nRF": 0.07,
+    "nQD": 0.0009
+   },
+   "tqmc": {
+    "nRF": 0.04,
+    "nQD": 0.0157
+   },
+   "q_full": {
+    "nRF": 0.05,
+    "nQD": 0.0008
+   },
+   "q_part": {
+    "nRF": 0.05,
+    "nQD": 0.0008
+   }
+  }
+ }
+]

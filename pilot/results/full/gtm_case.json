@@ -1,0 +1,375 @@
+{
+ "rows": [
+  {
+   "ds": "pyron_Iguania",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 5,
+    "astrid_cal": 5
+   },
+   "secs": {
+    "astrid_sp": 9.9,
+    "astrid_cal": 9.9
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 11,
+     "genus": 23,
+     "nrf": 0.59
+    },
+    "asteroid": {
+     "family": 12,
+     "genus": 20,
+     "nrf": 0.583
+    },
+    "astrid_sp": {
+     "family": 10,
+     "genus": 20,
+     "nrf": 0.597
+    },
+    "astrid_cal": {
+     "family": 9,
+     "genus": 20,
+     "nrf": 0.585
+    },
+    "cast": {
+     "family": 12,
+     "genus": 22,
+     "nrf": 0.571
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 11,
+     "genus": 23,
+     "nrf": 0.583
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 10,
+     "genus": 22,
+     "nrf": 0.595
+    }
+   }
+  },
+  {
+   "ds": "pyron_Serpentes",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 8,
+    "astrid_cal": 8
+   },
+   "secs": {
+    "astrid_sp": 15.9,
+    "astrid_cal": 16.6
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 17,
+     "genus": 78,
+     "nrf": 0.609
+    },
+    "asteroid": {
+     "family": 21,
+     "genus": 74,
+     "nrf": 0.596
+    },
+    "astrid_sp": {
+     "family": 17,
+     "genus": 76,
+     "nrf": 0.609
+    },
+    "astrid_cal": {
+     "family": 14,
+     "genus": 70,
+     "nrf": 0.635
+    },
+    "cast": {
+     "family": 18,
+     "genus": 77,
+     "nrf": 0.598
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 18,
+     "genus": 77,
+     "nrf": 0.602
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 17,
+     "genus": 80,
+     "nrf": 0.601
+    }
+   }
+  },
+  {
+   "ds": "pyron_Squamata",
+   "unplaced": {
+    "astrid_sp": 2,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 31,
+    "astrid_cal": 30
+   },
+   "secs": {
+    "astrid_sp": 65.5,
+    "astrid_cal": 59.5
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 43,
+     "genus": 203,
+     "nrf": 0.593
+    },
+    "asteroid": {
+     "family": 43,
+     "genus": 208,
+     "nrf": 0.568
+    },
+    "astrid_sp": {
+     "family": 44,
+     "genus": 204,
+     "nrf": 0.584
+    },
+    "astrid_cal": {
+     "family": 40,
+     "genus": 193,
+     "nrf": 0.609
+    },
+    "cast": {
+     "family": 47,
+     "genus": 208,
+     "nrf": 0.556
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 42,
+     "genus": 205,
+     "nrf": 0.586
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 39,
+     "genus": 197,
+     "nrf": 0.597
+    }
+   }
+  },
+  {
+   "ds": "fish_Cichliformes_nuc",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 6,
+    "astrid_cal": 6
+   },
+   "secs": {
+    "astrid_sp": 13.3,
+    "astrid_cal": 13.4
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 1,
+     "genus": 34,
+     "nrf": 0.75
+    },
+    "asteroid": {
+     "family": 1,
+     "genus": 32,
+     "nrf": 0.765
+    },
+    "astrid_sp": {
+     "family": 1,
+     "genus": 30,
+     "nrf": 0.763
+    },
+    "astrid_cal": {
+     "family": 1,
+     "genus": 29,
+     "nrf": 0.774
+    },
+    "cast": {
+     "family": 1,
+     "genus": 32,
+     "nrf": 0.748
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 1,
+     "genus": 35,
+     "nrf": 0.765
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 1,
+     "genus": 34,
+     "nrf": 0.765
+    }
+   }
+  },
+  {
+   "ds": "fish_Cyprinodontiformes_nuc",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 2,
+    "astrid_cal": 2
+   },
+   "secs": {
+    "astrid_sp": 4.3,
+    "astrid_cal": 4.2
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 9,
+     "genus": 25,
+     "nrf": 0.389
+    },
+    "asteroid": {
+     "family": 9,
+     "genus": 26,
+     "nrf": 0.371
+    },
+    "astrid_sp": {
+     "family": 8,
+     "genus": 22,
+     "nrf": 0.406
+    },
+    "astrid_cal": {
+     "family": 8,
+     "genus": 23,
+     "nrf": 0.394
+    },
+    "cast": {
+     "family": 9,
+     "genus": 26,
+     "nrf": 0.366
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 8,
+     "genus": 25,
+     "nrf": 0.389
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 9,
+     "genus": 26,
+     "nrf": 0.389
+    }
+   }
+  },
+  {
+   "ds": "fish_Perciformes_nuc",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 9,
+    "astrid_cal": 8
+   },
+   "secs": {
+    "astrid_sp": 19.6,
+    "astrid_cal": 17.4
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 13,
+     "genus": 40,
+     "nrf": 0.688
+    },
+    "asteroid": {
+     "family": 11,
+     "genus": 42,
+     "nrf": 0.712
+    },
+    "astrid_sp": {
+     "family": 10,
+     "genus": 34,
+     "nrf": 0.721
+    },
+    "astrid_cal": {
+     "family": 7,
+     "genus": 29,
+     "nrf": 0.731
+    },
+    "cast": {
+     "family": 12,
+     "genus": 39,
+     "nrf": 0.695
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 11,
+     "genus": 39,
+     "nrf": 0.699
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 9,
+     "genus": 37,
+     "nrf": 0.704
+    }
+   }
+  },
+  {
+   "ds": "fish_Pleuronectiformes_nuc",
+   "unplaced": {
+    "astrid_sp": 0,
+    "astrid_cal": 0
+   },
+   "subsets": {
+    "astrid_sp": 1,
+    "astrid_cal": 1
+   },
+   "secs": {
+    "astrid_sp": 2.7,
+    "astrid_cal": 2.4
+   },
+   "failed": [],
+   "score": {
+    "astral": {
+     "family": 1,
+     "genus": 11,
+     "nrf": 0.697
+    },
+    "asteroid": {
+     "family": 2,
+     "genus": 11,
+     "nrf": 0.633
+    },
+    "astrid_sp": {
+     "family": 3,
+     "genus": 12,
+     "nrf": 0.661
+    },
+    "astrid_cal": {
+     "family": 3,
+     "genus": 12,
+     "nrf": 0.688
+    },
+    "cast": {
+     "family": 3,
+     "genus": 12,
+     "nrf": 0.624
+    },
+    "gtm_centroid_astrid_sp": {
+     "family": 1,
+     "genus": 11,
+     "nrf": 0.697
+    },
+    "gtm_centroid_astrid_cal": {
+     "family": 1,
+     "genus": 11,
+     "nrf": 0.697
+    }
+   }
+  }
+ ]
+}

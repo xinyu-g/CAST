@@ -1,0 +1,142 @@
+{
+ "Iguania": {
+  "astral": {
+   "n": 6,
+   "mean": -0.0228,
+   "wtl": [
+    5,
+    0,
+    1
+   ]
+  },
+  "asteroid": {
+   "n": 6,
+   "mean": -0.0103,
+   "wtl": [
+    5,
+    0,
+    1
+   ]
+  }
+ },
+ "Serpentes": {
+  "astral": {
+   "n": 6,
+   "mean": -0.012,
+   "wtl": [
+    5,
+    0,
+    1
+   ]
+  },
+  "asteroid": {
+   "n": 6,
+   "mean": -0.0028,
+   "wtl": [
+    3,
+    0,
+    3
+   ]
+  }
+ },
+ "Squamata": {
+  "astral": {
+   "n": 7,
+   "mean": -0.0384,
+   "wtl": [
+    7,
+    0,
+    0
+   ]
+  },
+  "asteroid": {
+   "n": 7,
+   "mean": -0.0133,
+   "wtl": [
+    7,
+    0,
+    0
+   ]
+  }
+ },
+ "Perciformes": {
+  "astral": {
+   "n": 21,
+   "mean": -0.0036,
+   "wtl": [
+    13,
+    2,
+    6
+   ]
+  },
+  "asteroid": {
+   "n": 21,
+   "mean": -0.0179,
+   "wtl": [
+    20,
+    0,
+    1
+   ]
+  }
+ },
+ "Cichliformes": {
+  "astral": {
+   "n": 13,
+   "mean": -0.0045,
+   "wtl": [
+    11,
+    1,
+    1
+   ]
+  },
+  "asteroid": {
+   "n": 13,
+   "mean": -0.0146,
+   "wtl": [
+    11,
+    0,
+    2
+   ]
+  }
+ },
+ "Cyprinodontiformes": {
+  "astral": {
+   "n": 11,
+   "mean": -0.0174,
+   "wtl": [
+    10,
+    0,
+    1
+   ]
+  },
+  "asteroid": {
+   "n": 11,
+   "mean": -0.0245,
+   "wtl": [
+    8,
+    1,
+    2
+   ]
+  }
+ },
+ "Pleuronectiformes": {
+  "astral": {
+   "n": 12,
+   "mean": -0.0719,
+   "wtl": [
+    12,
+    0,
+    0
+   ]
+  },
+  "asteroid": {
+   "n": 12,
+   "mean": -0.0238,
+   "wtl": [
+    9,
+    0,
+    3
+   ]
+  }
+ }
+}

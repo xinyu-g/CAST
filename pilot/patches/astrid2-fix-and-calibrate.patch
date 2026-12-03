@@ -1,0 +1,101 @@
+diff --git a/WORKSPACE b/WORKSPACE
+index f6eb835..cdaa6bb 100644
+--- a/WORKSPACE
++++ b/WORKSPACE
+@@ -1,4 +1,11 @@
+ load("@bazel_tools//tools/build_defs/repo:git.bzl", "git_repository")
++load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
++
++http_archive(
++    name = "bazel_skylib",
++    urls = ["https://github.com/bazelbuild/bazel-skylib/releases/download/1.0.3/bazel-skylib-1.0.3.tar.gz"],
++)
++
+ 
+ git_repository(
+     name = "com_github_nelhage_rules_boost",
+diff --git a/src/Args.hpp b/src/Args.hpp
+index add58d6..47267c5 100644
+--- a/src/Args.hpp
++++ b/src/Args.hpp
+@@ -18,6 +18,7 @@ struct Args {
+   std::vector<std::string> dms;
+ 
+   bool octal;
++  bool calibrate;
+ 
+   std::vector<std::string> java_opts;
+   bool stacksize_set = false;
+@@ -25,6 +26,7 @@ struct Args {
+   Args(int argc, char** argv) {
+     constant = 0;
+     octal = false;
++    calibrate = false;
+     cache = false;
+     for (int i = 1; i < argc; i++) {
+       std::string arg(argv[i]);
+@@ -73,6 +75,9 @@ struct Args {
+       else if (arg == "-c") {
+         octal=true;
+       }
++      else if (arg == "--calibrate") {
++        calibrate = true;
++      }
+       else if (arg == "-a" || arg == "--multind") {
+         multindfile = argv[i+1];
+ 	i++;
+diff --git a/src/astrid.cpp b/src/astrid.cpp
+index db80d16..8cdec61 100644
+--- a/src/astrid.cpp
++++ b/src/astrid.cpp
+@@ -108,15 +108,37 @@ void fill_in_const(DistanceMatrix& output, TaxonSet &ts,
+ }
+ 
+ void fill_in(DistanceMatrix &output, TaxonSet &ts, 
+-             const DistanceMatrix &dm, std::string tree) {
++             const DistanceMatrix &dm, std::string tree, bool calibrate = false) {
+   std::vector<std::string> trees;
+   trees.push_back(tree);
+   DistanceMatrix dm_tree = get_distance_matrix(ts, trees, NULL);
+ 
++  // Calibration: tree distances and averaged gene-tree distances are on different scales
++  // (ILS inflates gene-tree internode counts, pruning shrinks them). Fit dm ~ a + b * tree
++  // by least squares over observed off-diagonal pairs and fill with the fitted values.
++  double a = 0, b = 1;
++  if (calibrate) {
++    double n = 0, sx = 0, sy = 0, sxx = 0, sxy = 0;
++    for (size_t i = 0; i < ts.size(); i++) {
++      for (size_t j = i + 1; j < ts.size(); j++) {
++        if (dm.has(i, j)) {
++          double x = dm_tree(i, j), y = const_cast<DistanceMatrix &>(dm)(i, j);
++          n += 1; sx += x; sy += y; sxx += x * x; sxy += x * y;
++        }
++      }
++    }
++    double var = n * sxx - sx * sx;
++    if (n > 1 && var > 0) {
++      b = (n * sxy - sx * sy) / var;
++      a = (sy - b * sx) / n;
++    }
++    std::cerr << "Calibrated fill-in: a = " << a << ", b = " << b << std::endl;
++  }
++
+   for (size_t i = 0; i < ts.size(); i++) {
+     for (size_t j = i; j < ts.size(); j++) {
+       if (!dm.has(i, j)) {
+-        output(i, j) = dm_tree(i, j);
++        output(i, j) = std::max(0.0, a + b * dm_tree(i, j));  // internode distances cannot be negative
+         output.masked(i, j) = 1;
+       }
+     }
+@@ -194,8 +216,8 @@ int main(int argc, char **argv) {
+     bool delete_filledDM = false;
+     // fill in missing elements on second and later iterations
+     if (iter > 1 && missing) {
+-      filledDM = new DistanceMatrix(ts);
+-      fill_in(*filledDM, *species_ts, dm, tree);
++      filledDM = new DistanceMatrix(dm);  // patched: keep observed entries
++      fill_in(*filledDM, *species_ts, dm, tree, args.calibrate);
+       delete_filledDM = true;
+     } else if (args.constant != 0) {
+       filledDM = new DistanceMatrix(ts);

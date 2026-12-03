@@ -1,0 +1,44 @@
+# Raw and derived data: tens of GB, re-downloadable or regenerable.
+# Sources are listed in README.md.
+downloads/
+external/
+pilot/data/
+pilot/sp/
+pilot/sp_high/
+pilot/sp_mod/
+pilot/dl/
+pilot/bin/
+pilot/logs/
+
+# Oversized derived files
+pilot/research_linobj/*.pkl
+pilot/results/coverage_edges.json
+pilot/results/full/coverage_edges.json
+
+# Run logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+# Editor and OS
+.DS_Store
+~$*
+node_modules/
+
+# Raw data archive (re-downloadable; see README.md)
+Data_S2_geneTree_files.zip
+
+# large run logs (2026-11-28)
+pilot/logs_*.txt
+

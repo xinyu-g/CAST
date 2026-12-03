@@ -1,0 +1,127 @@
+{
+ "taxa": 771,
+ "loci": 1105,
+ "split_genes": 9306,
+ "split_taxa": 767,
+ "common_taxa": 767,
+ "studies": {
+  "Blaimer et al. (2020)": 76,
+  "Branstetter et al. (2017)": 111,
+  "Cruaud et al. (2019)": 9,
+  "Cruaud et al. (2021)": 10,
+  "Faircloth et al. (2015)": 13,
+  "Jasso-Martinez et al. (2022)": 142,
+  "Rasplus et al. (2020)": 6,
+  "Santos et al. (2021)": 11,
+  "Supeleto et al. (2020)": 13,
+  "this study": 370,
+  "backbone": 6
+ },
+ "studies_monophyletic_in_published": 1,
+ "studies_ge2": 11,
+ "groups": {
+  "family": 69,
+  "subfamily": 119
+ },
+ "refine_hybrid": {
+  "used": true,
+  "studies": 10,
+  "core_sizes": [
+   370,
+   142,
+   111,
+   76,
+   13,
+   13,
+   11,
+   10,
+   9,
+   6
+  ],
+  "shared": 6,
+  "guide_only": 4,
+  "unplaced_by_astral": 0,
+  "resolved_gtm": 0.9844,
+  "resolved_compatible": 0.987,
+  "resolved_final": 1.0
+ },
+ "refine_split": {
+  "used": true,
+  "studies": 10,
+  "core_sizes": [
+   370,
+   142,
+   111,
+   76,
+   13,
+   13,
+   11,
+   10,
+   9,
+   6
+  ],
+  "shared": 6,
+  "guide_only": 0,
+  "unplaced_by_astral": 0,
+  "resolved_gtm": 1.0,
+  "resolved_compatible": 1.0,
+  "resolved_final": 1.0
+ },
+ "matched_by_closest_name": {
+  "Aperilampus_sp_JRAS07798_101": "Aperilampus_sp_JRAS07798_0101",
+  "Chalcimerus_borceai_JRAS01317_301": "Chalcimerus _borceai_JRAS01317_0301",
+  "Hidryta_fusiventris_C0492": "Hidryta_fusiventris_CO492",
+  "Idarnes_incerta_JRAS06107_0389": "Idarnes_incertus_JRAS06107_0389",
+  "Isolia_sp_OSUC_698060": "Isolia_sp_OSUC698060",
+  "Janzenella_innupta_OSUC_264384": "Janzenella_innupta_OSUC264384",
+  "Monacon_sp_JRAS07775_189": "Monacon_sp_JRAS07775_0189",
+  "Phaeogenes_sp_BS_UCE_Ich212": "Phaeogenes_ss_sp_BS_UCE_Ich212",
+  "Prionyx_canadensis_BND831": "Prionyx_canadensis_BND831 \u00a7",
+  "Pristocerus_sp1_EX552": "Pristocera_sp1_EX552",
+  "Rhytidoponera_chalybaea_T000": "Rhytidoponera_chalybaea_",
+  "Ropronia_garmani_USNMENT0653896": "Ropronia_garmani_USMNENT0653896",
+  "Stilbula_cynipiformis_JRAS06279_0199": "Stilbula_cyniformis_JRAS06279_0199",
+  "Trassedia_n_sp_PSUC_FEM95969": "Trassedia_nsp_PSUC_FEM95969"
+ },
+ "common": {
+  "cast_locus": {
+   "family": 59,
+   "subfamily": 73,
+   "nrf_published": 0.3364
+  },
+  "astral_locus": {
+   "family": 57,
+   "subfamily": 71,
+   "nrf_published": 0.3874
+  },
+  "refined_hybrid": {
+   "family": 47,
+   "subfamily": 59,
+   "nrf_published": 0.4948
+  },
+  "cast_split": {
+   "family": 45,
+   "subfamily": 59,
+   "nrf_published": 0.4895
+  },
+  "refined_split": {
+   "family": 44,
+   "subfamily": 58,
+   "nrf_published": 0.5079
+  },
+  "astral_split": {
+   "family": 43,
+   "subfamily": 56,
+   "nrf_published": 0.5236
+  },
+  "published": {
+   "family": 60,
+   "subfamily": 76,
+   "nrf_published": 0.0
+  }
+ },
+ "nrf_refined_vs_cast": {
+  "hybrid": 0.4323,
+  "split": 0.1976
+ }
+}

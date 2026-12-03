@@ -1,0 +1,5042 @@
+[
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.3121,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6164,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7113,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7669,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.856,
+  "components": 7,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9036,
+  "components": 10,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9307,
+  "components": 11,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.3075,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.6087,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6867,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7523,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8358,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8812,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9083,
+  "components": 3,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.1879,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.5018,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5501,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.618,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7331,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7796,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8366,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.2184,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.4517,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5844,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6206,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7196,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7766,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8156,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.5188,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.5077,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6598,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7693,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8103,
+  "components": 6,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9212,
+  "components": 12,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9455,
+  "components": 14,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4962,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4958,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6867,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7523,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.7909,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8986,
+  "components": 3,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9228,
+  "components": 4,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.4343,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.4014,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4594,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6705,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7135,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8168,
+  "components": 3,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8212,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.4095,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.4077,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5535,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6428,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6935,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7964,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8228,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.2206,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6061,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6154,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7901,
+  "components": 6,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8784,
+  "components": 8,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9046,
+  "components": 10,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9329,
+  "components": 11,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.3055,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.5877,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.5855,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7695,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8562,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8824,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9099,
+  "components": 3,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.0974,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.4481,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4541,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6832,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7687,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7586,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8374,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.1263,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.5172,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.4752,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6699,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7503,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7745,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8246,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4853,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4703,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6754,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7139,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8519,
+  "components": 7,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9208,
+  "components": 9,
+  "taxa_in_no_gene": 17
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9517,
+  "components": 11,
+  "taxa_in_no_gene": 24
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4584,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.46,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6644,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.6949,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8299,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.898,
+  "components": 2,
+  "taxa_in_no_gene": 14
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9289,
+  "components": 4,
+  "taxa_in_no_gene": 21
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3034,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3002,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5392,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6051,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7636,
+  "components": 3,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8212,
+  "components": 3,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8212,
+  "components": 3,
+  "taxa_in_no_gene": 14
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3549,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.339,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5705,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6285,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7697,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8042,
+  "components": 2,
+  "taxa_in_no_gene": 11
+ },
+ {
+  "ils": "10M",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8212,
+  "components": 2,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.5147,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.5147,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.583,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.8107,
+  "components": 7,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8685,
+  "components": 8,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9263,
+  "components": 12,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9392,
+  "components": 12,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.5028,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.5038,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.5693,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7893,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8469,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.904,
+  "components": 3,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9166,
+  "components": 4,
+  "taxa_in_no_gene": 11
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3943,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.2675,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4552,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.677,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.724,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7984,
+  "components": 2,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8091,
+  "components": 2,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.4172,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3673,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.4511,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.7046,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7446,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7954,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8174,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.419,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.419,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7515,
+  "components": 4,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.758,
+  "components": 4,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8503,
+  "components": 7,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.8982,
+  "components": 8,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9465,
+  "components": 10,
+  "taxa_in_no_gene": 25
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4149,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4115,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.7335,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7356,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8293,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8758,
+  "components": 1,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9234,
+  "components": 2,
+  "taxa_in_no_gene": 21
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3123,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3196,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.6115,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6026,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7293,
+  "components": 2,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7705,
+  "components": 2,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8786,
+  "components": 6,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3539,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.2523,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5956,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5792,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7285,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7782,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8648,
+  "components": 1,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.5077,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.5077,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6432,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.8048,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8065,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9057,
+  "components": 9,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9295,
+  "components": 11,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.5234,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.522,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6329,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.785,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.785,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8834,
+  "components": 3,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9065,
+  "components": 2,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.378,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3471,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5251,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6596,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.6392,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8051,
+  "components": 4,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8446,
+  "components": 5,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3531,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3707,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5255,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6776,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6911,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8067,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8188,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4275,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4275,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7657,
+  "components": 5,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7657,
+  "components": 5,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8216,
+  "components": 6,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9253,
+  "components": 8,
+  "taxa_in_no_gene": 26
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.958,
+  "components": 10,
+  "taxa_in_no_gene": 32
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.418,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4194,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.7453,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7461,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8008,
+  "components": 1,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.9006,
+  "components": 2,
+  "taxa_in_no_gene": 21
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9352,
+  "components": 4,
+  "taxa_in_no_gene": 28
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.2725,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3335,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.6119,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6208,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.6925,
+  "components": 2,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8248,
+  "components": 2,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8352,
+  "components": 2,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.2594,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3525,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5703,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5877,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6642,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7994,
+  "components": 1,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "10M",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8331,
+  "components": 1,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.5131,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.5131,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6521,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7436,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.858,
+  "components": 6,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9218,
+  "components": 9,
+  "taxa_in_no_gene": 18
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9576,
+  "components": 11,
+  "taxa_in_no_gene": 28
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.5012,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4996,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.637,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7253,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8376,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8986,
+  "components": 2,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.935,
+  "components": 4,
+  "taxa_in_no_gene": 26
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3125,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3828,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4634,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6481,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7723,
+  "components": 3,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8222,
+  "components": 3,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8804,
+  "components": 5,
+  "taxa_in_no_gene": 17
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3331,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.443,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5158,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5954,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.759,
+  "components": 1,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8143,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8651,
+  "components": 1,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.259,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6147,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6147,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7816,
+  "components": 5,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8711,
+  "components": 7,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9014,
+  "components": 8,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9469,
+  "components": 13,
+  "taxa_in_no_gene": 14
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.2527,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.5982,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.5996,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.762,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8497,
+  "components": 1,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8794,
+  "components": 1,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9244,
+  "components": 5,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.1667,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.4869,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4901,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6539,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7091,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7818,
+  "components": 1,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8745,
+  "components": 4,
+  "taxa_in_no_gene": 11
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.2115,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.4909,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.4566,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6921,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7414,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7998,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "10M",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8347,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.3121,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6166,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7016,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7669,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.856,
+  "components": 7,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.904,
+  "components": 10,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9307,
+  "components": 11,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.3067,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.6036,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6893,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7485,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8347,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8812,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9085,
+  "components": 4,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.1974,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.5196,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5832,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6244,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7291,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7998,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8448,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.1446,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.5083,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5713,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5857,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7196,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7786,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 1,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.818,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.1655,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4943,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7071,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7764,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8325,
+  "components": 7,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9176,
+  "components": 10,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9489,
+  "components": 12,
+  "taxa_in_no_gene": 18
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.16,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4663,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6889,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7568,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8113,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8956,
+  "components": 2,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9265,
+  "components": 6,
+  "taxa_in_no_gene": 16
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.0414,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.2992,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5424,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6036,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.6772,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7812,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8412,
+  "components": 2,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.0275,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3709,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5376,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6412,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7014,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7782,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 2,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8444,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.3596,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6481,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6481,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.758,
+  "components": 4,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8438,
+  "components": 6,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9077,
+  "components": 9,
+  "taxa_in_no_gene": 11
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9586,
+  "components": 12,
+  "taxa_in_no_gene": 25
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.3547,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.6315,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6323,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7406,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8232,
+  "components": 1,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8851,
+  "components": 2,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9358,
+  "components": 7,
+  "taxa_in_no_gene": 20
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.2699,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.5325,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.4768,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.599,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7026,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7814,
+  "components": 3,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8699,
+  "components": 4,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.2158,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.518,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.455,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6257,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7358,
+  "components": 1,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7901,
+  "components": 1,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "500K",
+  "rep": 3,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8549,
+  "components": 1,
+  "taxa_in_no_gene": 11
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.5131,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.515,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6438,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7796,
+  "components": 6,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8541,
+  "components": 8,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9109,
+  "components": 10,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9424,
+  "components": 13,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.5012,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.6297,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6303,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.759,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.84,
+  "components": 2,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8883,
+  "components": 2,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9198,
+  "components": 5,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3121,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.4036,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.482,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6469,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7372,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7893,
+  "components": 3,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.7952,
+  "components": 3,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.4123,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3616,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5026,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6436,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.683,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8034,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 4,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8123,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4576,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.458,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6796,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7356,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8451,
+  "components": 7,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9061,
+  "components": 9,
+  "taxa_in_no_gene": 8
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.939,
+  "components": 11,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4451,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4457,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6622,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7174,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8238,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8838,
+  "components": 2,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9162,
+  "components": 4,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3127,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.2958,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5428,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6057,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7354,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8085,
+  "components": 3,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.859,
+  "components": 5,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3109,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3998,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5519,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5836,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7204,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7834,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 5,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8253,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4224,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4244,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6731,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7642,
+  "components": 5,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8455,
+  "components": 7,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9222,
+  "components": 10,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9473,
+  "components": 11,
+  "taxa_in_no_gene": 22
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4113,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4113,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6554,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.744,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8261,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8996,
+  "components": 3,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9251,
+  "components": 3,
+  "taxa_in_no_gene": 20
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3255,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3275,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5703,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.645,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7448,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8321,
+  "components": 1,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8616,
+  "components": 1,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.2891,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3398,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5602,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.624,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6869,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8127,
+  "components": 1,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 6,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8584,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4871,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4863,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7099,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7646,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8509,
+  "components": 7,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9127,
+  "components": 9,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9394,
+  "components": 11,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4786,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4749,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6925,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7465,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.8297,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8915,
+  "components": 2,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9166,
+  "components": 1,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.3333,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3768,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5794,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6388,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7368,
+  "components": 2,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7913,
+  "components": 2,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8127,
+  "components": 2,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3899,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3974,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.5515,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6808,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7255,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7891,
+  "components": 1,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 7,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.785,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.244,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.5824,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7428,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7428,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8376,
+  "components": 6,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9024,
+  "components": 8,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9554,
+  "components": 9,
+  "taxa_in_no_gene": 34
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.2382,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.5778,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.7352,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7307,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.815,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8802,
+  "components": 1,
+  "taxa_in_no_gene": 10
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9325,
+  "components": 5,
+  "taxa_in_no_gene": 27
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.2149,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.4606,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5697,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6095,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7424,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.7893,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.9,
+  "components": 7,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.1691,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.4416,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.6147,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.601,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.7287,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.7634,
+  "components": 1,
+  "taxa_in_no_gene": 4
+ },
+ {
+  "ils": "500K",
+  "rep": 8,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8792,
+  "components": 1,
+  "taxa_in_no_gene": 12
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.4705,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.4733,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.6384,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7467,
+  "components": 4,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8034,
+  "components": 5,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9133,
+  "components": 10,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9404,
+  "components": 11,
+  "taxa_in_no_gene": 16
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.4584,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.4584,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.6218,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7287,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.7842,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8907,
+  "components": 1,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.9174,
+  "components": 1,
+  "taxa_in_no_gene": 15
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.2309,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.3123,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.5451,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.5828,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.6889,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8156,
+  "components": 4,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.861,
+  "components": 5,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.3947,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.3493,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.519,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.5719,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6396,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8048,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 9,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.8453,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.92,
+  "missing": 0.3705,
+  "components": 2,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.75,
+  "missing": 0.6164,
+  "components": 3,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.5,
+  "missing": 0.7709,
+  "components": 4,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.35,
+  "missing": 0.7713,
+  "components": 4,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.25,
+  "missing": 0.8069,
+  "components": 5,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.15,
+  "missing": 0.9038,
+  "components": 10,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "none",
+  "cap": 0.1,
+  "missing": 0.9471,
+  "components": 13,
+  "taxa_in_no_gene": 13
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.92,
+  "missing": 0.361,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.75,
+  "missing": 0.6006,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.5,
+  "missing": 0.7743,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.35,
+  "missing": 0.7543,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.25,
+  "missing": 0.7869,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.15,
+  "missing": 0.8814,
+  "components": 2,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "B",
+  "cap": 0.1,
+  "missing": 0.924,
+  "components": 5,
+  "taxa_in_no_gene": 9
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.92,
+  "missing": 0.2735,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.75,
+  "missing": 0.462,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.5,
+  "missing": 0.6,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.35,
+  "missing": 0.6257,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.25,
+  "missing": 0.7028,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.15,
+  "missing": 0.8103,
+  "components": 4,
+  "taxa_in_no_gene": 6
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "O",
+  "cap": 0.1,
+  "missing": 0.8515,
+  "components": 5,
+  "taxa_in_no_gene": 7
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.92,
+  "missing": 0.4901,
+  "components": 1,
+  "taxa_in_no_gene": 0
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.75,
+  "missing": 0.5067,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.5,
+  "missing": 0.639,
+  "components": 1,
+  "taxa_in_no_gene": 1
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.35,
+  "missing": 0.6467,
+  "components": 1,
+  "taxa_in_no_gene": 2
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.25,
+  "missing": 0.6667,
+  "components": 1,
+  "taxa_in_no_gene": 3
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.15,
+  "missing": 0.8117,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ },
+ {
+  "ils": "500K",
+  "rep": 10,
+  "variant": "OB",
+  "cap": 0.1,
+  "missing": 0.844,
+  "components": 1,
+  "taxa_in_no_gene": 5
+ }
+]

@@ -1,0 +1,73 @@
+diff --git a/src/asteroid/Arguments.cpp b/src/asteroid/Arguments.cpp
+index 497065f..e586a66 100644
+--- a/src/asteroid/Arguments.cpp
++++ b/src/asteroid/Arguments.cpp
+@@ -31,6 +31,8 @@ Arguments::Arguments(int argc, char * argv[]):
+       inputWeights = std::string(argv[++i]);
+     } else if (arg == "-r" || arg == "--random-starting-trees") {
+       randomStartingTrees = static_cast<unsigned int>(atoi(argv[++i]));
++    } else if (arg == "-t" || arg == "--starting-tree") {
++      startingTreeFile = std::string(argv[++i]);
+     } else if (arg == "-b" || arg == "--bs-replicates") {
+       bootstrapReplicates = static_cast<unsigned int>(atoi(argv[++i]));
+     } else if (arg == "-p" || arg == "--prefix") {
+@@ -70,6 +72,7 @@ void Arguments::printHelp()
+   Logger::info << "Arguments:" << std::endl;
+   Logger::info << "-i | --input-gene-trees <STRING>      \t Path to file containing one gene tree per line, in newick format" << std::endl;
+   Logger::info << "-r | --random-starting-trees <INTEGER>\t Number of starting random trees. 0 to start from an ASTRID tree. Default value is 1." << std::endl;
++  Logger::info << "-t | --starting-tree <FILE>\t Start one search from each species tree in this file (one Newick per line) instead of random trees." << std::endl;
+   Logger::info << "-b | --bs-replicates <INTEGER>             \t Number of bootstrap trees to compute. Default is 0." << std::endl;
+   Logger::info << "--input-bs-gene-trees <STRING> | The set of gene trees used to perform boostrapping. If not set, the intput gene trees (-i) are used instead." << std::endl; 
+   Logger::info << "-p | --prefix <STRING>                \t Prefix for the output files." << std::endl;
+diff --git a/src/asteroid/Arguments.hpp b/src/asteroid/Arguments.hpp
+index 6affb5d..1e0bb9e 100644
+--- a/src/asteroid/Arguments.hpp
++++ b/src/asteroid/Arguments.hpp
+@@ -15,6 +15,7 @@ struct Arguments {
+   std::string inputBSGeneTreeFile;
+   std::string inputWeights;
+   unsigned int randomStartingTrees;
++  std::string startingTreeFile;
+   unsigned int bootstrapReplicates;
+   std::string prefix;
+   
+diff --git a/src/asteroid/asteroid.cpp b/src/asteroid/asteroid.cpp
+index 09edc0f..f87bdb8 100644
+--- a/src/asteroid/asteroid.cpp
++++ b/src/asteroid/asteroid.cpp
+@@ -1,4 +1,5 @@
+ #include <iostream>
++#include <fstream>
+ #include <corax/corax.h>
+ 
+ #include <IO/Logger.hpp>
+@@ -591,7 +592,28 @@ int main(int argc, char * argv[])
+     generateRandomSpeciesTrees(instance.speciesLabels, 
+         instance.speciesToSpid,
+         std::max(arg.randomStartingTrees, 1u));
+-  if (arg.randomStartingTrees < 1) {
++  if (!arg.startingTreeFile.empty()) {
++    // user-provided starting trees, one Newick per line: index the leaves like generateRandomSpeciesTree does
++    startingSpeciesTrees.clear();
++    std::ifstream startIs(arg.startingTreeFile);
++    std::string line;
++    while (std::getline(startIs, line)) {
++      if (line.find('(') == std::string::npos) {
++        continue;
++      }
++      auto userTree = std::make_shared<PLLUnrootedTree>(line, false);
++      userTree->reindexLeaves(instance.speciesToSpid);
++      for (auto leaf: userTree->getLeaves()) {
++        intptr_t spid = static_cast<intptr_t>(leaf->node_index);
++        leaf->data = reinterpret_cast<void*>(spid);
++      }
++      startingSpeciesTrees.push_back(userTree);
++    }
++    if (startingSpeciesTrees.empty()) {
++      Logger::error << "No tree found in " << arg.startingTreeFile << std::endl;
++      return 1;
++    }
++  } else if (arg.randomStartingTrees < 1) {
+     optimize(*startingSpeciesTrees[0], 
+           instance.perCoreGeneCells,
+           getPerCoreUniformSampling(K),

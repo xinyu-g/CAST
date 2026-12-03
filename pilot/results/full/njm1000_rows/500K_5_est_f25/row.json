@@ -1,0 +1,20 @@
+{
+ "run": "500K_5_est_f25",
+ "cond": "f25",
+ "rep": 5,
+ "ils": "500K",
+ "skipped": "scope cut to reps 1-2 (2026-11-29)",
+ "score": {
+  "cast": {
+   "nRF": null,
+   "skipped": true
+  }
+ },
+ "fail": {
+  "astral": "skipped",
+  "astral4": "skipped",
+  "asteroid": "skipped"
+ },
+ "secs": {},
+ "missing_frac": null
+}

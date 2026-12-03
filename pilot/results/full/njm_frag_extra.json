@@ -1,0 +1,10922 @@
+[
+ {
+  "run": "10M_10_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2551,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.91,
+   "astrid2": 1.1,
+   "tri": 0.81,
+   "asteroid_r0": 2.09,
+   "astral4": 22.07,
+   "mf": 23.03,
+   "ae": 169.05
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 2.826,
+    "imputed_max": 17.874,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 6.269,
+    "imputed_max": 16.731,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 1.0,
+   "astrid2": 1.03,
+   "tri": 0.78,
+   "asteroid_r0": 1.76,
+   "astral4": 21.27,
+   "mf": 19.01,
+   "ae": 166.95
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 1.67,
+    "imputed_max": 25.027,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 5.848,
+    "imputed_max": 15.718,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_10_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6429,
+    "nFN": 0.6429,
+    "nFP": 0.6429,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.63,
+   "astrid2": 1.13,
+   "tri": 0.85,
+   "asteroid_r0": 0.97,
+   "astral4": 8.28,
+   "mf": 12.12,
+   "ae": 167.23
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": -0.01,
+    "imputed_max": 13.144,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 3.247,
+    "imputed_max": 11.037,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0408,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.69,
+   "astrid2": 0.71,
+   "tri": 0.7,
+   "asteroid_r0": 1.66,
+   "astral4": 16.63,
+   "mf": 21.91,
+   "ae": 170.08
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.75,
+    "imputed_min": 3.33,
+    "imputed_max": 18.858,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.75,
+    "imputed_min": 5.064,
+    "imputed_max": 17.582,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.48,
+   "astrid2": 1.04,
+   "tri": 0.7,
+   "asteroid_r0": 1.43,
+   "astral4": 13.93,
+   "mf": 18.81,
+   "ae": 167.18
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.8,
+    "imputed_min": 1.97,
+    "imputed_max": 17.69,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.8,
+    "imputed_min": 3.91,
+    "imputed_max": 15.012,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_10_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.8,
+   "astrid2": 0.99,
+   "tri": 0.81,
+   "asteroid_r0": 1.36,
+   "astral4": 7.66,
+   "mf": 12.34,
+   "ae": 163.93
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 13.0,
+    "imputed_min": -1.224,
+    "imputed_max": 12.339,
+    "negative": 6
+   },
+   "ae": {
+    "scale": 13.0,
+    "imputed_min": 4.443,
+    "imputed_max": 9.615,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.53,
+   "astrid2": 0.86,
+   "tri": 0.85,
+   "asteroid_r0": 2.13,
+   "astral4": 23.97,
+   "mf": 23.32,
+   "ae": 164.67
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 2.873,
+    "imputed_max": 15.931,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 5.155,
+    "imputed_max": 14.336,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.43,
+   "astrid2": 0.66,
+   "tri": 0.93,
+   "asteroid_r0": 2.13,
+   "astral4": 10.5,
+   "mf": 19.43,
+   "ae": 164.29
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 2.0,
+    "imputed_max": 18.317,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 2.366,
+    "imputed_max": 12.532,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 0.73,
+   "tri": 0.93,
+   "asteroid_r0": 1.43,
+   "astral4": 4.7,
+   "mf": 12.82,
+   "ae": 168.31
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 1.112,
+    "imputed_max": 12.43,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 3.036,
+    "imputed_max": 10.502,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0408,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.7,
+   "tri": 0.92,
+   "asteroid_r0": 2.48,
+   "astral4": 22.53,
+   "mf": 24.02,
+   "ae": 164.48
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.666666666666668,
+    "imputed_min": 1.498,
+    "imputed_max": 17.036,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.666666666666668,
+    "imputed_min": 4.097,
+    "imputed_max": 14.556,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2755,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 1.09,
+   "astrid2": 1.39,
+   "tri": 0.82,
+   "asteroid_r0": 1.59,
+   "astral4": 22.09,
+   "mf": 19.27,
+   "ae": 167.53
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.971,
+    "imputed_max": 15.873,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 2.259,
+    "imputed_max": 13.672,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_1_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6429,
+    "nFN": 0.6429,
+    "nFP": 0.6429,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.76,
+   "astrid2": 0.86,
+   "tri": 0.73,
+   "asteroid_r0": 0.95,
+   "astral4": 15.91,
+   "mf": 12.08,
+   "ae": 168.7
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.577,
+    "imputed_max": 12.92,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 1.552,
+    "imputed_max": 11.23,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 1.39,
+   "astrid2": 0.99,
+   "tri": 0.75,
+   "asteroid_r0": 1.72,
+   "astral4": 25.9,
+   "mf": 21.98,
+   "ae": 167.49
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 2.907,
+    "imputed_max": 17.372,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 5.007,
+    "imputed_max": 14.333,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6531,
+    "nFN": 0.6531,
+    "nFP": 0.6531,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.42,
+   "astrid2": 0.84,
+   "tri": 0.81,
+   "asteroid_r0": 1.94,
+   "astral4": 19.34,
+   "mf": 19.08,
+   "ae": 171.06
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 1.529,
+    "imputed_max": 15.12,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 4.448,
+    "imputed_max": 13.163,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6429,
+    "nFN": 0.6429,
+    "nFP": 0.6429,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 0.78,
+   "tri": 0.69,
+   "asteroid_r0": 1.53,
+   "astral4": 4.95,
+   "mf": 12.84,
+   "ae": 170.89
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.65,
+    "imputed_max": 12.245,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 3.112,
+    "imputed_max": 9.721,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.87,
+   "astrid2": 1.01,
+   "tri": 0.76,
+   "asteroid_r0": 1.6,
+   "astral4": 14.81,
+   "mf": 22.57,
+   "ae": 166.6
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.666666666666668,
+    "imputed_min": 2.396,
+    "imputed_max": 23.627,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.666666666666668,
+    "imputed_min": 5.096,
+    "imputed_max": 19.602,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2755,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.53,
+   "astrid2": 0.9,
+   "tri": 0.76,
+   "asteroid_r0": 2.02,
+   "astral4": 14.83,
+   "mf": 18.31,
+   "ae": 167.04
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 1.291,
+    "imputed_max": 16.418,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 3.641,
+    "imputed_max": 14.514,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_2_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 1.07,
+   "tri": 0.98,
+   "asteroid_r0": 1.13,
+   "astral4": 3.92,
+   "mf": 13.74,
+   "ae": 161.23
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 13.0,
+    "imputed_min": -0.9,
+    "imputed_max": 11.923,
+    "negative": 5
+   },
+   "ae": {
+    "scale": 13.0,
+    "imputed_min": 2.358,
+    "imputed_max": 10.658,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.49,
+   "astrid2": 0.8,
+   "tri": 0.78,
+   "asteroid_r0": 2.73,
+   "astral4": 25.32,
+   "mf": 22.8,
+   "ae": 171.74
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.5,
+    "imputed_min": 3.115,
+    "imputed_max": 14.97,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.5,
+    "imputed_min": 5.192,
+    "imputed_max": 13.001,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.43,
+   "astrid2": 0.74,
+   "tri": 0.73,
+   "asteroid_r0": 1.81,
+   "astral4": 23.94,
+   "mf": 18.64,
+   "ae": 167.62
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": -0.043,
+    "imputed_max": 14.631,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 5.537,
+    "imputed_max": 12.106,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.98,
+   "astrid2": 0.92,
+   "tri": 0.77,
+   "asteroid_r0": 1.55,
+   "astral4": 8.47,
+   "mf": 12.21,
+   "ae": 162.76
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 1.125,
+    "imputed_max": 12.821,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 1.688,
+    "imputed_max": 10.273,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.54,
+   "astrid2": 0.75,
+   "tri": 0.79,
+   "asteroid_r0": 1.99,
+   "astral4": 15.87,
+   "mf": 25.45,
+   "ae": 159.67
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.401273885350317,
+    "imputed_min": 3.098,
+    "imputed_max": 14.973,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.401273885350317,
+    "imputed_min": 5.472,
+    "imputed_max": 13.417,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.57,
+   "tri": 0.89,
+   "asteroid_r0": 2.03,
+   "astral4": 15.01,
+   "mf": 20.31,
+   "ae": 162.77
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.5,
+    "imputed_min": 0.55,
+    "imputed_max": 15.505,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.5,
+    "imputed_min": 3.247,
+    "imputed_max": 13.577,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_3_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 0.78,
+   "tri": 0.91,
+   "asteroid_r0": 1.02,
+   "astral4": 13.56,
+   "mf": 12.3,
+   "ae": 167.82
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 12.25,
+    "imputed_min": 0.236,
+    "imputed_max": 11.451,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 12.25,
+    "imputed_min": 3.619,
+    "imputed_max": 9.345,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2755,
+    "nFN": 0.2755,
+    "nFP": 0.2755,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2551,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2653,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.48,
+   "astrid2": 0.61,
+   "tri": 1.3,
+   "asteroid_r0": 4.84,
+   "astral4": 19.69,
+   "mf": 24.39,
+   "ae": 163.29
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 21.0,
+    "imputed_min": 4.517,
+    "imputed_max": 20.468,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 21.0,
+    "imputed_min": 3.841,
+    "imputed_max": 17.337,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5918,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 1.01,
+   "astrid2": 1.29,
+   "tri": 0.8,
+   "asteroid_r0": 2.48,
+   "astral4": 28.32,
+   "mf": 19.73,
+   "ae": 168.29
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 23.0,
+    "imputed_min": 2.38,
+    "imputed_max": 19.75,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 23.0,
+    "imputed_min": 3.818,
+    "imputed_max": 16.415,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.55,
+   "astrid2": 0.92,
+   "tri": 1.01,
+   "asteroid_r0": 1.49,
+   "astral4": 4.93,
+   "mf": 12.3,
+   "ae": 170.62
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": -0.145,
+    "imputed_max": 16.704,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 4.407,
+    "imputed_max": 9.633,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.96,
+   "astrid2": 1.18,
+   "tri": 0.74,
+   "asteroid_r0": 2.77,
+   "astral4": 16.8,
+   "mf": 21.27,
+   "ae": 165.32
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.666666666666668,
+    "imputed_min": 3.732,
+    "imputed_max": 19.316,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.666666666666668,
+    "imputed_min": 5.844,
+    "imputed_max": 17.332,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9796,
+    "nFN": 0.9796,
+    "nFP": 0.9796,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2551,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.84,
+   "tri": 0.82,
+   "asteroid_r0": 2.84,
+   "astral4": 11.1,
+   "mf": 18.25,
+   "ae": 171.8
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.6,
+    "imputed_min": 1.875,
+    "imputed_max": 22.104,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.6,
+    "imputed_min": 4.551,
+    "imputed_max": 16.735,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_4_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5918,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.87,
+   "tri": 0.75,
+   "asteroid_r0": 1.14,
+   "astral4": 10.08,
+   "mf": 13.45,
+   "ae": 169.14
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.788,
+    "imputed_max": 12.488,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 2.162,
+    "imputed_max": 11.192,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2653,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.62,
+   "astrid2": 0.73,
+   "tri": 1.02,
+   "asteroid_r0": 3.43,
+   "astral4": 18.88,
+   "mf": 24.13,
+   "ae": 167.89
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 4.021,
+    "imputed_max": 15.983,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 5.521,
+    "imputed_max": 14.065,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.92,
+   "astrid2": 0.82,
+   "tri": 0.78,
+   "asteroid_r0": 2.17,
+   "astral4": 25.58,
+   "mf": 19.4,
+   "ae": 174.66
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.5,
+    "imputed_min": 1.955,
+    "imputed_max": 15.365,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.5,
+    "imputed_min": 5.451,
+    "imputed_max": 12.845,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.949,
+    "nFN": 0.949,
+    "nFP": 0.949,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 1.11,
+   "tri": 0.84,
+   "asteroid_r0": 1.43,
+   "astral4": 11.86,
+   "mf": 12.65,
+   "ae": 173.6
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 1.01,
+    "imputed_max": 12.354,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 2.75,
+    "imputed_max": 10.4,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.74,
+   "tri": 0.88,
+   "asteroid_r0": 2.48,
+   "astral4": 14.1,
+   "mf": 22.51,
+   "ae": 174.9
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.2,
+    "imputed_min": 2.588,
+    "imputed_max": 17.813,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.2,
+    "imputed_min": 4.76,
+    "imputed_max": 16.285,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1735,
+    "nFN": 0.1735,
+    "nFP": 0.1735,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.6,
+   "astrid2": 0.83,
+   "tri": 0.81,
+   "asteroid_r0": 3.14,
+   "astral4": 15.48,
+   "mf": 19.2,
+   "ae": 167.52
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 0.996,
+    "imputed_max": 17.923,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 3.881,
+    "imputed_max": 15.313,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_5_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.68,
+   "tri": 0.8,
+   "asteroid_r0": 1.21,
+   "astral4": 11.2,
+   "mf": 13.39,
+   "ae": 166.1
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 0.668,
+    "imputed_max": 14.453,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 2.629,
+    "imputed_max": 11.203,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.45,
+   "astrid2": 0.66,
+   "tri": 1.08,
+   "asteroid_r0": 3.07,
+   "astral4": 25.95,
+   "mf": 22.27,
+   "ae": 169.01
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 2.762,
+    "imputed_max": 16.516,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 6.113,
+    "imputed_max": 13.882,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2653,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.54,
+   "astrid2": 0.72,
+   "tri": 0.83,
+   "asteroid_r0": 1.97,
+   "astral4": 29.51,
+   "mf": 19.47,
+   "ae": 173.3
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 1.493,
+    "imputed_max": 14.086,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 5.003,
+    "imputed_max": 12.66,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 1.07,
+   "tri": 0.77,
+   "asteroid_r0": 1.85,
+   "astral4": 6.07,
+   "mf": 13.69,
+   "ae": 169.92
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": -0.003,
+    "imputed_max": 12.684,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 2.319,
+    "imputed_max": 10.085,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0306,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0306,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0204,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.0102,
+    "nFN": 0.0102,
+    "nFP": 0.0102,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0,
+    "nFN": 0.0,
+    "nFP": 0.0,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0306,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.75,
+   "tri": 1.13,
+   "asteroid_r0": 2.4,
+   "astral4": 17.75,
+   "mf": 24.43,
+   "ae": 164.37
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 2.854,
+    "imputed_max": 18.381,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 3.85,
+    "imputed_max": 16.222,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1429,
+    "nFN": 0.1429,
+    "nFP": 0.1429,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.43,
+   "astrid2": 0.89,
+   "tri": 0.87,
+   "asteroid_r0": 1.49,
+   "astral4": 12.91,
+   "mf": 20.0,
+   "ae": 166.35
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.5,
+    "imputed_min": 0.831,
+    "imputed_max": 15.432,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.5,
+    "imputed_min": 2.551,
+    "imputed_max": 13.998,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_6_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 0.92,
+   "tri": 0.99,
+   "asteroid_r0": 1.75,
+   "astral4": 8.44,
+   "mf": 13.37,
+   "ae": 168.76
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.366,
+    "imputed_max": 14.564,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 1.478,
+    "imputed_max": 12.131,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1939,
+    "nFN": 0.1939,
+    "nFP": 0.1939,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.56,
+   "astrid2": 0.91,
+   "tri": 0.8,
+   "asteroid_r0": 3.36,
+   "astral4": 26.44,
+   "mf": 23.79,
+   "ae": 172.67
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 3.327,
+    "imputed_max": 13.139,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 5.401,
+    "imputed_max": 12.375,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.55,
+   "astrid2": 0.96,
+   "tri": 0.95,
+   "asteroid_r0": 4.39,
+   "astral4": 11.31,
+   "mf": 19.08,
+   "ae": 173.51
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 1.259,
+    "imputed_max": 13.497,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 4.849,
+    "imputed_max": 11.395,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9286,
+    "nFN": 0.9286,
+    "nFP": 0.9286,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.43,
+   "astrid2": 0.66,
+   "tri": 0.71,
+   "asteroid_r0": 1.15,
+   "astral4": 9.15,
+   "mf": 14.13,
+   "ae": 168.45
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.607,
+    "imputed_max": 15.702,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 3.323,
+    "imputed_max": 9.608,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0204,
+    "nFN": 0.0204,
+    "nFP": 0.0204,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0306,
+    "nFN": 0.0306,
+    "nFP": 0.0306,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0918,
+    "nFN": 0.0918,
+    "nFP": 0.0918,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.88,
+   "astrid2": 0.99,
+   "tri": 0.84,
+   "asteroid_r0": 2.4,
+   "astral4": 13.09,
+   "mf": 22.45,
+   "ae": 166.6
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.5,
+    "imputed_min": 3.366,
+    "imputed_max": 14.941,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.5,
+    "imputed_min": 4.197,
+    "imputed_max": 12.566,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1531,
+    "nFN": 0.1531,
+    "nFP": 0.1531,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.49,
+   "astrid2": 0.81,
+   "tri": 0.74,
+   "asteroid_r0": 1.5,
+   "astral4": 11.33,
+   "mf": 19.05,
+   "ae": 174.49
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.75,
+    "imputed_min": 1.776,
+    "imputed_max": 14.377,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.75,
+    "imputed_min": 4.394,
+    "imputed_max": 12.439,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_7_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.93,
+   "astrid2": 0.85,
+   "tri": 0.77,
+   "asteroid_r0": 1.09,
+   "astral4": 8.14,
+   "mf": 12.65,
+   "ae": 174.37
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 12.0,
+    "imputed_min": 0.815,
+    "imputed_max": 11.086,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 12.0,
+    "imputed_min": 2.419,
+    "imputed_max": 9.49,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.73,
+   "astrid2": 0.91,
+   "tri": 0.84,
+   "asteroid_r0": 2.42,
+   "astral4": 23.9,
+   "mf": 24.05,
+   "ae": 173.74
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.0,
+    "imputed_min": 3.266,
+    "imputed_max": 18.426,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.0,
+    "imputed_min": 6.226,
+    "imputed_max": 16.175,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.65,
+   "astrid2": 1.25,
+   "tri": 0.76,
+   "asteroid_r0": 2.81,
+   "astral4": 19.89,
+   "mf": 20.15,
+   "ae": 164.65
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 2.168,
+    "imputed_max": 16.533,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 4.374,
+    "imputed_max": 14.631,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.49,
+   "astrid2": 1.02,
+   "tri": 0.81,
+   "asteroid_r0": 1.94,
+   "astral4": 5.35,
+   "mf": 12.5,
+   "ae": 166.66
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 0.416,
+    "imputed_max": 13.751,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 2.818,
+    "imputed_max": 11.444,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0408,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0612,
+    "nFN": 0.0612,
+    "nFP": 0.0612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.1122,
+    "nFN": 0.1122,
+    "nFP": 0.1122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0408,
+    "nFN": 0.0408,
+    "nFP": 0.0408,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.051,
+    "nFN": 0.051,
+    "nFP": 0.051,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.68,
+   "astrid2": 0.95,
+   "tri": 0.67,
+   "asteroid_r0": 1.9,
+   "astral4": 15.35,
+   "mf": 21.48,
+   "ae": 171.99
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.0,
+    "imputed_min": 3.21,
+    "imputed_max": 22.15,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.0,
+    "imputed_min": 4.89,
+    "imputed_max": 18.824,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2245,
+    "nFN": 0.2245,
+    "nFP": 0.2245,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1633,
+    "nFN": 0.1633,
+    "nFP": 0.1633,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2041,
+    "nFN": 0.2041,
+    "nFP": 0.2041,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 0.74,
+   "tri": 0.78,
+   "asteroid_r0": 2.19,
+   "astral4": 21.2,
+   "mf": 19.35,
+   "ae": 175.19
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 23.0,
+    "imputed_min": 1.962,
+    "imputed_max": 19.857,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 23.0,
+    "imputed_min": 3.829,
+    "imputed_max": 16.367,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_8_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.68,
+   "astrid2": 0.96,
+   "tri": 0.68,
+   "asteroid_r0": 1.27,
+   "astral4": 7.86,
+   "mf": 12.81,
+   "ae": 175.19
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 12.75,
+    "imputed_min": -1.716,
+    "imputed_max": 12.296,
+    "negative": 5
+   },
+   "ae": {
+    "scale": 12.75,
+    "imputed_min": 3.036,
+    "imputed_max": 11.419,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.2857,
+    "nFN": 0.2857,
+    "nFP": 0.2857,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.53,
+   "astrid2": 0.75,
+   "tri": 0.73,
+   "asteroid_r0": 2.38,
+   "astral4": 34.09,
+   "mf": 23.4,
+   "ae": 164.26
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.666666666666668,
+    "imputed_min": 3.686,
+    "imputed_max": 18.83,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.666666666666668,
+    "imputed_min": 6.694,
+    "imputed_max": 16.253,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.95,
+   "astrid2": 1.14,
+   "tri": 0.82,
+   "asteroid_r0": 1.76,
+   "astral4": 43.84,
+   "mf": 19.37,
+   "ae": 163.12
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 1.072,
+    "imputed_max": 16.801,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 3.544,
+    "imputed_max": 15.018,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.77,
+   "tri": 0.85,
+   "asteroid_r0": 1.33,
+   "astral4": 13.2,
+   "mf": 13.36,
+   "ae": 175.56
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.597,
+    "imputed_max": 12.879,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 2.956,
+    "imputed_max": 10.913,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.0714,
+    "nFN": 0.0714,
+    "nFP": 0.0714,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.0816,
+    "nFN": 0.0816,
+    "nFP": 0.0816,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1224,
+    "nFN": 0.1224,
+    "nFP": 0.1224,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.102,
+    "nFN": 0.102,
+    "nFP": 0.102,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.1327,
+    "nFN": 0.1327,
+    "nFP": 0.1327,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.81,
+   "astrid2": 1.26,
+   "tri": 0.86,
+   "asteroid_r0": 2.29,
+   "astral4": 17.72,
+   "mf": 24.69,
+   "ae": 169.62
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.5,
+    "imputed_min": 2.695,
+    "imputed_max": 19.078,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.5,
+    "imputed_min": 3.448,
+    "imputed_max": 16.543,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2449,
+    "nFN": 0.2449,
+    "nFP": 0.2449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2347,
+    "nFN": 0.2347,
+    "nFP": 0.2347,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.2551,
+    "nFN": 0.2551,
+    "nFP": 0.2551,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.75,
+   "tri": 0.83,
+   "asteroid_r0": 1.7,
+   "astral4": 20.54,
+   "mf": 21.66,
+   "ae": 172.33
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.0,
+    "imputed_min": 1.497,
+    "imputed_max": 19.901,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.0,
+    "imputed_min": 3.335,
+    "imputed_max": 17.755,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "10M_9_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.66,
+   "astrid2": 1.05,
+   "tri": 0.66,
+   "asteroid_r0": 0.96,
+   "astral4": 7.47,
+   "mf": 12.67,
+   "ae": 169.44
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "10M",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.487,
+    "imputed_max": 14.616,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 3.043,
+    "imputed_max": 13.282,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.73,
+   "astrid2": 0.83,
+   "tri": 0.88,
+   "asteroid_r0": 3.69,
+   "astral4": 37.1,
+   "mf": 22.53,
+   "ae": 172.92
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.0,
+    "imputed_min": 7.05,
+    "imputed_max": 21.308,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.0,
+    "imputed_min": 9.757,
+    "imputed_max": 13.683,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.83,
+   "tri": 1.04,
+   "asteroid_r0": 2.77,
+   "astral4": 17.08,
+   "mf": 22.64,
+   "ae": 173.38
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 21.0,
+    "imputed_min": 3.539,
+    "imputed_max": 18.274,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 21.0,
+    "imputed_min": 4.38,
+    "imputed_max": 13.611,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.9286,
+    "nFN": 0.9286,
+    "nFP": 0.9286,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9796,
+    "nFN": 0.9796,
+    "nFP": 0.9796,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.72,
+   "tri": 1.05,
+   "asteroid_r0": 1.32,
+   "astral4": 5.23,
+   "mf": 13.16,
+   "ae": 184.3
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 1.234,
+    "imputed_max": 17.467,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 2.053,
+    "imputed_max": 12.674,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.79,
+   "tri": 0.77,
+   "asteroid_r0": 2.99,
+   "astral4": 56.81,
+   "mf": 22.13,
+   "ae": 173.77
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 4.984,
+    "imputed_max": 15.556,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 8.323,
+    "imputed_max": 12.856,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.65,
+   "astrid2": 0.85,
+   "tri": 0.61,
+   "asteroid_r0": 2.39,
+   "astral4": 18.85,
+   "mf": 18.56,
+   "ae": 185.97
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.5,
+    "imputed_min": 2.328,
+    "imputed_max": 21.16,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.5,
+    "imputed_min": 6.074,
+    "imputed_max": 11.519,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_10_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.949,
+    "nFN": 0.949,
+    "nFP": 0.949,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.61,
+   "tri": 1.16,
+   "asteroid_r0": 1.41,
+   "astral4": 7.53,
+   "mf": 13.47,
+   "ae": 173.29
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 10,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 13.0,
+    "imputed_min": -0.734,
+    "imputed_max": 18.376,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 13.0,
+    "imputed_min": 2.336,
+    "imputed_max": 10.091,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 0.68,
+   "tri": 1.0,
+   "asteroid_r0": 3.25,
+   "astral4": 44.08,
+   "mf": 26.46,
+   "ae": 166.76
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.333333333333332,
+    "imputed_min": 3.861,
+    "imputed_max": 18.534,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.333333333333332,
+    "imputed_min": 9.199,
+    "imputed_max": 12.973,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 1.08,
+   "astrid2": 1.14,
+   "tri": 1.34,
+   "asteroid_r0": 2.48,
+   "astral4": 16.95,
+   "mf": 20.28,
+   "ae": 178.95
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 4.428,
+    "imputed_max": 24.273,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 4.43,
+    "imputed_max": 12.653,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9694,
+    "nFN": 0.9694,
+    "nFP": 0.9694,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.54,
+   "astrid2": 0.85,
+   "tri": 0.84,
+   "asteroid_r0": 1.44,
+   "astral4": 11.02,
+   "mf": 13.76,
+   "ae": 175.18
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 2.028,
+    "imputed_max": 20.952,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 1.746,
+    "imputed_max": 10.098,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2653,
+    "nFN": 0.2653,
+    "nFP": 0.2653,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.52,
+   "astrid2": 0.68,
+   "tri": 1.04,
+   "asteroid_r0": 4.77,
+   "astral4": 69.08,
+   "mf": 21.87,
+   "ae": 184.85
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 3.476,
+    "imputed_max": 15.547,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 8.243,
+    "imputed_max": 13.037,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.56,
+   "astrid2": 0.84,
+   "tri": 0.79,
+   "asteroid_r0": 1.76,
+   "astral4": 24.25,
+   "mf": 20.47,
+   "ae": 176.45
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 3.713,
+    "imputed_max": 22.381,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 6.484,
+    "imputed_max": 11.003,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_1_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.55,
+   "astrid2": 0.81,
+   "tri": 0.88,
+   "asteroid_r0": 2.24,
+   "astral4": 5.82,
+   "mf": 16.04,
+   "ae": 167.74
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 1,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 13.0,
+    "imputed_min": 0.323,
+    "imputed_max": 16.051,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 13.0,
+    "imputed_min": 0.418,
+    "imputed_max": 10.613,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3163,
+    "nFN": 0.3163,
+    "nFP": 0.3163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 1.28,
+   "tri": 1.42,
+   "asteroid_r0": 5.55,
+   "astral4": 31.57,
+   "mf": 25.59,
+   "ae": 176.63
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.5,
+    "imputed_min": 6.029,
+    "imputed_max": 15.728,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.5,
+    "imputed_min": 8.918,
+    "imputed_max": 12.61,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6429,
+    "nFN": 0.6429,
+    "nFP": 0.6429,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6224,
+    "nFN": 0.6224,
+    "nFP": 0.6224,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6531,
+    "nFN": 0.6531,
+    "nFP": 0.6531,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 0.77,
+   "tri": 0.59,
+   "asteroid_r0": 1.96,
+   "astral4": 14.18,
+   "mf": 19.38,
+   "ae": 173.25
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 2.622,
+    "imputed_max": 14.293,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 5.637,
+    "imputed_max": 11.824,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9592,
+    "nFN": 0.9592,
+    "nFP": 0.9592,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.47,
+   "astrid2": 0.58,
+   "tri": 0.61,
+   "asteroid_r0": 1.53,
+   "astral4": 10.7,
+   "mf": 13.36,
+   "ae": 185.62
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": -0.548,
+    "imputed_max": 11.251,
+    "negative": 1
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 1.316,
+    "imputed_max": 11.26,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.57,
+   "astrid2": 0.96,
+   "tri": 0.84,
+   "asteroid_r0": 3.4,
+   "astral4": 30.22,
+   "mf": 28.02,
+   "ae": 169.12
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 5.14,
+    "imputed_max": 13.86,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 8.702,
+    "imputed_max": 11.133,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6531,
+    "nFN": 0.6531,
+    "nFP": 0.6531,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6531,
+    "nFN": 0.6531,
+    "nFP": 0.6531,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.77,
+   "astrid2": 1.49,
+   "tri": 1.14,
+   "asteroid_r0": 2.95,
+   "astral4": 29.08,
+   "mf": 19.19,
+   "ae": 176.77
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 1.935,
+    "imputed_max": 14.391,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 5.546,
+    "imputed_max": 11.277,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_2_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.67,
+   "astrid2": 0.76,
+   "tri": 0.69,
+   "asteroid_r0": 2.32,
+   "astral4": 5.05,
+   "mf": 13.13,
+   "ae": 180.74
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 2,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 0.948,
+    "imputed_max": 12.046,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 2.087,
+    "imputed_max": 9.871,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.81,
+   "astrid2": 0.73,
+   "tri": 0.78,
+   "asteroid_r0": 3.35,
+   "astral4": 23.04,
+   "mf": 22.32,
+   "ae": 176.96
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.4,
+    "imputed_min": 4.88,
+    "imputed_max": 16.853,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.4,
+    "imputed_min": 1.365,
+    "imputed_max": 13.39,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.61,
+   "astrid2": 0.78,
+   "tri": 0.7,
+   "asteroid_r0": 3.01,
+   "astral4": 20.46,
+   "mf": 18.88,
+   "ae": 189.81
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 23.0,
+    "imputed_min": 3.048,
+    "imputed_max": 14.465,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 23.0,
+    "imputed_min": 2.805,
+    "imputed_max": 11.445,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.949,
+    "nFN": 0.949,
+    "nFP": 0.949,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.89,
+   "astrid2": 0.76,
+   "tri": 0.97,
+   "asteroid_r0": 2.19,
+   "astral4": 6.34,
+   "mf": 13.15,
+   "ae": 173.2
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 1.743,
+    "imputed_max": 18.394,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 2.313,
+    "imputed_max": 9.206,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.64,
+   "astrid2": 0.65,
+   "tri": 0.97,
+   "asteroid_r0": 3.02,
+   "astral4": 44.43,
+   "mf": 24.36,
+   "ae": 171.38
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 4.306,
+    "imputed_max": 14.696,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 8.696,
+    "imputed_max": 12.69,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 1.2,
+   "tri": 0.88,
+   "asteroid_r0": 2.36,
+   "astral4": 20.4,
+   "mf": 19.02,
+   "ae": 178.95
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 2.408,
+    "imputed_max": 20.032,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 7.168,
+    "imputed_max": 10.916,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_3_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.56,
+   "astrid2": 0.61,
+   "tri": 0.82,
+   "asteroid_r0": 1.41,
+   "astral4": 13.13,
+   "mf": 12.82,
+   "ae": 177.47
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 3,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.544,
+    "imputed_max": 21.035,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 3.554,
+    "imputed_max": 8.673,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4898,
+    "nFN": 0.4898,
+    "nFP": 0.4898,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5408,
+    "nFN": 0.5408,
+    "nFP": 0.5408,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.53,
+   "astrid2": 0.75,
+   "tri": 0.72,
+   "asteroid_r0": 2.73,
+   "astral4": 69.69,
+   "mf": 23.24,
+   "ae": 181.2
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 26.0,
+    "imputed_min": 5.769,
+    "imputed_max": 19.322,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 26.0,
+    "imputed_min": 9.588,
+    "imputed_max": 14.592,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.56,
+   "astrid2": 1.0,
+   "tri": 0.69,
+   "asteroid_r0": 3.4,
+   "astral4": 42.75,
+   "mf": 22.36,
+   "ae": 169.49
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 3.374,
+    "imputed_max": 19.149,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 7.711,
+    "imputed_max": 11.182,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9592,
+    "nFN": 0.9592,
+    "nFP": 0.9592,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.47,
+   "astrid2": 0.74,
+   "tri": 0.82,
+   "asteroid_r0": 2.04,
+   "astral4": 5.82,
+   "mf": 13.2,
+   "ae": 173.75
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 0.541,
+    "imputed_max": 21.255,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 3.442,
+    "imputed_max": 10.478,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.78,
+   "tri": 0.68,
+   "asteroid_r0": 3.11,
+   "astral4": 32.27,
+   "mf": 23.0,
+   "ae": 174.38
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 5.721,
+    "imputed_max": 15.457,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 8.347,
+    "imputed_max": 14.027,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5918,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.64,
+   "astrid2": 0.79,
+   "tri": 0.72,
+   "asteroid_r0": 2.08,
+   "astral4": 18.39,
+   "mf": 19.83,
+   "ae": 176.67
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 2.978,
+    "imputed_max": 15.885,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 6.45,
+    "imputed_max": 12.966,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_4_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.67,
+   "astrid2": 1.0,
+   "tri": 0.73,
+   "asteroid_r0": 1.31,
+   "astral4": 11.5,
+   "mf": 12.71,
+   "ae": 185.31
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 4,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 1.06,
+    "imputed_max": 11.128,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 4.972,
+    "imputed_max": 8.891,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5918,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.48,
+   "astrid2": 0.56,
+   "tri": 0.93,
+   "asteroid_r0": 3.77,
+   "astral4": 54.38,
+   "mf": 22.04,
+   "ae": 171.08
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 5.537,
+    "imputed_max": 19.325,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 9.245,
+    "imputed_max": 13.775,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.68,
+   "astrid2": 0.92,
+   "tri": 0.8,
+   "asteroid_r0": 2.46,
+   "astral4": 18.63,
+   "mf": 18.72,
+   "ae": 164.49
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.5,
+    "imputed_min": 3.833,
+    "imputed_max": 13.985,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.5,
+    "imputed_min": 7.49,
+    "imputed_max": 10.936,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9592,
+    "nFN": 0.9592,
+    "nFP": 0.9592,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.48,
+   "astrid2": 0.64,
+   "tri": 0.69,
+   "asteroid_r0": 1.02,
+   "astral4": 6.15,
+   "mf": 13.3,
+   "ae": 167.0
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 1.075,
+    "imputed_max": 22.211,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 4.188,
+    "imputed_max": 10.488,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.1837,
+    "nFN": 0.1837,
+    "nFP": 0.1837,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.61,
+   "astrid2": 0.8,
+   "tri": 0.76,
+   "asteroid_r0": 2.86,
+   "astral4": 45.82,
+   "mf": 22.71,
+   "ae": 172.64
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.2,
+    "imputed_min": 4.11,
+    "imputed_max": 14.994,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.2,
+    "imputed_min": 7.208,
+    "imputed_max": 13.059,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5918,
+    "nFN": 0.5918,
+    "nFP": 0.5918,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7653,
+    "nFN": 0.7653,
+    "nFP": 0.7653,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.77,
+   "tri": 0.76,
+   "asteroid_r0": 2.6,
+   "astral4": 16.63,
+   "mf": 18.76,
+   "ae": 152.44
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.75,
+    "imputed_min": 3.697,
+    "imputed_max": 20.955,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.75,
+    "imputed_min": 7.25,
+    "imputed_max": 11.097,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_5_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9388,
+    "nFN": 0.9388,
+    "nFP": 0.9388,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.62,
+   "astrid2": 0.7,
+   "tri": 0.72,
+   "asteroid_r0": 1.23,
+   "astral4": 6.61,
+   "mf": 13.26,
+   "ae": 171.31
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 5,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 14.0,
+    "imputed_min": 1.2,
+    "imputed_max": 11.456,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 14.0,
+    "imputed_min": 1.647,
+    "imputed_max": 10.42,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6531,
+    "nFN": 0.6531,
+    "nFP": 0.6531,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.49,
+   "astrid2": 0.52,
+   "tri": 0.7,
+   "asteroid_r0": 3.02,
+   "astral4": 25.64,
+   "mf": 22.28,
+   "ae": 161.11
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 6.605,
+    "imputed_max": 17.503,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 4.688,
+    "imputed_max": 15.574,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9796,
+    "nFN": 0.9796,
+    "nFP": 0.9796,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.44,
+   "astrid2": 0.64,
+   "tri": 0.75,
+   "asteroid_r0": 3.36,
+   "astral4": 20.21,
+   "mf": 18.98,
+   "ae": 171.28
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.0,
+    "imputed_min": 3.383,
+    "imputed_max": 15.056,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.0,
+    "imputed_min": 5.406,
+    "imputed_max": 12.892,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9796,
+    "nFN": 0.9796,
+    "nFP": 0.9796,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.48,
+   "astrid2": 0.63,
+   "tri": 0.74,
+   "asteroid_r0": 1.51,
+   "astral4": 5.77,
+   "mf": 14.52,
+   "ae": 164.6
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 1.166,
+    "imputed_max": 12.198,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 3.656,
+    "imputed_max": 10.506,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4286,
+    "nFN": 0.4286,
+    "nFP": 0.4286,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.41,
+   "astrid2": 0.62,
+   "tri": 0.81,
+   "asteroid_r0": 3.27,
+   "astral4": 40.11,
+   "mf": 22.79,
+   "ae": 153.88
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 3.062,
+    "imputed_max": 17.176,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 6.517,
+    "imputed_max": 13.149,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5306,
+    "nFN": 0.5306,
+    "nFP": 0.5306,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.7,
+   "astrid2": 0.74,
+   "tri": 0.65,
+   "asteroid_r0": 1.81,
+   "astral4": 13.6,
+   "mf": 18.12,
+   "ae": 170.78
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 3.085,
+    "imputed_max": 13.906,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 4.497,
+    "imputed_max": 11.69,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_6_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.9388,
+    "nFN": 0.9388,
+    "nFP": 0.9388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.4,
+   "astrid2": 0.54,
+   "tri": 0.73,
+   "asteroid_r0": 1.37,
+   "astral4": 7.69,
+   "mf": 13.51,
+   "ae": 159.04
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 6,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 13.0,
+    "imputed_min": 1.836,
+    "imputed_max": 15.773,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 13.0,
+    "imputed_min": 0.554,
+    "imputed_max": 9.994,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5102,
+    "nFN": 0.5102,
+    "nFP": 0.5102,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4184,
+    "nFN": 0.4184,
+    "nFP": 0.4184,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.51,
+   "astrid2": 0.7,
+   "tri": 0.82,
+   "asteroid_r0": 2.88,
+   "astral4": 26.1,
+   "mf": 22.98,
+   "ae": 164.37
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 22.0,
+    "imputed_min": 5.935,
+    "imputed_max": 15.711,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 22.0,
+    "imputed_min": 9.926,
+    "imputed_max": 12.024,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7347,
+    "nFN": 0.7347,
+    "nFP": 0.7347,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6429,
+    "nFN": 0.6429,
+    "nFP": 0.6429,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7143,
+    "nFN": 0.7143,
+    "nFP": 0.7143,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.6,
+   "astrid2": 0.72,
+   "tri": 0.72,
+   "asteroid_r0": 3.81,
+   "astral4": 39.2,
+   "mf": 18.77,
+   "ae": 169.34
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 3.655,
+    "imputed_max": 15.426,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 5.661,
+    "imputed_max": 15.189,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.9388,
+    "nFN": 0.9388,
+    "nFP": 0.9388,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9286,
+    "nFN": 0.9286,
+    "nFP": 0.9286,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.46,
+   "astrid2": 0.78,
+   "tri": 1.16,
+   "asteroid_r0": 1.52,
+   "astral4": 5.62,
+   "mf": 13.1,
+   "ae": 154.34
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.729,
+    "imputed_max": 19.058,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 4.182,
+    "imputed_max": 10.238,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3061,
+    "nFN": 0.3061,
+    "nFP": 0.3061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3469,
+    "nFN": 0.3469,
+    "nFP": 0.3469,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.57,
+   "astrid2": 0.75,
+   "tri": 0.78,
+   "asteroid_r0": 3.26,
+   "astral4": 23.59,
+   "mf": 22.52,
+   "ae": 170.08
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 4.601,
+    "imputed_max": 14.347,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 7.248,
+    "imputed_max": 12.457,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.551,
+    "nFN": 0.551,
+    "nFP": 0.551,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.5714,
+    "nFN": 0.5714,
+    "nFP": 0.5714,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.57,
+   "astrid2": 0.88,
+   "tri": 0.7,
+   "asteroid_r0": 2.44,
+   "astral4": 20.49,
+   "mf": 19.1,
+   "ae": 164.99
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 2.812,
+    "imputed_max": 14.468,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 5.963,
+    "imputed_max": 12.164,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_7_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9592,
+    "nFN": 0.9592,
+    "nFP": 0.9592,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.61,
+   "astrid2": 0.84,
+   "tri": 0.73,
+   "asteroid_r0": 1.56,
+   "astral4": 9.23,
+   "mf": 12.41,
+   "ae": 172.7
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 7,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 15.0,
+    "imputed_min": 0.209,
+    "imputed_max": 18.004,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 15.0,
+    "imputed_min": 2.737,
+    "imputed_max": 10.637,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.5204,
+    "nFN": 0.5204,
+    "nFP": 0.5204,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.5612,
+    "nFN": 0.5612,
+    "nFP": 0.5612,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.51,
+   "astrid2": 0.8,
+   "tri": 0.57,
+   "asteroid_r0": 4.39,
+   "astral4": 31.2,
+   "mf": 22.28,
+   "ae": 172.04
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 4.241,
+    "imputed_max": 16.902,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 7.919,
+    "imputed_max": 13.087,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7245,
+    "nFN": 0.7245,
+    "nFP": 0.7245,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7959,
+    "nFN": 0.7959,
+    "nFP": 0.7959,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6939,
+    "nFN": 0.6939,
+    "nFP": 0.6939,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8061,
+    "nFN": 0.8061,
+    "nFP": 0.8061,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7551,
+    "nFN": 0.7551,
+    "nFP": 0.7551,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8163,
+    "nFN": 0.8163,
+    "nFP": 0.8163,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.57,
+   "astrid2": 0.82,
+   "tri": 0.83,
+   "asteroid_r0": 2.89,
+   "astral4": 19.12,
+   "mf": 18.53,
+   "ae": 149.47
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 3.64,
+    "imputed_max": 20.39,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 4.317,
+    "imputed_max": 10.913,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.949,
+    "nFN": 0.949,
+    "nFP": 0.949,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9592,
+    "nFN": 0.9592,
+    "nFP": 0.9592,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.89,
+   "tri": 0.79,
+   "asteroid_r0": 1.19,
+   "astral4": 9.62,
+   "mf": 12.25,
+   "ae": 171.28
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.787,
+    "imputed_max": 14.815,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 3.783,
+    "imputed_max": 8.673,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.2959,
+    "nFN": 0.2959,
+    "nFP": 0.2959,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.3265,
+    "nFN": 0.3265,
+    "nFP": 0.3265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.3367,
+    "nFN": 0.3367,
+    "nFP": 0.3367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.53,
+   "astrid2": 0.79,
+   "tri": 0.86,
+   "asteroid_r0": 3.29,
+   "astral4": 20.01,
+   "mf": 22.1,
+   "ae": 163.32
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 18.333333333333332,
+    "imputed_min": 4.954,
+    "imputed_max": 18.765,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 18.333333333333332,
+    "imputed_min": 7.784,
+    "imputed_max": 15.269,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.6735,
+    "nFN": 0.6735,
+    "nFP": 0.6735,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 0.82,
+   "tri": 0.62,
+   "asteroid_r0": 2.19,
+   "astral4": 22.57,
+   "mf": 18.15,
+   "ae": 171.92
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 19.0,
+    "imputed_min": 2.702,
+    "imputed_max": 16.064,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 19.0,
+    "imputed_min": 5.591,
+    "imputed_max": 12.07,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_8_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9388,
+    "nFN": 0.9388,
+    "nFP": 0.9388,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.71,
+   "astrid2": 0.87,
+   "tri": 0.61,
+   "asteroid_r0": 1.57,
+   "astral4": 7.12,
+   "mf": 12.6,
+   "ae": 169.78
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 8,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 0.61,
+    "imputed_max": 12.516,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 2.096,
+    "imputed_max": 9.867,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.449,
+    "nFN": 0.449,
+    "nFP": 0.449,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.4796,
+    "nFN": 0.4796,
+    "nFP": 0.4796,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.4388,
+    "nFN": 0.4388,
+    "nFP": 0.4388,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.4592,
+    "nFN": 0.4592,
+    "nFP": 0.4592,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.398,
+    "nFN": 0.398,
+    "nFP": 0.398,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5,
+    "nFN": 0.5,
+    "nFP": 0.5,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.4694,
+    "nFN": 0.4694,
+    "nFP": 0.4694,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.5,
+   "astrid2": 0.64,
+   "tri": 1.2,
+   "asteroid_r0": 2.74,
+   "astral4": 54.79,
+   "mf": 22.36,
+   "ae": 145.17
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 20.0,
+    "imputed_min": 5.869,
+    "imputed_max": 15.884,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 20.0,
+    "imputed_min": 8.218,
+    "imputed_max": 13.67,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6837,
+    "nFN": 0.6837,
+    "nFP": 0.6837,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.6327,
+    "nFN": 0.6327,
+    "nFP": 0.6327,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.8265,
+    "nFN": 0.8265,
+    "nFP": 0.8265,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.69,
+   "astrid2": 0.74,
+   "tri": 0.83,
+   "asteroid_r0": 2.42,
+   "astral4": 22.0,
+   "mf": 20.28,
+   "ae": 161.8
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 23.0,
+    "imputed_min": 3.522,
+    "imputed_max": 16.72,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 23.0,
+    "imputed_min": 4.101,
+    "imputed_max": 12.478,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_est_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.8571,
+    "nFN": 0.8571,
+    "nFP": 0.8571,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.9082,
+    "nFN": 0.9082,
+    "nFP": 0.9082,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 0.9898,
+    "nFN": 0.9898,
+    "nFP": 0.9898,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.9184,
+    "nFN": 0.9184,
+    "nFP": 0.9184,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.9694,
+    "nFN": 0.9694,
+    "nFP": 0.9694,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8776,
+    "nFN": 0.8776,
+    "nFP": 0.8776,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.8878,
+    "nFN": 0.8878,
+    "nFP": 0.8878,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.51,
+   "astrid2": 0.87,
+   "tri": 0.66,
+   "asteroid_r0": 1.69,
+   "astral4": 4.96,
+   "mf": 12.24,
+   "ae": 168.15
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "est",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 0.876,
+    "imputed_max": 17.076,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 3.732,
+    "imputed_max": 11.333,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_f25",
+  "score": {
+   "bionjs": {
+    "nRF": 0.3673,
+    "nFN": 0.3673,
+    "nFP": 0.3673,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.3776,
+    "nFN": 0.3776,
+    "nFP": 0.3776,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.2143,
+    "nFN": 0.2143,
+    "nFP": 0.2143,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3878,
+    "nFN": 0.3878,
+    "nFP": 0.3878,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.4082,
+    "nFN": 0.4082,
+    "nFP": 0.4082,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.3571,
+    "nFN": 0.3571,
+    "nFP": 0.3571,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.64,
+   "astrid2": 1.0,
+   "tri": 0.65,
+   "asteroid_r0": 2.13,
+   "astral4": 46.96,
+   "mf": 23.92,
+   "ae": 163.25
+  },
+  "fail": {},
+  "cond": "f25",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.75,
+    "imputed_min": 6.326,
+    "imputed_max": 15.507,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.75,
+    "imputed_min": 8.754,
+    "imputed_max": 12.494,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_f50",
+  "score": {
+   "bionjs": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.6122,
+    "nFN": 0.6122,
+    "nFP": 0.6122,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.6633,
+    "nFN": 0.6633,
+    "nFP": 0.6633,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.7449,
+    "nFN": 0.7449,
+    "nFP": 0.7449,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.5816,
+    "nFN": 0.5816,
+    "nFP": 0.5816,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.602,
+    "nFN": 0.602,
+    "nFP": 0.602,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.7041,
+    "nFN": 0.7041,
+    "nFP": 0.7041,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.59,
+   "astrid2": 0.79,
+   "tri": 0.84,
+   "asteroid_r0": 3.03,
+   "astral4": 20.77,
+   "mf": 19.11,
+   "ae": 166.56
+  },
+  "fail": {},
+  "cond": "f50",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 17.0,
+    "imputed_min": 1.507,
+    "imputed_max": 15.362,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 17.0,
+    "imputed_min": 6.816,
+    "imputed_max": 10.985,
+    "negative": 0
+   }
+  }
+ },
+ {
+  "run": "500K_9_true_f75",
+  "score": {
+   "bionjs": {
+    "nRF": 0.7857,
+    "nFN": 0.7857,
+    "nFP": 0.7857,
+    "resolved": 1.0
+   },
+   "mvrs": {
+    "nRF": 0.7755,
+    "nFN": 0.7755,
+    "nFP": 0.7755,
+    "resolved": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.8469,
+    "nFN": 0.8469,
+    "nFP": 0.8469,
+    "resolved": 1.0
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nFN": 1.0,
+    "nFP": 1.0,
+    "resolved": 1.0
+   },
+   "tri": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   },
+   "asteroid_r0": {
+    "nRF": 0.8673,
+    "nFN": 0.8673,
+    "nFP": 0.8673,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.949,
+    "nFN": 0.949,
+    "nFP": 0.949,
+    "resolved": 1.0
+   },
+   "mf": {
+    "nRF": 0.8367,
+    "nFN": 0.8367,
+    "nFP": 0.8367,
+    "resolved": 1.0
+   },
+   "ae": {
+    "nRF": 0.898,
+    "nFN": 0.898,
+    "nFP": 0.898,
+    "resolved": 1.0
+   }
+  },
+  "secs": {
+   "astrid2p": 0.58,
+   "astrid2": 0.76,
+   "tri": 0.83,
+   "asteroid_r0": 1.85,
+   "astral4": 4.97,
+   "mf": 12.72,
+   "ae": 149.52
+  },
+  "fail": {},
+  "cond": "f75",
+  "ils": "500K",
+  "rep": 9,
+  "gt": "true",
+  "matrix": {
+   "connected": true
+  },
+  "info": {
+   "tri_fallback_pairs": 0,
+   "mf": {
+    "scale": 16.0,
+    "imputed_min": 1.369,
+    "imputed_max": 10.796,
+    "negative": 0
+   },
+   "ae": {
+    "scale": 16.0,
+    "imputed_min": 0.544,
+    "imputed_max": 9.511,
+    "negative": 0
+   }
+  }
+ }
+]

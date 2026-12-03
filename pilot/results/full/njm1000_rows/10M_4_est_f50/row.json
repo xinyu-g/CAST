@@ -1,0 +1,20 @@
+{
+ "run": "10M_4_est_f50",
+ "cond": "f50",
+ "rep": 4,
+ "ils": "10M",
+ "skipped": "scope cut to reps 1-2 (2026-11-29)",
+ "score": {
+  "cast": {
+   "nRF": null,
+   "skipped": true
+  }
+ },
+ "fail": {
+  "astral": "skipped",
+  "astral4": "skipped",
+  "asteroid": "skipped"
+ },
+ "secs": {},
+ "missing_frac": null
+}

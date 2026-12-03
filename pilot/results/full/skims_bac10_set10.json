@@ -1,0 +1,72 @@
+{
+ "n": 86,
+ "missing_pairs": 57,
+ "missing_frac": 0.0156,
+ "score": {
+  "authors skmer": {
+   "nRF": 0.506,
+   "nQD": 0.2473
+  },
+  "authors skmer imputed": {
+   "nRF": 0.434,
+   "nQD": 0.165
+  },
+  "authors skmer jellyfish": {
+   "nRF": 0.506,
+   "nQD": 0.2473
+  },
+  "authors skmer jf imputed": {
+   "nRF": 0.47,
+   "nQD": 0.1886
+  },
+  "authors nsb": {
+   "nRF": 0.566,
+   "nQD": 0.1103
+  },
+  "authors nsb imputed": {
+   "nRF": 0.422,
+   "nQD": 0.0889
+  },
+  "authors nsb_jc": {
+   "nRF": 0.446,
+   "nQD": 0.1623
+  },
+  "authors nsb_jc imputed": {
+   "nRF": 0.446,
+   "nQD": 0.1268
+  },
+  "njs": {
+   "nRF": 0.422,
+   "nQD": 0.19
+  },
+  "bionjs": {
+   "nRF": 0.434,
+   "nQD": 0.1874
+  },
+  "mvrs": {
+   "nRF": 0.398,
+   "nQD": 0.1942
+  },
+  "calpy": {
+   "nRF": 0.47,
+   "nQD": 0.1054
+  },
+  "xia": {
+   "nRF": 0.494,
+   "nQD": 0.3255
+  },
+  "tri_fme": {
+   "nRF": 0.446,
+   "nQD": 0.2224
+  },
+  "m2_fourpoint": {
+   "nRF": 0.434,
+   "nQD": 0.1009
+  }
+ },
+ "tri_fallback": 0,
+ "m2": {
+  "filled": 57,
+  "no_witness": 0
+ }
+}

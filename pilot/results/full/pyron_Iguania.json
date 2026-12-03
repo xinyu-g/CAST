@@ -1,0 +1,746 @@
+{
+ "run": "Iguania",
+ "loci": {
+  "BDNF": 188,
+  "NT3": 69,
+  "PDC": 4,
+  "R35": 116,
+  "RAG1": 335,
+  "cmos": 190
+ },
+ "taxa_in_reference": 425,
+ "no_family": 0,
+ "fasttree_secs": 19,
+ "loci_per_taxon": {
+  "median": 2,
+  "one_locus": 180
+ },
+ "taxa": 425,
+ "missing_frac": 0.202,
+ "tri_fallback_pairs": 0,
+ "cast_pick": "sp",
+ "asteroid_score": {
+  "sp": -1023.53,
+  "cal": -1023.57,
+  "asteroid": -1023.49
+ },
+ "secs": {
+  "njs": 4.68,
+  "bionjs": 5.04,
+  "mvrs": 5.77,
+  "astrid2": 2.09,
+  "astrid2p": 1.81,
+  "astrid2cal": 1.45,
+  "astral": 10.96,
+  "asteroid": 13.11,
+  "astral4": 11.21,
+  "tri": 1.48,
+  "astrid_sp": 1.37,
+  "cast_sp": 0.43,
+  "astrid_cal": 1.55,
+  "cast_cal": 0.43
+ },
+ "groups": {
+  "family": 13,
+  "genus": 47
+ },
+ "monophyly": {
+  "family": {
+   "njs": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Chamaeleonidae",
+     "Leiosauridae",
+     "Opluridae"
+    ]
+   },
+   "bionjs": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Leiosauridae",
+     "Opluridae",
+     "Phrynosomatidae"
+    ]
+   },
+   "mvrs": {
+    "monophyletic": 11,
+    "groups": 13,
+    "not": [
+     "Leiosauridae",
+     "Opluridae"
+    ]
+   },
+   "astrid2": {
+    "monophyletic": 0,
+    "groups": 13,
+    "not": [
+     "Agamidae",
+     "Anolidae",
+     "Chamaeleonidae",
+     "Corytophanidae",
+     "Crotaphytidae",
+     "Hoplocercidae",
+     "Iguanidae",
+     "Leiocephalidae",
+     "Leiosauridae",
+     "Liolaemidae",
+     "Opluridae",
+     "Phrynosomatidae",
+     "Tropiduridae"
+    ]
+   },
+   "astrid2p": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Anolidae",
+     "Opluridae",
+     "Phrynosomatidae"
+    ]
+   },
+   "astrid2cal": {
+    "monophyletic": 9,
+    "groups": 13,
+    "not": [
+     "Agamidae",
+     "Anolidae",
+     "Liolaemidae",
+     "Phrynosomatidae"
+    ]
+   },
+   "astral": {
+    "monophyletic": 11,
+    "groups": 13,
+    "not": [
+     "Anolidae",
+     "Liolaemidae"
+    ]
+   },
+   "asteroid": {
+    "monophyletic": 12,
+    "groups": 13,
+    "not": [
+     "Phrynosomatidae"
+    ]
+   },
+   "astral4": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Anolidae",
+     "Iguanidae",
+     "Phrynosomatidae"
+    ]
+   },
+   "tri": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Liolaemidae",
+     "Opluridae",
+     "Phrynosomatidae"
+    ]
+   },
+   "astrid_sp": {
+    "monophyletic": 10,
+    "groups": 13,
+    "not": [
+     "Anolidae",
+     "Opluridae",
+     "Phrynosomatidae"
+    ]
+   },
+   "cast_sp": {
+    "monophyletic": 12,
+    "groups": 13,
+    "not": [
+     "Phrynosomatidae"
+    ]
+   },
+   "astrid_cal": {
+    "monophyletic": 9,
+    "groups": 13,
+    "not": [
+     "Anolidae",
+     "Liolaemidae",
+     "Opluridae",
+     "Phrynosomatidae"
+    ]
+   },
+   "cast_cal": {
+    "monophyletic": 12,
+    "groups": 13,
+    "not": [
+     "Phrynosomatidae"
+    ]
+   },
+   "cast": {
+    "monophyletic": 12,
+    "groups": 13,
+    "not": [
+     "Phrynosomatidae"
+    ]
+   }
+  },
+  "genus": {
+   "njs": {
+    "monophyletic": 21,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Tympanocryptis"
+    ]
+   },
+   "bionjs": {
+    "monophyletic": 21,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus"
+    ]
+   },
+   "mvrs": {
+    "monophyletic": 18,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Microlophus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Tropidurus",
+     "Tympanocryptis"
+    ]
+   },
+   "astrid2": {
+    "monophyletic": 0,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Basiliscus",
+     "Bradypodion",
+     "Brookesia",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Conolophus",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Cyclura",
+     "Diporiphora",
+     "Enyalioides",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Leiocephalus",
+     "Leiolepis",
+     "Liolaemus",
+     "Lophognathus",
+     "Microlophus",
+     "Oplurus",
+     "Petrosaurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Pristidactylus",
+     "Rhampholeon",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus",
+     "Stenocercus",
+     "Trapelus",
+     "Tropidurus",
+     "Tympanocryptis",
+     "Uromastyx",
+     "Urosaurus",
+     "Urostrophus",
+     "Uta"
+    ]
+   },
+   "astrid2p": {
+    "monophyletic": 21,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus"
+    ]
+   },
+   "astrid2cal": {
+    "monophyletic": 20,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus",
+     "Uromastyx"
+    ]
+   },
+   "astral": {
+    "monophyletic": 23,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Cyclura",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Phrynocephalus",
+     "Phymaturus",
+     "Physignathus",
+     "Rieppeleon",
+     "Sauromalus"
+    ]
+   },
+   "asteroid": {
+    "monophyletic": 20,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Microlophus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus",
+     "Tropidurus"
+    ]
+   },
+   "astral4": {
+    "monophyletic": 20,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Cyclura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Phrynocephalus",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus",
+     "Uromastyx"
+    ]
+   },
+   "tri": {
+    "monophyletic": 21,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Pristidactylus",
+     "Rieppeleon",
+     "Sauromalus"
+    ]
+   },
+   "astrid_sp": {
+    "monophyletic": 20,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Gonocephalus",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Pristidactylus",
+     "Rieppeleon",
+     "Sauromalus"
+    ]
+   },
+   "cast_sp": {
+    "monophyletic": 22,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus"
+    ]
+   },
+   "astrid_cal": {
+    "monophyletic": 20,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Anolis",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Leiolepis",
+     "Liolaemus",
+     "Lophognathus",
+     "Oplurus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus",
+     "Uromastyx"
+    ]
+   },
+   "cast_cal": {
+    "monophyletic": 24,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Lophognathus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus"
+    ]
+   },
+   "cast": {
+    "monophyletic": 22,
+    "groups": 47,
+    "not": [
+     "Agama",
+     "Amphibolurus",
+     "Bradypodion",
+     "Calotes",
+     "Calumma",
+     "Chamaeleo",
+     "Ctenophorus",
+     "Ctenosaura",
+     "Diporiphora",
+     "Furcifer",
+     "Hypsilurus",
+     "Iguana",
+     "Japalura",
+     "Kinyongia",
+     "Laudakia",
+     "Liolaemus",
+     "Lophognathus",
+     "Phrynocephalus",
+     "Phrynosoma",
+     "Phymaturus",
+     "Physignathus",
+     "Pogona",
+     "Rieppeleon",
+     "Sauromalus",
+     "Sceloporus"
+    ]
+   }
+  }
+ },
+ "reference_monophyly": {
+  "family": {
+   "monophyletic": 13,
+   "groups": 13,
+   "not": []
+  },
+  "genus": {
+   "monophyletic": 39,
+   "groups": 47,
+   "not": [
+    "Amphibolurus",
+    "Brookesia",
+    "Calumma",
+    "Chamaeleo",
+    "Diporiphora",
+    "Japalura",
+    "Lophognathus",
+    "Physignathus"
+   ]
+  }
+ },
+ "nrf_to_reference": {
+  "njs": 0.559,
+  "bionjs": 0.55,
+  "mvrs": 0.569,
+  "astrid2": 1.0,
+  "astrid2p": 0.571,
+  "astrid2cal": 0.597,
+  "astral": 0.59,
+  "asteroid": 0.583,
+  "astral4": 0.628,
+  "tri": 0.6,
+  "astrid_sp": 0.597,
+  "cast_sp": 0.571,
+  "astrid_cal": 0.585,
+  "cast_cal": 0.564,
+  "cast": 0.571
+ },
+ "nrf_to_astral": {
+  "njs": 0.315,
+  "bionjs": 0.306,
+  "mvrs": 0.291,
+  "astrid2": 0.998,
+  "astrid2p": 0.303,
+  "astrid2cal": 0.358,
+  "asteroid": 0.322,
+  "astral4": 0.299,
+  "tri": 0.306,
+  "astrid_sp": 0.31,
+  "cast_sp": 0.261,
+  "astrid_cal": 0.365,
+  "cast_cal": 0.291,
+  "cast": 0.261
+ }
+}

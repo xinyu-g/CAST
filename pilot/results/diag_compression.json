@@ -1,0 +1,920 @@
+[
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c2_b0.3",
+  "density": 0.7529,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.278,
+   "bionjs": 0.278,
+   "mvrs": 0.247
+  },
+  "uncompressed": {
+   "njs": 0.144,
+   "bionjs": 0.124,
+   "mvrs": 0.124
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c2_b0.6",
+  "density": 0.8236,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.216,
+   "bionjs": 0.196,
+   "mvrs": 0.206
+  },
+  "uncompressed": {
+   "njs": 0.113,
+   "bionjs": 0.093,
+   "mvrs": 0.103
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c2_b0",
+  "density": 0.7295,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.361,
+   "bionjs": 0.361,
+   "mvrs": 0.33
+  },
+  "uncompressed": {
+   "njs": 0.144,
+   "bionjs": 0.144,
+   "mvrs": 0.134
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c4_b0.3",
+  "density": 0.438,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.423,
+   "bionjs": 0.423,
+   "mvrs": 0.392
+  },
+  "uncompressed": {
+   "njs": 0.278,
+   "bionjs": 0.247,
+   "mvrs": 0.237
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c4_b0.6",
+  "density": 0.597,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.361,
+   "bionjs": 0.371,
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": 0.258,
+   "bionjs": 0.268,
+   "mvrs": 0.237
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c4_b0",
+  "density": 0.3844,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.402,
+   "bionjs": 0.371,
+   "mvrs": 0.381
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c8_b0.3",
+  "density": 0.2533,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.577,
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": 0.381,
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c8_b0.6",
+  "density": 0.4727,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": 0.639
+  },
+  "uncompressed": {
+   "njs": 0.371,
+   "bionjs": 0.351,
+   "mvrs": 0.34
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 1,
+  "cond": "c8_b0",
+  "density": 0.1966,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.515,
+   "bionjs": 0.515,
+   "mvrs": 0.526
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c2_b0.3",
+  "density": 0.596,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.268,
+   "bionjs": 0.258,
+   "mvrs": 0.289
+  },
+  "uncompressed": {
+   "njs": 0.134,
+   "bionjs": 0.134,
+   "mvrs": 0.144
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c2_b0.6",
+  "density": 0.7127,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.247,
+   "bionjs": 0.216,
+   "mvrs": 0.227
+  },
+  "uncompressed": {
+   "njs": 0.103,
+   "bionjs": 0.134,
+   "mvrs": 0.113
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c2_b0",
+  "density": 0.5549,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.299,
+   "bionjs": 0.299,
+   "mvrs": 0.309
+  },
+  "uncompressed": {
+   "njs": 0.124,
+   "bionjs": 0.165,
+   "mvrs": 0.155
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c4_b0.3",
+  "density": 0.3982,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.351,
+   "bionjs": 0.351,
+   "mvrs": 0.351
+  },
+  "uncompressed": {
+   "njs": 0.206,
+   "bionjs": 0.196,
+   "mvrs": 0.227
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c4_b0.6",
+  "density": 0.5798,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.247,
+   "bionjs": 0.247,
+   "mvrs": 0.258
+  },
+  "uncompressed": {
+   "njs": 0.165,
+   "bionjs": 0.155,
+   "mvrs": 0.144
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c4_b0",
+  "density": 0.3444,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.371,
+   "bionjs": 0.381,
+   "mvrs": 0.361
+  },
+  "uncompressed": {
+   "njs": 0.247,
+   "bionjs": 0.289,
+   "mvrs": 0.278
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c8_b0.3",
+  "density": 0.2503,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": 0.515
+  },
+  "uncompressed": {
+   "njs": 0.454,
+   "bionjs": 0.474,
+   "mvrs": 0.443
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c8_b0.6",
+  "density": 0.4919,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": 0.629,
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": 0.351,
+   "bionjs": 0.402,
+   "mvrs": 0.371
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 2,
+  "cond": "c8_b0",
+  "density": 0.1988,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.526,
+   "bionjs": 0.526,
+   "mvrs": 0.526
+  },
+  "uncompressed": {
+   "njs": 0.443,
+   "bionjs": 0.402,
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c2_b0.3",
+  "density": 0.5887,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.32,
+   "bionjs": 0.309,
+   "mvrs": 0.309
+  },
+  "uncompressed": {
+   "njs": 0.134,
+   "bionjs": 0.134,
+   "mvrs": 0.113
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c2_b0.6",
+  "density": 0.7075,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.196,
+   "bionjs": 0.206,
+   "mvrs": 0.186
+  },
+  "uncompressed": {
+   "njs": 0.134,
+   "bionjs": 0.134,
+   "mvrs": 0.144
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c2_b0",
+  "density": 0.5483,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.33,
+   "bionjs": 0.351,
+   "mvrs": 0.32
+  },
+  "uncompressed": {
+   "njs": 0.124,
+   "bionjs": 0.113,
+   "mvrs": 0.103
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c4_b0.3",
+  "density": 0.499,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.351,
+   "bionjs": 0.34,
+   "mvrs": 0.381
+  },
+  "uncompressed": {
+   "njs": 0.237,
+   "bionjs": 0.247,
+   "mvrs": 0.237
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c4_b0.6",
+  "density": 0.6473,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.278,
+   "bionjs": 0.268,
+   "mvrs": 0.258
+  },
+  "uncompressed": {
+   "njs": 0.206,
+   "bionjs": 0.237,
+   "mvrs": 0.237
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c4_b0",
+  "density": 0.4491,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.351,
+   "bionjs": 0.32,
+   "mvrs": 0.351
+  },
+  "uncompressed": {
+   "njs": 0.33,
+   "bionjs": 0.247,
+   "mvrs": 0.278
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c8_b0.3",
+  "density": 0.278,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.598,
+   "bionjs": 0.598,
+   "mvrs": 0.608
+  },
+  "uncompressed": {
+   "njs": 0.454,
+   "bionjs": "FAIL",
+   "mvrs": 0.351
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c8_b0.6",
+  "density": 0.4812,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.588,
+   "bionjs": 0.577,
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": 0.34,
+   "bionjs": 0.33,
+   "mvrs": 0.351
+  }
+ },
+ {
+  "ils": "high",
+  "rep": 3,
+  "cond": "c8_b0",
+  "density": 0.2182,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.546,
+   "bionjs": 0.515,
+   "mvrs": 0.515
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c2_b0.3",
+  "density": 0.9313,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.134,
+   "bionjs": 0.134,
+   "mvrs": 0.134
+  },
+  "uncompressed": {
+   "njs": 0.041,
+   "bionjs": 0.041,
+   "mvrs": 0.041
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c2_b0.6",
+  "density": 0.9584,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.124,
+   "bionjs": 0.093,
+   "mvrs": 0.134
+  },
+  "uncompressed": {
+   "njs": 0.031,
+   "bionjs": 0.041,
+   "mvrs": 0.041
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c2_b0",
+  "density": 0.9261,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.144,
+   "bionjs": 0.144,
+   "mvrs": 0.144
+  },
+  "uncompressed": {
+   "njs": 0.062,
+   "bionjs": 0.052,
+   "mvrs": 0.062
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c4_b0.3",
+  "density": 0.4822,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.247,
+   "bionjs": 0.258,
+   "mvrs": 0.268
+  },
+  "uncompressed": {
+   "njs": 0.155,
+   "bionjs": 0.155,
+   "mvrs": 0.072
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c4_b0.6",
+  "density": 0.6337,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.216,
+   "bionjs": 0.247,
+   "mvrs": 0.289
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c4_b0",
+  "density": 0.4354,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.268,
+   "bionjs": 0.268,
+   "mvrs": 0.268
+  },
+  "uncompressed": {
+   "njs": 0.113,
+   "bionjs": 0.093,
+   "mvrs": 0.134
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c8_b0.3",
+  "density": 0.2525,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": 0.433
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c8_b0.6",
+  "density": 0.4752,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 1,
+  "cond": "c8_b0",
+  "density": 0.2014,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": 0.443,
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c2_b0.3",
+  "density": 0.7323,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.134,
+   "bionjs": 0.134,
+   "mvrs": 0.103
+  },
+  "uncompressed": {
+   "njs": 0.021,
+   "bionjs": 0.021,
+   "mvrs": 0.021
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c2_b0.6",
+  "density": 0.8184,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.052,
+   "bionjs": 0.052,
+   "mvrs": 0.041
+  },
+  "uncompressed": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c2_b0",
+  "density": 0.7053,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.216,
+   "bionjs": 0.216,
+   "mvrs": 0.196
+  },
+  "uncompressed": {
+   "njs": 0.01,
+   "bionjs": 0.021,
+   "mvrs": 0.01
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c4_b0.3",
+  "density": 0.3814,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.196,
+   "bionjs": 0.186,
+   "mvrs": 0.206
+  },
+  "uncompressed": {
+   "njs": 0.062,
+   "bionjs": 0.062,
+   "mvrs": 0.062
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c4_b0.6",
+  "density": 0.5673,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.278,
+   "bionjs": 0.268,
+   "mvrs": 0.299
+  },
+  "uncompressed": {
+   "njs": 0.247,
+   "bionjs": 0.247,
+   "mvrs": 0.268
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c4_b0",
+  "density": 0.3297,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.268,
+   "bionjs": 0.258,
+   "mvrs": 0.227
+  },
+  "uncompressed": {
+   "njs": 0.072,
+   "bionjs": 0.052,
+   "mvrs": 0.072
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c8_b0.3",
+  "density": 0.2434,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.485,
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c8_b0.6",
+  "density": 0.4655,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 2,
+  "cond": "c8_b0",
+  "density": 0.1855,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c2_b0.3",
+  "density": 0.937,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.196,
+   "bionjs": 0.196,
+   "mvrs": 0.206
+  },
+  "uncompressed": {
+   "njs": 0.124,
+   "bionjs": 0.124,
+   "mvrs": 0.134
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c2_b0.6",
+  "density": 0.959,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.144,
+   "bionjs": 0.196,
+   "mvrs": 0.165
+  },
+  "uncompressed": {
+   "njs": 0.103,
+   "bionjs": 0.093,
+   "mvrs": 0.124
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c2_b0",
+  "density": 0.9265,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.175,
+   "bionjs": 0.155,
+   "mvrs": 0.175
+  },
+  "uncompressed": {
+   "njs": 0.113,
+   "bionjs": 0.113,
+   "mvrs": 0.134
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c4_b0.3",
+  "density": 0.6079,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.299,
+   "bionjs": 0.32,
+   "mvrs": 0.351
+  },
+  "uncompressed": {
+   "njs": 0.196,
+   "bionjs": 0.175,
+   "mvrs": 0.206
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c4_b0.6",
+  "density": 0.7228,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.381,
+   "bionjs": 0.34,
+   "mvrs": 0.381
+  },
+  "uncompressed": {
+   "njs": 0.134,
+   "bionjs": 0.144,
+   "mvrs": 0.155
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c4_b0",
+  "density": 0.5743,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.351,
+   "bionjs": 0.33,
+   "mvrs": 0.361
+  },
+  "uncompressed": {
+   "njs": 0.216,
+   "bionjs": 0.216,
+   "mvrs": 0.227
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c8_b0.3",
+  "density": 0.2838,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.557,
+   "bionjs": 0.526,
+   "mvrs": 0.567
+  },
+  "uncompressed": {
+   "njs": 0.33,
+   "bionjs": 0.351,
+   "mvrs": 0.289
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c8_b0.6",
+  "density": 0.4956,
+  "same_mask": true,
+  "pruned": {
+   "njs": "FAIL",
+   "bionjs": 0.711,
+   "mvrs": 0.732
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": 0.619,
+   "mvrs": "FAIL"
+  }
+ },
+ {
+  "ils": "mod",
+  "rep": 3,
+  "cond": "c8_b0",
+  "density": 0.2299,
+  "same_mask": true,
+  "pruned": {
+   "njs": 0.526,
+   "bionjs": "FAIL",
+   "mvrs": 0.485
+  },
+  "uncompressed": {
+   "njs": "FAIL",
+   "bionjs": 0.392,
+   "mvrs": "FAIL"
+  }
+ }
+]

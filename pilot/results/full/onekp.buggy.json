@@ -1,0 +1,10112 @@
+[
+ {
+  "cond": "full",
+  "rep": 1,
+  "groups": null,
+  "genes_used": 852,
+  "cells_kept": 57903,
+  "pairs": 2134737,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.08,
+    "FN_shared": 0.067
+   },
+   "bionjs": {
+    "nRF": 0.07,
+    "FN_shared": 0.067
+   },
+   "mvrs": {
+    "nRF": 0.07,
+    "FN_shared": 0.067
+   },
+   "fastme": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "astrid2": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "astrid2p": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "astrid2cal": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "calpy": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "calfill": {
+    "nRF": 0.07,
+    "FN_shared": 0.045
+   },
+   "astral": {
+    "nRF": 0.0,
+    "FN_shared": 0.0
+   },
+   "asteroid": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.67,
+   "astrid2p": 0.7,
+   "astrid2cal": 0.93,
+   "calpy": 1.1,
+   "calfill": 0.5,
+   "astral": 128.55,
+   "asteroid": 85.2,
+   "twostage": 5.8
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "bionjs": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "mvrs": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "fastme": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "astrid2": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "astrid2p": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "astrid2cal": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "calpy": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "calfill": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "astral": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "asteroid": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   },
+   "twostage": {
+    "nRF": 0.0,
+    "nQD": 0.0
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 1,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 583,
+  "cells_kept": 22104,
+  "pairs": 640567,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.22,
+    "FN_shared": 0.191
+   },
+   "bionjs": {
+    "nRF": 0.21,
+    "FN_shared": 0.18
+   },
+   "mvrs": {
+    "nRF": 0.23,
+    "FN_shared": 0.191
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "FN_shared": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.42,
+    "FN_shared": 0.382
+   },
+   "astrid2cal": {
+    "nRF": 0.29,
+    "FN_shared": 0.247
+   },
+   "calpy": {
+    "nRF": 0.16,
+    "FN_shared": 0.135
+   },
+   "calfill": {
+    "nRF": 0.4,
+    "FN_shared": 0.36
+   },
+   "astral": {
+    "nRF": 0.07,
+    "FN_shared": 0.022
+   },
+   "asteroid": {
+    "nRF": 0.1,
+    "FN_shared": 0.056
+   },
+   "twostage": {
+    "nRF": 0.1,
+    "FN_shared": 0.056
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.49,
+   "astrid2p": 0.71,
+   "astrid2cal": 0.76,
+   "calpy": 1.16,
+   "calfill": 0.57,
+   "astral": 20.2,
+   "asteroid": 40.57,
+   "twostage": 2.99
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "bionjs": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "mvrs": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "calfill": {
+    "nRF": 0.27,
+    "FN_shared": 0.225
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.22,
+      "nQD": 0.0879
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "nQD": 0.0981
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.0727
+     },
+     "calpy": {
+      "nRF": 0.1,
+      "nQD": 0.0166
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0703
+     },
+     "bionjs": {
+      "nRF": 0.17,
+      "nQD": 0.0765
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "nQD": 0.0752
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.017
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.21,
+      "nQD": 0.0806
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "nQD": 0.0834
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.076
+     },
+     "calpy": {
+      "nRF": 0.1,
+      "nQD": 0.0166
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.169
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.17,
+      "nQD": 0.0702
+     },
+     "bionjs": {
+      "nRF": 0.19,
+      "nQD": 0.0805
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "nQD": 0.0721
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.017
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.18,
+    "nQD": 0.0703
+   },
+   "bionjs": {
+    "nRF": 0.17,
+    "nQD": 0.0765
+   },
+   "mvrs": {
+    "nRF": 0.23,
+    "nQD": 0.0755
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nQD": 0.6124
+   },
+   "astrid2p": {
+    "nRF": 0.4,
+    "nQD": 0.1321
+   },
+   "astrid2cal": {
+    "nRF": 0.27,
+    "nQD": 0.1839
+   },
+   "calpy": {
+    "nRF": 0.12,
+    "nQD": 0.017
+   },
+   "calfill": {
+    "nRF": 0.38,
+    "nQD": 0.132
+   },
+   "astral": {
+    "nRF": 0.07,
+    "nQD": 0.0049
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "nQD": 0.0184
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "nQD": 0.0184
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.1,
+    "nQD": 0.0315
+   },
+   "bionjs": {
+    "nRF": 0.09,
+    "nQD": 0.021
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "nQD": 0.0205
+   },
+   "calfill": {
+    "nRF": 0.25,
+    "nQD": 0.1841
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 2,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 592,
+  "cells_kept": 21986,
+  "pairs": 640477,
+  "missing_entries": 556,
+  "missing_frac": 0.106,
+  "score": {
+   "njs": {
+    "nRF": 0.22,
+    "FN_shared": 0.191
+   },
+   "bionjs": {
+    "nRF": 0.22,
+    "FN_shared": 0.191
+   },
+   "mvrs": {
+    "nRF": 0.22,
+    "FN_shared": 0.191
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "FN_shared": 0.989
+   },
+   "astrid2p": {
+    "nRF": 0.36,
+    "FN_shared": 0.337
+   },
+   "astrid2cal": {
+    "nRF": 0.17,
+    "FN_shared": 0.135
+   },
+   "calpy": {
+    "nRF": 0.16,
+    "FN_shared": 0.124
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.146
+   },
+   "astral": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.07,
+    "FN_shared": 0.034
+   },
+   "twostage": {
+    "nRF": 0.07,
+    "FN_shared": 0.034
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.47,
+   "astrid2p": 0.51,
+   "astrid2cal": 0.65,
+   "calpy": 1.16,
+   "calfill": 0.58,
+   "astral": 24.94,
+   "asteroid": 35.82,
+   "twostage": 1.27
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.1,
+    "FN_shared": 0.067
+   },
+   "bionjs": {
+    "nRF": 0.11,
+    "FN_shared": 0.079
+   },
+   "mvrs": {
+    "nRF": 0.08,
+    "FN_shared": 0.056
+   },
+   "calfill": {
+    "nRF": 0.15,
+    "FN_shared": 0.124
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "FN_shared": 0.124
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.21,
+      "nQD": 0.063
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.0595
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "nQD": 0.0297
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0294
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.19,
+      "FN_shared": 0.157
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.101
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.19,
+      "nQD": 0.0442
+     },
+     "bionjs": {
+      "nRF": 0.18,
+      "nQD": 0.0672
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.0279
+     },
+     "calpy": {
+      "nRF": 0.11,
+      "nQD": 0.0145
+     }
+    }
+   },
+   "between50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "FN_shared": 0.146
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.21,
+      "nQD": 0.0616
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.0669
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "nQD": 0.0293
+     },
+     "calpy": {
+      "nRF": 0.18,
+      "nQD": 0.0812
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.18,
+      "FN_shared": 0.157
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "calpy": {
+      "nRF": 0.17,
+      "FN_shared": 0.124
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.16,
+      "nQD": 0.0332
+     },
+     "bionjs": {
+      "nRF": 0.18,
+      "nQD": 0.0672
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.0279
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "nQD": 0.067
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.21,
+    "nQD": 0.0304
+   },
+   "bionjs": {
+    "nRF": 0.21,
+    "nQD": 0.0698
+   },
+   "mvrs": {
+    "nRF": 0.21,
+    "nQD": 0.0279
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "nQD": 0.5475
+   },
+   "astrid2p": {
+    "nRF": 0.34,
+    "nQD": 0.0983
+   },
+   "astrid2cal": {
+    "nRF": 0.16,
+    "nQD": 0.0367
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "nQD": 0.0294
+   },
+   "calfill": {
+    "nRF": 0.17,
+    "nQD": 0.0368
+   },
+   "astral": {
+    "nRF": 0.11,
+    "nQD": 0.0215
+   },
+   "asteroid": {
+    "nRF": 0.05,
+    "nQD": 0.0023
+   },
+   "twostage": {
+    "nRF": 0.05,
+    "nQD": 0.0023
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.09,
+    "nQD": 0.0134
+   },
+   "bionjs": {
+    "nRF": 0.11,
+    "nQD": 0.0136
+   },
+   "mvrs": {
+    "nRF": 0.07,
+    "nQD": 0.0009
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0273
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 3,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 599,
+  "cells_kept": 22247,
+  "pairs": 642918,
+  "missing_entries": 556,
+  "missing_frac": 0.106,
+  "score": {
+   "njs": {
+    "nRF": 0.21,
+    "FN_shared": 0.169
+   },
+   "bionjs": {
+    "nRF": 0.27,
+    "FN_shared": 0.236
+   },
+   "mvrs": {
+    "nRF": 0.21,
+    "FN_shared": 0.191
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.16,
+    "FN_shared": 0.135
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "calpy": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "calfill": {
+    "nRF": 0.15,
+    "FN_shared": 0.124
+   },
+   "astral": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   },
+   "asteroid": {
+    "nRF": 0.16,
+    "FN_shared": 0.146
+   },
+   "twostage": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.59,
+   "astrid2p": 0.87,
+   "astrid2cal": 0.84,
+   "calpy": 1.3,
+   "calfill": 0.55,
+   "astral": 21.36,
+   "asteroid": 35.01,
+   "twostage": 1.33
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.08,
+    "FN_shared": 0.056
+   },
+   "bionjs": {
+    "nRF": 0.08,
+    "FN_shared": 0.056
+   },
+   "mvrs": {
+    "nRF": 0.25,
+    "FN_shared": 0.236
+   },
+   "calfill": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.27,
+      "FN_shared": 0.236
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.236
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.03
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.03
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "nQD": 0.0376
+     },
+     "calpy": {
+      "nRF": 0.09,
+      "nQD": 0.018
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "FN_shared": 0.236
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0298
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "nQD": 0.0398
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.0427
+     },
+     "calpy": {
+      "nRF": 0.08,
+      "nQD": 0.0183
+     }
+    }
+   },
+   "between50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.17,
+      "FN_shared": 0.146
+     },
+     "bionjs": {
+      "nRF": 0.17,
+      "FN_shared": 0.146
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "FN_shared": 0.101
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.14,
+      "nQD": 0.0222
+     },
+     "bionjs": {
+      "nRF": 0.13,
+      "nQD": 0.0118
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.0284
+     },
+     "calpy": {
+      "nRF": 0.1,
+      "nQD": 0.0229
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0583
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.0674
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "nQD": 0.0604
+     },
+     "calpy": {
+      "nRF": 0.11,
+      "nQD": 0.0336
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.17,
+    "nQD": 0.0292
+   },
+   "bionjs": {
+    "nRF": 0.24,
+    "nQD": 0.0395
+   },
+   "mvrs": {
+    "nRF": 0.22,
+    "nQD": 0.0426
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.4002
+   },
+   "astrid2p": {
+    "nRF": 0.14,
+    "nQD": 0.0277
+   },
+   "astrid2cal": {
+    "nRF": 0.1,
+    "nQD": 0.0211
+   },
+   "calpy": {
+    "nRF": 0.1,
+    "nQD": 0.0211
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "nQD": 0.0276
+   },
+   "astral": {
+    "nRF": 0.08,
+    "nQD": 0.0241
+   },
+   "asteroid": {
+    "nRF": 0.15,
+    "nQD": 0.0348
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "nQD": 0.0267
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.06,
+    "nQD": 0.0121
+   },
+   "bionjs": {
+    "nRF": 0.03,
+    "nQD": 0.0004
+   },
+   "mvrs": {
+    "nRF": 0.26,
+    "nQD": 0.1579
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.027
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 4,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 596,
+  "cells_kept": 21886,
+  "pairs": 619268,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.25,
+    "FN_shared": 0.213
+   },
+   "bionjs": {
+    "nRF": 0.25,
+    "FN_shared": 0.213
+   },
+   "mvrs": {
+    "nRF": 0.26,
+    "FN_shared": 0.225
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "FN_shared": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   },
+   "astrid2cal": {
+    "nRF": 0.17,
+    "FN_shared": 0.124
+   },
+   "calpy": {
+    "nRF": 0.29,
+    "FN_shared": 0.247
+   },
+   "calfill": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   },
+   "astral": {
+    "nRF": 0.08,
+    "FN_shared": 0.067
+   },
+   "asteroid": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   },
+   "twostage": {
+    "nRF": 0.14,
+    "FN_shared": 0.101
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.06,
+   "mvrs": 0.07,
+   "astrid2": 0.52,
+   "astrid2p": 0.62,
+   "astrid2cal": 0.8,
+   "calpy": 1.21,
+   "calfill": 0.58,
+   "astral": 24.43,
+   "asteroid": 33.92,
+   "twostage": 1.52
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.18,
+    "FN_shared": 0.146
+   },
+   "bionjs": {
+    "nRF": 0.16,
+    "FN_shared": 0.124
+   },
+   "mvrs": {
+    "nRF": 0.12,
+    "FN_shared": 0.101
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.0769
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "nQD": 0.0777
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "nQD": 0.062
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "nQD": 0.0558
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     },
+     "mvrs": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.26,
+      "nQD": 0.0852
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.0637
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "nQD": 0.0688
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "nQD": 0.1156
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.27,
+      "FN_shared": 0.225
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.069
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.0884
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.062
+     },
+     "calpy": {
+      "nRF": 0.27,
+      "nQD": 0.1059
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     },
+     "mvrs": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.26,
+      "nQD": 0.0714
+     },
+     "bionjs": {
+      "nRF": 0.25,
+      "nQD": 0.0927
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "nQD": 0.0689
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "nQD": 0.1156
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.26,
+    "nQD": 0.0852
+   },
+   "bionjs": {
+    "nRF": 0.23,
+    "nQD": 0.0633
+   },
+   "mvrs": {
+    "nRF": 0.25,
+    "nQD": 0.0688
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nQD": 0.5189
+   },
+   "astrid2p": {
+    "nRF": 0.21,
+    "nQD": 0.0698
+   },
+   "astrid2cal": {
+    "nRF": 0.16,
+    "nQD": 0.0355
+   },
+   "calpy": {
+    "nRF": 0.29,
+    "nQD": 0.1156
+   },
+   "calfill": {
+    "nRF": 0.21,
+    "nQD": 0.0603
+   },
+   "astral": {
+    "nRF": 0.08,
+    "nQD": 0.0159
+   },
+   "asteroid": {
+    "nRF": 0.12,
+    "nQD": 0.017
+   },
+   "twostage": {
+    "nRF": 0.11,
+    "nQD": 0.0167
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.12,
+    "nQD": 0.031
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "nQD": 0.0317
+   },
+   "mvrs": {
+    "nRF": 0.09,
+    "nQD": 0.0019
+   },
+   "calfill": {
+    "nRF": 0.16,
+    "nQD": 0.0302
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 5,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 603,
+  "cells_kept": 22156,
+  "pairs": 637930,
+  "missing_entries": 556,
+  "missing_frac": 0.106,
+  "score": {
+   "njs": {
+    "nRF": 0.23,
+    "FN_shared": 0.202
+   },
+   "bionjs": {
+    "nRF": 0.23,
+    "FN_shared": 0.202
+   },
+   "mvrs": {
+    "nRF": 0.22,
+    "FN_shared": 0.202
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "FN_shared": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.27,
+    "FN_shared": 0.225
+   },
+   "astrid2cal": {
+    "nRF": 0.16,
+    "FN_shared": 0.124
+   },
+   "calpy": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   },
+   "calfill": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   },
+   "astral": {
+    "nRF": 0.11,
+    "FN_shared": 0.067
+   },
+   "asteroid": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "twostage": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.47,
+   "astrid2p": 0.55,
+   "astrid2cal": 0.68,
+   "calpy": 1.21,
+   "calfill": 0.6,
+   "astral": 22.55,
+   "asteroid": 43.02,
+   "twostage": 1.3
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.12,
+    "FN_shared": 0.112
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "FN_shared": 0.112
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "calfill": {
+    "nRF": 0.14,
+    "FN_shared": 0.101
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.1385
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.1267
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.1003
+     },
+     "calpy": {
+      "nRF": 0.11,
+      "nQD": 0.0041
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "FN_shared": 0.112
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0927
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.1432
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "nQD": 0.0643
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.0043
+     }
+    }
+   },
+   "between50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.202
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.101
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.1436
+     },
+     "bionjs": {
+      "nRF": 0.19,
+      "nQD": 0.1322
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.1062
+     },
+     "calpy": {
+      "nRF": 0.11,
+      "nQD": 0.0057
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.21,
+      "nQD": 0.0921
+     },
+     "bionjs": {
+      "nRF": 0.19,
+      "nQD": 0.1086
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.1007
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "nQD": 0.0045
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.21,
+    "nQD": 0.087
+   },
+   "bionjs": {
+    "nRF": 0.21,
+    "nQD": 0.1433
+   },
+   "mvrs": {
+    "nRF": 0.19,
+    "nQD": 0.0643
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nQD": 0.5208
+   },
+   "astrid2p": {
+    "nRF": 0.24,
+    "nQD": 0.0226
+   },
+   "astrid2cal": {
+    "nRF": 0.13,
+    "nQD": 0.0105
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "nQD": 0.0041
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.004
+   },
+   "astral": {
+    "nRF": 0.11,
+    "nQD": 0.0387
+   },
+   "asteroid": {
+    "nRF": 0.05,
+    "nQD": 0.0011
+   },
+   "twostage": {
+    "nRF": 0.05,
+    "nQD": 0.0011
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.08,
+    "nQD": 0.0158
+   },
+   "bionjs": {
+    "nRF": 0.07,
+    "nQD": 0.0053
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "nQD": 0.0346
+   },
+   "calfill": {
+    "nRF": 0.09,
+    "nQD": 0.0037
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 6,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 592,
+  "cells_kept": 21756,
+  "pairs": 625752,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.21,
+    "FN_shared": 0.18
+   },
+   "bionjs": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   },
+   "mvrs": {
+    "nRF": 0.24,
+    "FN_shared": 0.213
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "FN_shared": 0.989
+   },
+   "astrid2p": {
+    "nRF": 0.25,
+    "FN_shared": 0.213
+   },
+   "astrid2cal": {
+    "nRF": 0.19,
+    "FN_shared": 0.146
+   },
+   "calpy": {
+    "nRF": 0.19,
+    "FN_shared": 0.146
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   },
+   "astral": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   },
+   "asteroid": {
+    "nRF": 0.14,
+    "FN_shared": 0.101
+   },
+   "twostage": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.5,
+   "astrid2p": 0.81,
+   "astrid2cal": 0.91,
+   "calpy": 1.36,
+   "calfill": 0.6,
+   "astral": 23.57,
+   "asteroid": 42.94,
+   "twostage": 2.0
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.17,
+    "FN_shared": 0.146
+   },
+   "bionjs": {
+    "nRF": 0.15,
+    "FN_shared": 0.101
+   },
+   "mvrs": {
+    "nRF": 0.16,
+    "FN_shared": 0.146
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.19,
+      "nQD": 0.0921
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.136
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "nQD": 0.0511
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "nQD": 0.0313
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "FN_shared": 0.157
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0757
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.1617
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.0542
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0311
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "FN_shared": 0.146
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.19,
+      "nQD": 0.0724
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.136
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "nQD": 0.0526
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0312
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.3,
+      "FN_shared": 0.27
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.3,
+      "FN_shared": 0.281
+     },
+     "calpy": {
+      "nRF": 0.21,
+      "FN_shared": 0.169
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.27,
+      "nQD": 0.1472
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "nQD": 0.1429
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.1363
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "nQD": 0.0313
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.19,
+    "nQD": 0.0757
+   },
+   "bionjs": {
+    "nRF": 0.19,
+    "nQD": 0.1617
+   },
+   "mvrs": {
+    "nRF": 0.2,
+    "nQD": 0.0821
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "nQD": 0.4394
+   },
+   "astrid2p": {
+    "nRF": 0.19,
+    "nQD": 0.0695
+   },
+   "astrid2cal": {
+    "nRF": 0.13,
+    "nQD": 0.0312
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "nQD": 0.0312
+   },
+   "calfill": {
+    "nRF": 0.12,
+    "nQD": 0.0311
+   },
+   "astral": {
+    "nRF": 0.15,
+    "nQD": 0.0729
+   },
+   "asteroid": {
+    "nRF": 0.12,
+    "nQD": 0.0338
+   },
+   "twostage": {
+    "nRF": 0.11,
+    "nQD": 0.0336
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.12,
+    "nQD": 0.0232
+   },
+   "bionjs": {
+    "nRF": 0.11,
+    "nQD": 0.032
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "nQD": 0.0064
+   },
+   "calfill": {
+    "nRF": 0.12,
+    "nQD": 0.0309
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 7,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 603,
+  "cells_kept": 22359,
+  "pairs": 646417,
+  "missing_entries": 556,
+  "missing_frac": 0.106,
+  "score": {
+   "njs": {
+    "nRF": 0.24,
+    "FN_shared": 0.225
+   },
+   "bionjs": {
+    "nRF": 0.21,
+    "FN_shared": 0.18
+   },
+   "mvrs": {
+    "nRF": 0.26,
+    "FN_shared": 0.236
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.19,
+    "FN_shared": 0.146
+   },
+   "astrid2cal": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "calpy": {
+    "nRF": 0.17,
+    "FN_shared": 0.124
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   },
+   "astral": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.056
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.056
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.48,
+   "astrid2p": 0.74,
+   "astrid2cal": 0.65,
+   "calpy": 1.06,
+   "calfill": 0.57,
+   "astral": 20.26,
+   "asteroid": 42.61,
+   "twostage": 1.81
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "bionjs": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "mvrs": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "calfill": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.2,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "FN_shared": 0.157
+     },
+     "calpy": {
+      "nRF": 0.17,
+      "FN_shared": 0.124
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0907
+     },
+     "bionjs": {
+      "nRF": 0.17,
+      "nQD": 0.233
+     },
+     "mvrs": {
+      "nRF": 0.17,
+      "nQD": 0.0514
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.036
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 51,
+    "missing_frac": 0.116,
+    "score": {
+     "njs": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "calpy": {
+      "nRF": 0.18,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.17,
+      "nQD": 0.1318
+     },
+     "bionjs": {
+      "nRF": 0.18,
+      "nQD": 0.2334
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "nQD": 0.0889
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "nQD": 0.0151
+     }
+    }
+   },
+   "between50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.19,
+      "FN_shared": 0.169
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.202
+     },
+     "mvrs": {
+      "nRF": 0.18,
+      "FN_shared": 0.146
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.17,
+      "nQD": 0.0821
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.2001
+     },
+     "mvrs": {
+      "nRF": 0.16,
+      "nQD": 0.0406
+     },
+     "calpy": {
+      "nRF": 0.17,
+      "nQD": 0.0619
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 102,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "mvrs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.1381
+     },
+     "bionjs": {
+      "nRF": 0.19,
+      "nQD": 0.2336
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "nQD": 0.0948
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "nQD": 0.0152
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.22,
+    "nQD": 0.0916
+   },
+   "bionjs": {
+    "nRF": 0.18,
+    "nQD": 0.2334
+   },
+   "mvrs": {
+    "nRF": 0.24,
+    "nQD": 0.0887
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.4169
+   },
+   "astrid2p": {
+    "nRF": 0.16,
+    "nQD": 0.0597
+   },
+   "astrid2cal": {
+    "nRF": 0.29,
+    "nQD": 0.2835
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "nQD": 0.0151
+   },
+   "calfill": {
+    "nRF": 0.15,
+    "nQD": 0.0583
+   },
+   "astral": {
+    "nRF": 0.1,
+    "nQD": 0.0347
+   },
+   "asteroid": {
+    "nRF": 0.06,
+    "nQD": 0.0024
+   },
+   "twostage": {
+    "nRF": 0.06,
+    "nQD": 0.0024
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.07,
+    "nQD": 0.0114
+   },
+   "bionjs": {
+    "nRF": 0.07,
+    "nQD": 0.0114
+   },
+   "mvrs": {
+    "nRF": 0.07,
+    "nQD": 0.027
+   },
+   "calfill": {
+    "nRF": 0.15,
+    "nQD": 0.0583
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 8,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 604,
+  "cells_kept": 21801,
+  "pairs": 619453,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.27,
+    "FN_shared": 0.247
+   },
+   "bionjs": {
+    "nRF": 0.27,
+    "FN_shared": 0.247
+   },
+   "mvrs": {
+    "nRF": 0.24,
+    "FN_shared": 0.213
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.31,
+    "FN_shared": 0.292
+   },
+   "astrid2cal": {
+    "nRF": 0.16,
+    "FN_shared": 0.146
+   },
+   "calpy": {
+    "nRF": 0.15,
+    "FN_shared": 0.135
+   },
+   "calfill": {
+    "nRF": 0.3,
+    "FN_shared": 0.281
+   },
+   "astral": {
+    "nRF": 0.1,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.49,
+   "astrid2p": 0.56,
+   "astrid2cal": 0.67,
+   "calpy": 1.12,
+   "calfill": 0.57,
+   "astral": 20.88,
+   "asteroid": 39.18,
+   "twostage": 1.92
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.12,
+    "FN_shared": 0.101
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "mvrs": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "calfill": {
+    "nRF": 0.28,
+    "FN_shared": 0.258
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.25,
+      "FN_shared": 0.225
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "mvrs": {
+      "nRF": 0.26,
+      "FN_shared": 0.247
+     },
+     "calpy": {
+      "nRF": 0.16,
+      "FN_shared": 0.146
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.22,
+      "nQD": 0.1384
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.1474
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.1281
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0074
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.1393
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.1429
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "nQD": 0.0733
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.007
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.202
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0767
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.095
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "nQD": 0.0619
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.0072
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.26,
+      "FN_shared": 0.247
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     },
+     "mvrs": {
+      "nRF": 0.27,
+      "FN_shared": 0.258
+     },
+     "calpy": {
+      "nRF": 0.15,
+      "FN_shared": 0.124
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.23,
+      "nQD": 0.1392
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.1427
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "nQD": 0.1284
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0074
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.24,
+    "nQD": 0.1461
+   },
+   "bionjs": {
+    "nRF": 0.24,
+    "nQD": 0.1429
+   },
+   "mvrs": {
+    "nRF": 0.21,
+    "nQD": 0.0733
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.449
+   },
+   "astrid2p": {
+    "nRF": 0.3,
+    "nQD": 0.1015
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "nQD": 0.0093
+   },
+   "calpy": {
+    "nRF": 0.12,
+    "nQD": 0.007
+   },
+   "calfill": {
+    "nRF": 0.29,
+    "nQD": 0.1007
+   },
+   "astral": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "asteroid": {
+    "nRF": 0.07,
+    "nQD": 0.0053
+   },
+   "twostage": {
+    "nRF": 0.07,
+    "nQD": 0.0053
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.08,
+    "nQD": 0.0132
+   },
+   "bionjs": {
+    "nRF": 0.06,
+    "nQD": 0.0051
+   },
+   "mvrs": {
+    "nRF": 0.08,
+    "nQD": 0.0051
+   },
+   "calfill": {
+    "nRF": 0.27,
+    "nQD": 0.08
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 9,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 562,
+  "cells_kept": 21801,
+  "pairs": 633523,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.23,
+    "FN_shared": 0.18
+   },
+   "bionjs": {
+    "nRF": 0.23,
+    "FN_shared": 0.18
+   },
+   "mvrs": {
+    "nRF": 0.23,
+    "FN_shared": 0.191
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "FN_shared": 0.989
+   },
+   "astrid2p": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   },
+   "astrid2cal": {
+    "nRF": 0.2,
+    "FN_shared": 0.146
+   },
+   "calpy": {
+    "nRF": 0.22,
+    "FN_shared": 0.169
+   },
+   "calfill": {
+    "nRF": 0.19,
+    "FN_shared": 0.135
+   },
+   "astral": {
+    "nRF": 0.06,
+    "FN_shared": 0.034
+   },
+   "asteroid": {
+    "nRF": 0.14,
+    "FN_shared": 0.09
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "FN_shared": 0.056
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.59,
+   "astrid2p": 0.83,
+   "astrid2cal": 0.81,
+   "calpy": 1.33,
+   "calfill": 0.57,
+   "astral": 20.04,
+   "asteroid": 37.18,
+   "twostage": 1.3
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.29,
+    "FN_shared": 0.258
+   },
+   "bionjs": {
+    "nRF": 0.22,
+    "FN_shared": 0.169
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.19,
+    "FN_shared": 0.135
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "calpy": {
+      "nRF": 0.22,
+      "FN_shared": 0.169
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.21,
+      "nQD": 0.04
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.0345
+     },
+     "mvrs": {
+      "nRF": 0.2,
+      "nQD": 0.0389
+     },
+     "calpy": {
+      "nRF": 0.18,
+      "nQD": 0.0212
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.24,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.23,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.146
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.23,
+      "nQD": 0.0742
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "nQD": 0.082
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "nQD": 0.0473
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "nQD": 0.0146
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.21,
+      "FN_shared": 0.146
+     },
+     "bionjs": {
+      "nRF": 0.21,
+      "FN_shared": 0.157
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "calpy": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0342
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.0305
+     },
+     "mvrs": {
+      "nRF": 0.21,
+      "nQD": 0.034
+     },
+     "calpy": {
+      "nRF": 0.18,
+      "nQD": 0.0853
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.27,
+      "FN_shared": 0.213
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "FN_shared": 0.213
+     },
+     "mvrs": {
+      "nRF": 0.27,
+      "FN_shared": 0.225
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "FN_shared": 0.135
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.25,
+      "nQD": 0.0742
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.0821
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "nQD": 0.0475
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.0144
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.22,
+    "nQD": 0.0741
+   },
+   "bionjs": {
+    "nRF": 0.22,
+    "nQD": 0.082
+   },
+   "mvrs": {
+    "nRF": 0.21,
+    "nQD": 0.0473
+   },
+   "astrid2": {
+    "nRF": 0.99,
+    "nQD": 0.3387
+   },
+   "astrid2p": {
+    "nRF": 0.24,
+    "nQD": 0.0321
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "nQD": 0.0146
+   },
+   "calpy": {
+    "nRF": 0.18,
+    "nQD": 0.0212
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "nQD": 0.0144
+   },
+   "astral": {
+    "nRF": 0.06,
+    "nQD": 0.0117
+   },
+   "asteroid": {
+    "nRF": 0.1,
+    "nQD": 0.0481
+   },
+   "twostage": {
+    "nRF": 0.06,
+    "nQD": 0.0156
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.28,
+    "nQD": 0.1435
+   },
+   "bionjs": {
+    "nRF": 0.2,
+    "nQD": 0.0585
+   },
+   "mvrs": {
+    "nRF": 0.08,
+    "nQD": 0.0006
+   },
+   "calfill": {
+    "nRF": 0.14,
+    "nQD": 0.0147
+   }
+  }
+ },
+ {
+  "cond": "c2",
+  "rep": 10,
+  "groups": [
+   95,
+   8
+  ],
+  "genes_used": 584,
+  "cells_kept": 21857,
+  "pairs": 630666,
+  "missing_entries": 554,
+  "missing_frac": 0.105,
+  "score": {
+   "njs": {
+    "nRF": 0.21,
+    "FN_shared": 0.169
+   },
+   "bionjs": {
+    "nRF": 0.18,
+    "FN_shared": 0.135
+   },
+   "mvrs": {
+    "nRF": 0.25,
+    "FN_shared": 0.213
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.21,
+    "FN_shared": 0.18
+   },
+   "astrid2cal": {
+    "nRF": 0.2,
+    "FN_shared": 0.18
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "calfill": {
+    "nRF": 0.2,
+    "FN_shared": 0.18
+   },
+   "astral": {
+    "nRF": 0.12,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "twostage": {
+    "nRF": 0.06,
+    "FN_shared": 0.056
+   }
+  },
+  "secs": {
+   "njs": 0.07,
+   "bionjs": 0.07,
+   "mvrs": 0.07,
+   "astrid2": 0.52,
+   "astrid2p": 0.62,
+   "astrid2cal": 0.81,
+   "calpy": 1.2,
+   "calfill": 0.56,
+   "astral": 22.84,
+   "asteroid": 31.25,
+   "twostage": 1.54
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "FN_shared": 0.067
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.19,
+      "FN_shared": 0.146
+     },
+     "mvrs": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "FN_shared": 0.101
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0126
+     },
+     "bionjs": {
+      "nRF": 0.17,
+      "nQD": 0.0424
+     },
+     "mvrs": {
+      "nRF": 0.22,
+      "nQD": 0.0196
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "nQD": 0.0294
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 52,
+    "missing_frac": 0.115,
+    "score": {
+     "njs": {
+      "nRF": 0.2,
+      "FN_shared": 0.157
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.14,
+      "FN_shared": 0.101
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0303
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.046
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.0443
+     },
+     "calpy": {
+      "nRF": 0.12,
+      "nQD": 0.0294
+     }
+    }
+   },
+   "between50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.23,
+      "FN_shared": 0.191
+     },
+     "bionjs": {
+      "nRF": 0.18,
+      "FN_shared": 0.135
+     },
+     "mvrs": {
+      "nRF": 0.18,
+      "FN_shared": 0.135
+     },
+     "calpy": {
+      "nRF": 0.2,
+      "FN_shared": 0.169
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.2,
+      "nQD": 0.0318
+     },
+     "bionjs": {
+      "nRF": 0.16,
+      "nQD": 0.0312
+     },
+     "mvrs": {
+      "nRF": 0.19,
+      "nQD": 0.0167
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "nQD": 0.0382
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 103,
+    "missing_frac": 0.125,
+    "score": {
+     "njs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     },
+     "calpy": {
+      "nRF": 0.13,
+      "FN_shared": 0.09
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.18,
+      "nQD": 0.0128
+     },
+     "bionjs": {
+      "nRF": 0.2,
+      "nQD": 0.046
+     },
+     "mvrs": {
+      "nRF": 0.23,
+      "nQD": 0.0443
+     },
+     "calpy": {
+      "nRF": 0.11,
+      "nQD": 0.0146
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.17,
+    "nQD": 0.0127
+   },
+   "bionjs": {
+    "nRF": 0.16,
+    "nQD": 0.0262
+   },
+   "mvrs": {
+    "nRF": 0.24,
+    "nQD": 0.0451
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.4943
+   },
+   "astrid2p": {
+    "nRF": 0.2,
+    "nQD": 0.07
+   },
+   "astrid2cal": {
+    "nRF": 0.21,
+    "nQD": 0.07
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "nQD": 0.0294
+   },
+   "calfill": {
+    "nRF": 0.21,
+    "nQD": 0.07
+   },
+   "astral": {
+    "nRF": 0.12,
+    "nQD": 0.0501
+   },
+   "asteroid": {
+    "nRF": 0.11,
+    "nQD": 0.0658
+   },
+   "twostage": {
+    "nRF": 0.07,
+    "nQD": 0.0326
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.08,
+    "nQD": 0.0154
+   },
+   "bionjs": {
+    "nRF": 0.1,
+    "nQD": 0.016
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0044
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0292
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 1,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 663,
+  "cells_kept": 11992,
+  "pairs": 204003,
+  "missing_entries": 2229,
+  "missing_frac": 0.424,
+  "score": {
+   "njs": {
+    "nRF": 0.34,
+    "FN_shared": 0.292
+   },
+   "bionjs": {
+    "nRF": 0.32,
+    "FN_shared": 0.27
+   },
+   "mvrs": {
+    "nRF": 0.39,
+    "FN_shared": 0.337
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.44,
+    "FN_shared": 0.393
+   },
+   "astrid2cal": {
+    "nRF": 0.37,
+    "FN_shared": 0.315
+   },
+   "calpy": {
+    "nRF": 0.32,
+    "FN_shared": 0.258
+   },
+   "calfill": {
+    "nRF": 0.42,
+    "FN_shared": 0.371
+   },
+   "astral": {
+    "nRF": 0.2,
+    "FN_shared": 0.124
+   },
+   "asteroid": {
+    "nRF": 0.47,
+    "FN_shared": 0.449
+   },
+   "twostage": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.48,
+   "astrid2p": 0.5,
+   "astrid2cal": 0.68,
+   "calpy": 1.12,
+   "calfill": 0.56,
+   "astral": 8.28,
+   "asteroid": 20.23,
+   "twostage": 0.81
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.41,
+    "FN_shared": 0.36
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.34,
+      "FN_shared": 0.281
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "FN_shared": 0.27
+     },
+     "calpy": {
+      "nRF": 0.35,
+      "FN_shared": 0.292
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.3,
+      "nQD": 0.1846
+     },
+     "bionjs": {
+      "nRF": 0.28,
+      "nQD": 0.1887
+     },
+     "mvrs": {
+      "nRF": 0.29,
+      "nQD": 0.1777
+     },
+     "calpy": {
+      "nRF": 0.34,
+      "nQD": 0.1258
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.35,
+      "FN_shared": 0.303
+     },
+     "bionjs": {
+      "nRF": 0.38,
+      "FN_shared": 0.326
+     },
+     "mvrs": {
+      "nRF": 0.36,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.27
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.3,
+      "nQD": 0.2336
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "nQD": 0.2306
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.1576
+     },
+     "calpy": {
+      "nRF": 0.32,
+      "nQD": 0.1359
+     }
+    }
+   },
+   "between50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.41,
+      "FN_shared": 0.36
+     },
+     "bionjs": {
+      "nRF": 0.37,
+      "FN_shared": 0.315
+     },
+     "mvrs": {
+      "nRF": 0.38,
+      "FN_shared": 0.326
+     },
+     "calpy": {
+      "nRF": 0.26,
+      "FN_shared": 0.202
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.37,
+      "nQD": 0.2632
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "nQD": 0.256
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "nQD": 0.2239
+     },
+     "calpy": {
+      "nRF": 0.26,
+      "nQD": 0.2048
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.36,
+      "FN_shared": 0.303
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.36,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.31,
+      "FN_shared": 0.247
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.2386
+     },
+     "bionjs": {
+      "nRF": 0.28,
+      "nQD": 0.1922
+     },
+     "mvrs": {
+      "nRF": 0.33,
+      "nQD": 0.1684
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "nQD": 0.1496
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.29,
+    "nQD": 0.2336
+   },
+   "bionjs": {
+    "nRF": 0.27,
+    "nQD": 0.2368
+   },
+   "mvrs": {
+    "nRF": 0.35,
+    "nQD": 0.1566
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "nQD": 0.5195
+   },
+   "astrid2p": {
+    "nRF": 0.43,
+    "nQD": 0.2285
+   },
+   "astrid2cal": {
+    "nRF": 0.36,
+    "nQD": 0.1954
+   },
+   "calpy": {
+    "nRF": 0.31,
+    "nQD": 0.101
+   },
+   "calfill": {
+    "nRF": 0.41,
+    "nQD": 0.2273
+   },
+   "astral": {
+    "nRF": 0.2,
+    "nQD": 0.0854
+   },
+   "asteroid": {
+    "nRF": 0.46,
+    "nQD": 0.2069
+   },
+   "twostage": {
+    "nRF": 0.3,
+    "nQD": 0.1739
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.39,
+    "nQD": 0.2049
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 2,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 645,
+  "cells_kept": 11864,
+  "pairs": 199757,
+  "missing_entries": 2227,
+  "missing_frac": 0.424,
+  "score": {
+   "njs": {
+    "nRF": 0.29,
+    "FN_shared": 0.247
+   },
+   "bionjs": {
+    "nRF": 0.32,
+    "FN_shared": 0.281
+   },
+   "mvrs": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "FN_shared": 1.0
+   },
+   "astrid2p": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "astrid2cal": {
+    "nRF": 0.2,
+    "FN_shared": 0.157
+   },
+   "calpy": {
+    "nRF": 0.33,
+    "FN_shared": 0.292
+   },
+   "calfill": {
+    "nRF": 0.32,
+    "FN_shared": 0.292
+   },
+   "astral": {
+    "nRF": 0.16,
+    "FN_shared": 0.101
+   },
+   "asteroid": {
+    "nRF": 0.42,
+    "FN_shared": 0.393
+   },
+   "twostage": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.43,
+   "astrid2p": 0.52,
+   "astrid2cal": 0.64,
+   "calpy": 1.1,
+   "calfill": 0.59,
+   "astral": 10.76,
+   "asteroid": 17.72,
+   "twostage": 0.87
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.3,
+    "FN_shared": 0.27
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     },
+     "bionjs": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "FN_shared": 0.281
+     },
+     "calpy": {
+      "nRF": 0.27,
+      "FN_shared": 0.236
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.3,
+      "nQD": 0.2263
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "nQD": 0.2186
+     },
+     "mvrs": {
+      "nRF": 0.34,
+      "nQD": 0.2451
+     },
+     "calpy": {
+      "nRF": 0.27,
+      "nQD": 0.1829
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     },
+     "bionjs": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.3,
+      "FN_shared": 0.258
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.292
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.28,
+      "nQD": 0.2229
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "nQD": 0.1257
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.2182
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "nQD": 0.2334
+     }
+    }
+   },
+   "between50": {
+    "masked": 112,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.32,
+      "FN_shared": 0.281
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "FN_shared": 0.281
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "FN_shared": 0.27
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.1164
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "nQD": 0.0818
+     },
+     "mvrs": {
+      "nRF": 0.37,
+      "nQD": 0.2749
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "nQD": 0.2333
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 112,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.3,
+      "FN_shared": 0.258
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.258
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "FN_shared": 0.281
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.29,
+      "nQD": 0.2173
+     },
+     "bionjs": {
+      "nRF": 0.29,
+      "nQD": 0.2299
+     },
+     "mvrs": {
+      "nRF": 0.33,
+      "nQD": 0.2189
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "nQD": 0.2091
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.28,
+    "nQD": 0.209
+   },
+   "bionjs": {
+    "nRF": 0.31,
+    "nQD": 0.1257
+   },
+   "mvrs": {
+    "nRF": 0.33,
+    "nQD": 0.235
+   },
+   "astrid2": {
+    "nRF": 1.0,
+    "nQD": 0.4691
+   },
+   "astrid2p": {
+    "nRF": 0.32,
+    "nQD": 0.257
+   },
+   "astrid2cal": {
+    "nRF": 0.21,
+    "nQD": 0.0669
+   },
+   "calpy": {
+    "nRF": 0.32,
+    "nQD": 0.2382
+   },
+   "calfill": {
+    "nRF": 0.32,
+    "nQD": 0.2426
+   },
+   "astral": {
+    "nRF": 0.16,
+    "nQD": 0.1021
+   },
+   "asteroid": {
+    "nRF": 0.42,
+    "nQD": 0.1739
+   },
+   "twostage": {
+    "nRF": 0.17,
+    "nQD": 0.156
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.3,
+    "nQD": 0.2446
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 3,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 693,
+  "cells_kept": 11996,
+  "pairs": 198646,
+  "missing_entries": 2233,
+  "missing_frac": 0.425,
+  "score": {
+   "njs": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "bionjs": {
+    "nRF": 0.3,
+    "FN_shared": 0.27
+   },
+   "mvrs": {
+    "nRF": 0.31,
+    "FN_shared": 0.281
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.27,
+    "FN_shared": 0.213
+   },
+   "astrid2cal": {
+    "nRF": 0.3,
+    "FN_shared": 0.247
+   },
+   "calpy": {
+    "nRF": 0.32,
+    "FN_shared": 0.27
+   },
+   "calfill": {
+    "nRF": 0.25,
+    "FN_shared": 0.191
+   },
+   "astral": {
+    "nRF": 0.16,
+    "FN_shared": 0.112
+   },
+   "asteroid": {
+    "nRF": 0.43,
+    "FN_shared": 0.382
+   },
+   "twostage": {
+    "nRF": 0.19,
+    "FN_shared": 0.124
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.55,
+   "astrid2p": 0.74,
+   "astrid2cal": 0.77,
+   "calpy": 1.03,
+   "calfill": 0.55,
+   "astral": 7.81,
+   "asteroid": 20.34,
+   "twostage": 0.89
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.25,
+    "FN_shared": 0.191
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.31,
+      "FN_shared": 0.292
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.281
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.281
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.28,
+      "nQD": 0.3207
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "nQD": 0.2803
+     },
+     "mvrs": {
+      "nRF": 0.34,
+      "nQD": 0.3849
+     },
+     "calpy": {
+      "nRF": 0.31,
+      "nQD": 0.2496
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.27,
+      "FN_shared": 0.236
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.326
+     },
+     "calpy": {
+      "nRF": 0.34,
+      "FN_shared": 0.292
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.2167
+     },
+     "bionjs": {
+      "nRF": 0.25,
+      "nQD": 0.3198
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.2589
+     },
+     "calpy": {
+      "nRF": 0.32,
+      "nQD": 0.2498
+     }
+    }
+   },
+   "between50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.28,
+      "FN_shared": 0.247
+     },
+     "calpy": {
+      "nRF": 0.32,
+      "FN_shared": 0.27
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.26,
+      "nQD": 0.1924
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "nQD": 0.2578
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "FN_shared": 0.292
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     },
+     "calpy": {
+      "nRF": 0.37,
+      "FN_shared": 0.315
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.25,
+      "nQD": 0.2212
+     },
+     "bionjs": {
+      "nRF": 0.28,
+      "nQD": 0.1987
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "nQD": 0.2235
+     },
+     "calpy": {
+      "nRF": 0.34,
+      "nQD": 0.2464
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.28,
+    "nQD": 0.3122
+   },
+   "bionjs": {
+    "nRF": 0.25,
+    "nQD": 0.3198
+   },
+   "mvrs": {
+    "nRF": 0.28,
+    "nQD": 0.2599
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.4091
+   },
+   "astrid2p": {
+    "nRF": 0.24,
+    "nQD": 0.1723
+   },
+   "astrid2cal": {
+    "nRF": 0.27,
+    "nQD": 0.1853
+   },
+   "calpy": {
+    "nRF": 0.3,
+    "nQD": 0.2456
+   },
+   "calfill": {
+    "nRF": 0.22,
+    "nQD": 0.1194
+   },
+   "astral": {
+    "nRF": 0.16,
+    "nQD": 0.0453
+   },
+   "asteroid": {
+    "nRF": 0.43,
+    "nQD": 0.2919
+   },
+   "twostage": {
+    "nRF": 0.17,
+    "nQD": 0.0862
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.22,
+    "nQD": 0.1148
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 4,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 667,
+  "cells_kept": 11923,
+  "pairs": 200304,
+  "missing_entries": 2229,
+  "missing_frac": 0.424,
+  "score": {
+   "njs": {
+    "nRF": 0.34,
+    "FN_shared": 0.303
+   },
+   "bionjs": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   },
+   "mvrs": {
+    "nRF": 0.35,
+    "FN_shared": 0.315
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.23,
+    "FN_shared": 0.18
+   },
+   "astrid2cal": {
+    "nRF": 0.23,
+    "FN_shared": 0.18
+   },
+   "calpy": {
+    "nRF": 0.37,
+    "FN_shared": 0.348
+   },
+   "calfill": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   },
+   "astral": {
+    "nRF": 0.14,
+    "FN_shared": 0.079
+   },
+   "asteroid": {
+    "nRF": 0.46,
+    "FN_shared": 0.438
+   },
+   "twostage": {
+    "nRF": 0.17,
+    "FN_shared": 0.101
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.54,
+   "astrid2p": 0.7,
+   "astrid2cal": 0.7,
+   "calpy": 1.04,
+   "calfill": 0.57,
+   "astral": 8.98,
+   "asteroid": 20.89,
+   "twostage": 0.52
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.19,
+    "FN_shared": 0.146
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.4,
+      "FN_shared": 0.371
+     },
+     "bionjs": {
+      "nRF": 0.42,
+      "FN_shared": 0.393
+     },
+     "mvrs": {
+      "nRF": 0.39,
+      "FN_shared": 0.36
+     },
+     "calpy": {
+      "nRF": 0.36,
+      "FN_shared": 0.348
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.37,
+      "nQD": 0.2923
+     },
+     "bionjs": {
+      "nRF": 0.39,
+      "nQD": 0.4339
+     },
+     "mvrs": {
+      "nRF": 0.4,
+      "nQD": 0.2889
+     },
+     "calpy": {
+      "nRF": 0.37,
+      "nQD": 0.2363
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.292
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.258
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.371
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.3,
+      "nQD": 0.2482
+     },
+     "bionjs": {
+      "nRF": 0.31,
+      "nQD": 0.2582
+     },
+     "mvrs": {
+      "nRF": 0.36,
+      "nQD": 0.2558
+     },
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.3309
+     }
+    }
+   },
+   "between50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.4,
+      "FN_shared": 0.371
+     },
+     "bionjs": {
+      "nRF": 0.44,
+      "FN_shared": 0.416
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.371
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.37,
+      "nQD": 0.3978
+     },
+     "bionjs": {
+      "nRF": 0.45,
+      "nQD": 0.4028
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.3222
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.292
+     },
+     "bionjs": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.27,
+      "FN_shared": 0.247
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.2667
+     },
+     "bionjs": {
+      "nRF": 0.31,
+      "nQD": 0.2593
+     },
+     "mvrs": {
+      "nRF": 0.36,
+      "nQD": 0.2163
+     },
+     "calpy": {
+      "nRF": 0.28,
+      "nQD": 0.1504
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.33,
+    "nQD": 0.267
+   },
+   "bionjs": {
+    "nRF": 0.31,
+    "nQD": 0.2582
+   },
+   "mvrs": {
+    "nRF": 0.36,
+    "nQD": 0.2558
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.3887
+   },
+   "astrid2p": {
+    "nRF": 0.2,
+    "nQD": 0.078
+   },
+   "astrid2cal": {
+    "nRF": 0.2,
+    "nQD": 0.0762
+   },
+   "calpy": {
+    "nRF": 0.38,
+    "nQD": 0.3307
+   },
+   "calfill": {
+    "nRF": 0.2,
+    "nQD": 0.078
+   },
+   "astral": {
+    "nRF": 0.14,
+    "nQD": 0.0696
+   },
+   "asteroid": {
+    "nRF": 0.48,
+    "nQD": 0.245
+   },
+   "twostage": {
+    "nRF": 0.19,
+    "nQD": 0.0855
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.19,
+    "nQD": 0.0767
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 5,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 643,
+  "cells_kept": 11801,
+  "pairs": 200016,
+  "missing_entries": 2233,
+  "missing_frac": 0.425,
+  "score": {
+   "njs": {
+    "nRF": 0.3,
+    "FN_shared": 0.27
+   },
+   "bionjs": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   },
+   "mvrs": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.36,
+    "FN_shared": 0.326
+   },
+   "astrid2cal": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "calpy": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   },
+   "calfill": {
+    "nRF": 0.36,
+    "FN_shared": 0.326
+   },
+   "astral": {
+    "nRF": 0.19,
+    "FN_shared": 0.157
+   },
+   "asteroid": {
+    "nRF": 0.38,
+    "FN_shared": 0.348
+   },
+   "twostage": {
+    "nRF": 0.22,
+    "FN_shared": 0.18
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.48,
+   "astrid2p": 0.61,
+   "astrid2cal": 0.56,
+   "calpy": 1.1,
+   "calfill": 0.56,
+   "astral": 8.36,
+   "asteroid": 20.66,
+   "twostage": 0.87
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.26,
+    "FN_shared": 0.225
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.29,
+      "FN_shared": 0.258
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.24,
+      "nQD": 0.1527
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.27,
+      "nQD": 0.1327
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.29,
+      "FN_shared": 0.258
+     },
+     "bionjs": {
+      "nRF": 0.29,
+      "FN_shared": 0.258
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "FN_shared": 0.236
+     },
+     "calpy": {
+      "nRF": 0.22,
+      "FN_shared": 0.18
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.25,
+      "nQD": 0.209
+     },
+     "bionjs": {
+      "nRF": 0.25,
+      "nQD": 0.1891
+     },
+     "mvrs": {
+      "nRF": 0.25,
+      "nQD": 0.1455
+     },
+     "calpy": {
+      "nRF": 0.19,
+      "nQD": 0.0938
+     }
+    }
+   },
+   "between50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.25,
+      "FN_shared": 0.213
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.23,
+      "nQD": 0.0774
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.28,
+      "FN_shared": 0.247
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.236
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "FN_shared": 0.202
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.26,
+      "nQD": 0.2092
+     },
+     "bionjs": {
+      "nRF": 0.24,
+      "nQD": 0.1602
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.2236
+     },
+     "calpy": {
+      "nRF": 0.21,
+      "nQD": 0.0926
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.25,
+    "nQD": 0.1772
+   },
+   "bionjs": {
+    "nRF": 0.26,
+    "nQD": 0.1947
+   },
+   "mvrs": {
+    "nRF": 0.26,
+    "nQD": 0.2104
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "nQD": 0.3071
+   },
+   "astrid2p": {
+    "nRF": 0.34,
+    "nQD": 0.1317
+   },
+   "astrid2cal": {
+    "nRF": 0.28,
+    "nQD": 0.1224
+   },
+   "calpy": {
+    "nRF": 0.2,
+    "nQD": 0.0941
+   },
+   "calfill": {
+    "nRF": 0.34,
+    "nQD": 0.1256
+   },
+   "astral": {
+    "nRF": 0.19,
+    "nQD": 0.1424
+   },
+   "asteroid": {
+    "nRF": 0.37,
+    "nQD": 0.217
+   },
+   "twostage": {
+    "nRF": 0.21,
+    "nQD": 0.0995
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.24,
+    "nQD": 0.1105
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 6,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 681,
+  "cells_kept": 11938,
+  "pairs": 198208,
+  "missing_entries": 2229,
+  "missing_frac": 0.424,
+  "score": {
+   "njs": {
+    "nRF": 0.33,
+    "FN_shared": 0.303
+   },
+   "bionjs": {
+    "nRF": 0.33,
+    "FN_shared": 0.303
+   },
+   "mvrs": {
+    "nRF": 0.32,
+    "FN_shared": 0.292
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.36,
+    "FN_shared": 0.315
+   },
+   "astrid2cal": {
+    "nRF": 0.31,
+    "FN_shared": 0.258
+   },
+   "calpy": {
+    "nRF": 0.35,
+    "FN_shared": 0.303
+   },
+   "calfill": {
+    "nRF": 0.34,
+    "FN_shared": 0.303
+   },
+   "astral": {
+    "nRF": 0.11,
+    "FN_shared": 0.079
+   },
+   "asteroid": {
+    "nRF": 0.36,
+    "FN_shared": 0.348
+   },
+   "twostage": {
+    "nRF": 0.17,
+    "FN_shared": 0.146
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.59,
+   "astrid2p": 0.66,
+   "astrid2cal": 0.83,
+   "calpy": 1.19,
+   "calfill": 0.55,
+   "astral": 9.37,
+   "asteroid": 18.75,
+   "twostage": 0.83
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.25,
+    "FN_shared": 0.213
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.36,
+    "FN_shared": 0.326
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.36,
+      "FN_shared": 0.337
+     },
+     "bionjs": {
+      "nRF": 0.36,
+      "FN_shared": 0.337
+     },
+     "mvrs": {
+      "nRF": 0.34,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.292
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.34,
+      "nQD": 0.1903
+     },
+     "bionjs": {
+      "nRF": 0.34,
+      "nQD": 0.363
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.224
+     },
+     "calpy": {
+      "nRF": 0.31,
+      "nQD": 0.1651
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.303
+     },
+     "bionjs": {
+      "nRF": 0.34,
+      "FN_shared": 0.315
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "FN_shared": 0.292
+     },
+     "calpy": {
+      "nRF": 0.36,
+      "FN_shared": 0.326
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.1946
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "nQD": 0.2101
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.2095
+     },
+     "calpy": {
+      "nRF": 0.32,
+      "nQD": 0.165
+     }
+    }
+   },
+   "between50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.41,
+      "FN_shared": 0.371
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.26,
+      "FN_shared": 0.213
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.39,
+      "nQD": 0.3353
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.2068
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.303
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "FN_shared": 0.303
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "FN_shared": 0.292
+     },
+     "calpy": {
+      "nRF": 0.37,
+      "FN_shared": 0.348
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.1946
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "nQD": 0.211
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.2095
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "nQD": 0.1634
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.31,
+    "nQD": 0.1853
+   },
+   "bionjs": {
+    "nRF": 0.33,
+    "nQD": 0.211
+   },
+   "mvrs": {
+    "nRF": 0.32,
+    "nQD": 0.1977
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "nQD": 0.3923
+   },
+   "astrid2p": {
+    "nRF": 0.33,
+    "nQD": 0.1808
+   },
+   "astrid2cal": {
+    "nRF": 0.28,
+    "nQD": 0.2613
+   },
+   "calpy": {
+    "nRF": 0.32,
+    "nQD": 0.1646
+   },
+   "calfill": {
+    "nRF": 0.32,
+    "nQD": 0.1999
+   },
+   "astral": {
+    "nRF": 0.11,
+    "nQD": 0.0328
+   },
+   "asteroid": {
+    "nRF": 0.36,
+    "nQD": 0.1754
+   },
+   "twostage": {
+    "nRF": 0.17,
+    "nQD": 0.0945
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.24,
+    "nQD": 0.0723
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.34,
+    "nQD": 0.1788
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 7,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 664,
+  "cells_kept": 12126,
+  "pairs": 210549,
+  "missing_entries": 2229,
+  "missing_frac": 0.424,
+  "score": {
+   "njs": {
+    "nRF": 0.35,
+    "FN_shared": 0.337
+   },
+   "bionjs": {
+    "nRF": 0.28,
+    "FN_shared": 0.258
+   },
+   "mvrs": {
+    "nRF": 0.29,
+    "FN_shared": 0.27
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.37,
+    "FN_shared": 0.36
+   },
+   "astrid2cal": {
+    "nRF": 0.36,
+    "FN_shared": 0.348
+   },
+   "calpy": {
+    "nRF": 0.31,
+    "FN_shared": 0.303
+   },
+   "calfill": {
+    "nRF": 0.32,
+    "FN_shared": 0.315
+   },
+   "astral": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.38,
+    "FN_shared": 0.371
+   },
+   "twostage": {
+    "nRF": 0.16,
+    "FN_shared": 0.124
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.46,
+   "astrid2p": 0.53,
+   "astrid2cal": 0.65,
+   "calpy": 1.12,
+   "calfill": 0.55,
+   "astral": 8.32,
+   "asteroid": 21.76,
+   "twostage": 0.81
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.22,
+    "FN_shared": 0.202
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.34,
+      "FN_shared": 0.326
+     },
+     "mvrs": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.23,
+      "FN_shared": 0.213
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.31,
+      "nQD": 0.3132
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "nQD": 0.2935
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.089
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 56,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.37,
+      "FN_shared": 0.36
+     },
+     "bionjs": {
+      "nRF": 0.37,
+      "FN_shared": 0.36
+     },
+     "mvrs": {
+      "nRF": 0.29,
+      "FN_shared": 0.27
+     },
+     "calpy": {
+      "nRF": 0.42,
+      "FN_shared": 0.416
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.35,
+      "nQD": 0.3698
+     },
+     "bionjs": {
+      "nRF": 0.35,
+      "nQD": 0.3801
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.2889
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "nQD": 0.3569
+     }
+    }
+   },
+   "between50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.32,
+      "FN_shared": 0.303
+     },
+     "bionjs": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     },
+     "mvrs": {
+      "nRF": 0.34,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.23,
+      "FN_shared": 0.213
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.29,
+      "nQD": 0.1981
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "nQD": 0.2052
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.1662
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.0822
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 111,
+    "missing_frac": 0.445,
+    "score": {
+     "njs": {
+      "nRF": 0.39,
+      "FN_shared": 0.382
+     },
+     "bionjs": {
+      "nRF": 0.3,
+      "FN_shared": 0.281
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "FN_shared": 0.292
+     },
+     "calpy": {
+      "nRF": 0.36,
+      "FN_shared": 0.348
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.37,
+      "nQD": 0.3698
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "nQD": 0.2947
+     },
+     "mvrs": {
+      "nRF": 0.3,
+      "nQD": 0.3011
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "nQD": 0.1082
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.32,
+    "nQD": 0.3649
+   },
+   "bionjs": {
+    "nRF": 0.25,
+    "nQD": 0.3026
+   },
+   "mvrs": {
+    "nRF": 0.28,
+    "nQD": 0.3022
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.5097
+   },
+   "astrid2p": {
+    "nRF": 0.39,
+    "nQD": 0.3574
+   },
+   "astrid2cal": {
+    "nRF": 0.39,
+    "nQD": 0.3281
+   },
+   "calpy": {
+    "nRF": 0.35,
+    "nQD": 0.3437
+   },
+   "calfill": {
+    "nRF": 0.35,
+    "nQD": 0.3524
+   },
+   "astral": {
+    "nRF": 0.13,
+    "nQD": 0.0846
+   },
+   "asteroid": {
+    "nRF": 0.38,
+    "nQD": 0.2346
+   },
+   "twostage": {
+    "nRF": 0.14,
+    "nQD": 0.0566
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.25,
+    "nQD": 0.0862
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 8,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 641,
+  "cells_kept": 11593,
+  "pairs": 187380,
+  "missing_entries": 2231,
+  "missing_frac": 0.425,
+  "score": {
+   "njs": {
+    "nRF": 0.34,
+    "FN_shared": 0.315
+   },
+   "bionjs": {
+    "nRF": 0.28,
+    "FN_shared": 0.247
+   },
+   "mvrs": {
+    "nRF": 0.26,
+    "FN_shared": 0.247
+   },
+   "astrid2": {
+    "nRF": 0.93,
+    "FN_shared": 0.921
+   },
+   "astrid2p": {
+    "nRF": 0.39,
+    "FN_shared": 0.371
+   },
+   "astrid2cal": {
+    "nRF": 0.35,
+    "FN_shared": 0.326
+   },
+   "calpy": {
+    "nRF": 0.23,
+    "FN_shared": 0.225
+   },
+   "calfill": {
+    "nRF": 0.35,
+    "FN_shared": 0.337
+   },
+   "astral": {
+    "nRF": 0.15,
+    "FN_shared": 0.124
+   },
+   "asteroid": {
+    "nRF": 0.39,
+    "FN_shared": 0.382
+   },
+   "twostage": {
+    "nRF": 0.2,
+    "FN_shared": 0.18
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.47,
+   "astrid2p": 0.52,
+   "astrid2cal": 0.58,
+   "calpy": 1.12,
+   "calfill": 0.54,
+   "astral": 9.48,
+   "asteroid": 19.16,
+   "twostage": 0.84
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.23,
+    "FN_shared": 0.213
+   },
+   "bionjs": {
+    "nRF": 0.26,
+    "FN_shared": 0.258
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.36,
+    "FN_shared": 0.337
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 55,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.27,
+      "FN_shared": 0.258
+     },
+     "mvrs": {
+      "nRF": 0.3,
+      "FN_shared": 0.281
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "FN_shared": 0.27
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.23,
+      "nQD": 0.1209
+     },
+     "mvrs": {
+      "nRF": 0.27,
+      "nQD": 0.1551
+     },
+     "calpy": {
+      "nRF": 0.28,
+      "nQD": 0.1376
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 55,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     },
+     "bionjs": {
+      "nRF": 0.29,
+      "FN_shared": 0.281
+     },
+     "mvrs": {
+      "nRF": 0.29,
+      "FN_shared": 0.27
+     },
+     "calpy": {
+      "nRF": 0.26,
+      "FN_shared": 0.258
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.29,
+      "nQD": 0.1344
+     },
+     "bionjs": {
+      "nRF": 0.25,
+      "nQD": 0.1889
+     },
+     "mvrs": {
+      "nRF": 0.26,
+      "nQD": 0.0976
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.0967
+     }
+    }
+   },
+   "between50": {
+    "masked": 110,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.32,
+      "FN_shared": 0.303
+     },
+     "calpy": {
+      "nRF": 0.26,
+      "FN_shared": 0.258
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.0947
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.0979
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 110,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     },
+     "bionjs": {
+      "nRF": 0.26,
+      "FN_shared": 0.258
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "FN_shared": 0.292
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.303
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.29,
+      "nQD": 0.1275
+     },
+     "bionjs": {
+      "nRF": 0.22,
+      "nQD": 0.0839
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.1152
+     },
+     "calpy": {
+      "nRF": 0.3,
+      "nQD": 0.1517
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.3,
+    "nQD": 0.1393
+   },
+   "bionjs": {
+    "nRF": 0.24,
+    "nQD": 0.109
+   },
+   "mvrs": {
+    "nRF": 0.23,
+    "nQD": 0.0897
+   },
+   "astrid2": {
+    "nRF": 0.93,
+    "nQD": 0.3789
+   },
+   "astrid2p": {
+    "nRF": 0.37,
+    "nQD": 0.2089
+   },
+   "astrid2cal": {
+    "nRF": 0.33,
+    "nQD": 0.1609
+   },
+   "calpy": {
+    "nRF": 0.22,
+    "nQD": 0.0966
+   },
+   "calfill": {
+    "nRF": 0.34,
+    "nQD": 0.1952
+   },
+   "astral": {
+    "nRF": 0.15,
+    "nQD": 0.0344
+   },
+   "asteroid": {
+    "nRF": 0.4,
+    "nQD": 0.2016
+   },
+   "twostage": {
+    "nRF": 0.22,
+    "nQD": 0.1795
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.17,
+    "nQD": 0.0752
+   },
+   "bionjs": {
+    "nRF": 0.23,
+    "nQD": 0.1549
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.34,
+    "nQD": 0.208
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 9,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 659,
+  "cells_kept": 12328,
+  "pairs": 217860,
+  "missing_entries": 2231,
+  "missing_frac": 0.425,
+  "score": {
+   "njs": {
+    "nRF": 0.32,
+    "FN_shared": 0.303
+   },
+   "bionjs": {
+    "nRF": 0.31,
+    "FN_shared": 0.292
+   },
+   "mvrs": {
+    "nRF": 0.36,
+    "FN_shared": 0.348
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.38,
+    "FN_shared": 0.36
+   },
+   "astrid2cal": {
+    "nRF": 0.38,
+    "FN_shared": 0.371
+   },
+   "calpy": {
+    "nRF": 0.36,
+    "FN_shared": 0.36
+   },
+   "calfill": {
+    "nRF": 0.31,
+    "FN_shared": 0.292
+   },
+   "astral": {
+    "nRF": 0.24,
+    "FN_shared": 0.202
+   },
+   "asteroid": {
+    "nRF": 0.2,
+    "FN_shared": 0.191
+   },
+   "twostage": {
+    "nRF": 0.21,
+    "FN_shared": 0.191
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.5,
+   "astrid2p": 0.65,
+   "astrid2cal": 0.43,
+   "calpy": 1.14,
+   "calfill": 0.52,
+   "astral": 10.12,
+   "asteroid": 17.93,
+   "twostage": 0.76
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.28,
+    "FN_shared": 0.27
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 55,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.34,
+      "FN_shared": 0.326
+     },
+     "bionjs": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     },
+     "mvrs": {
+      "nRF": 0.31,
+      "FN_shared": 0.292
+     },
+     "calpy": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.32,
+      "nQD": 0.3859
+     },
+     "bionjs": {
+      "nRF": 0.34,
+      "nQD": 0.4102
+     },
+     "mvrs": {
+      "nRF": 0.3,
+      "nQD": 0.3527
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "nQD": 0.389
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 55,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.31,
+      "FN_shared": 0.292
+     },
+     "bionjs": {
+      "nRF": 0.34,
+      "FN_shared": 0.326
+     },
+     "mvrs": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     },
+     "calpy": {
+      "nRF": 0.36,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.29,
+      "nQD": 0.3905
+     },
+     "bionjs": {
+      "nRF": 0.32,
+      "nQD": 0.4075
+     },
+     "mvrs": {
+      "nRF": 0.32,
+      "nQD": 0.3354
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "nQD": 0.3991
+     }
+    }
+   },
+   "between50": {
+    "masked": 110,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.36,
+      "FN_shared": 0.348
+     },
+     "bionjs": {
+      "nRF": 0.34,
+      "FN_shared": 0.326
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "FN_shared": 0.337
+     },
+     "calpy": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.35,
+      "nQD": 0.2072
+     },
+     "bionjs": {
+      "nRF": 0.33,
+      "nQD": 0.3159
+     },
+     "mvrs": {
+      "nRF": 0.35,
+      "nQD": 0.2512
+     },
+     "calpy": {
+      "nRF": 0.37,
+      "nQD": 0.3577
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 110,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.33,
+      "FN_shared": 0.315
+     },
+     "bionjs": {
+      "nRF": 0.29,
+      "FN_shared": 0.27
+     },
+     "mvrs": {
+      "nRF": 0.34,
+      "FN_shared": 0.326
+     },
+     "calpy": {
+      "nRF": 0.36,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.31,
+      "nQD": 0.3738
+     },
+     "bionjs": {
+      "nRF": 0.27,
+      "nQD": 0.3874
+     },
+     "mvrs": {
+      "nRF": 0.33,
+      "nQD": 0.337
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "nQD": 0.401
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.3,
+    "nQD": 0.3998
+   },
+   "bionjs": {
+    "nRF": 0.29,
+    "nQD": 0.4102
+   },
+   "mvrs": {
+    "nRF": 0.36,
+    "nQD": 0.335
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.4711
+   },
+   "astrid2p": {
+    "nRF": 0.4,
+    "nQD": 0.3284
+   },
+   "astrid2cal": {
+    "nRF": 0.4,
+    "nQD": 0.3143
+   },
+   "calpy": {
+    "nRF": 0.38,
+    "nQD": 0.4002
+   },
+   "calfill": {
+    "nRF": 0.33,
+    "nQD": 0.237
+   },
+   "astral": {
+    "nRF": 0.24,
+    "nQD": 0.1019
+   },
+   "asteroid": {
+    "nRF": 0.2,
+    "nQD": 0.0852
+   },
+   "twostage": {
+    "nRF": 0.22,
+    "nQD": 0.2443
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.31,
+    "nQD": 0.1893
+   }
+  }
+ },
+ {
+  "cond": "c4",
+  "rep": 10,
+  "groups": [
+   8,
+   17,
+   73,
+   5
+  ],
+  "genes_used": 644,
+  "cells_kept": 12047,
+  "pairs": 210523,
+  "missing_entries": 2233,
+  "missing_frac": 0.425,
+  "score": {
+   "njs": {
+    "nRF": 0.39,
+    "FN_shared": 0.348
+   },
+   "bionjs": {
+    "nRF": 0.39,
+    "FN_shared": 0.348
+   },
+   "mvrs": {
+    "nRF": 0.29,
+    "FN_shared": 0.247
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.35,
+    "FN_shared": 0.315
+   },
+   "astrid2cal": {
+    "nRF": 0.35,
+    "FN_shared": 0.315
+   },
+   "calpy": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   },
+   "calfill": {
+    "nRF": 0.31,
+    "FN_shared": 0.281
+   },
+   "astral": {
+    "nRF": 0.14,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.45,
+    "FN_shared": 0.427
+   },
+   "twostage": {
+    "nRF": 0.19,
+    "FN_shared": 0.135
+   }
+  },
+  "secs": {
+   "njs": 0.05,
+   "bionjs": 0.05,
+   "mvrs": 0.05,
+   "astrid2": 0.7,
+   "astrid2p": 0.65,
+   "astrid2cal": 0.8,
+   "calpy": 1.14,
+   "calfill": 0.54,
+   "astral": 8.73,
+   "asteroid": 19.98,
+   "twostage": 0.83
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.31,
+    "FN_shared": 0.27
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.39,
+      "FN_shared": 0.348
+     },
+     "bionjs": {
+      "nRF": 0.39,
+      "FN_shared": 0.348
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "FN_shared": 0.236
+     },
+     "calpy": {
+      "nRF": 0.26,
+      "FN_shared": 0.225
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.39,
+      "nQD": 0.3901
+     },
+     "bionjs": {
+      "nRF": 0.39,
+      "nQD": 0.3856
+     },
+     "mvrs": {
+      "nRF": 0.28,
+      "nQD": 0.2627
+     },
+     "calpy": {
+      "nRF": 0.25,
+      "nQD": 0.151
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 54,
+    "missing_frac": 0.435,
+    "score": {
+     "njs": {
+      "nRF": 0.39,
+      "FN_shared": 0.348
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.29,
+      "FN_shared": 0.247
+     },
+     "calpy": {
+      "nRF": 0.32,
+      "FN_shared": 0.281
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.39,
+      "nQD": 0.4126
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.29,
+      "nQD": 0.2897
+     },
+     "calpy": {
+      "nRF": 0.29,
+      "nQD": 0.158
+     }
+    }
+   },
+   "between50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.24,
+      "FN_shared": 0.202
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.22,
+      "nQD": 0.1463
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 109,
+    "missing_frac": 0.446,
+    "score": {
+     "njs": {
+      "nRF": 0.37,
+      "FN_shared": 0.337
+     },
+     "bionjs": {
+      "nRF": 0.38,
+      "FN_shared": 0.337
+     },
+     "mvrs": {
+      "nRF": 0.39,
+      "FN_shared": 0.348
+     },
+     "calpy": {
+      "nRF": 0.31,
+      "FN_shared": 0.27
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.38,
+      "nQD": 0.4184
+     },
+     "bionjs": {
+      "nRF": 0.38,
+      "nQD": 0.4062
+     },
+     "mvrs": {
+      "nRF": 0.41,
+      "nQD": 0.3933
+     },
+     "calpy": {
+      "nRF": 0.28,
+      "nQD": 0.1578
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.39,
+    "nQD": 0.4126
+   },
+   "bionjs": {
+    "nRF": 0.39,
+    "nQD": 0.4058
+   },
+   "mvrs": {
+    "nRF": 0.29,
+    "nQD": 0.2894
+   },
+   "astrid2": {
+    "nRF": 0.95,
+    "nQD": 0.5246
+   },
+   "astrid2p": {
+    "nRF": 0.34,
+    "nQD": 0.2785
+   },
+   "astrid2cal": {
+    "nRF": 0.35,
+    "nQD": 0.3004
+   },
+   "calpy": {
+    "nRF": 0.29,
+    "nQD": 0.1547
+   },
+   "calfill": {
+    "nRF": 0.31,
+    "nQD": 0.3067
+   },
+   "astral": {
+    "nRF": 0.14,
+    "nQD": 0.1021
+   },
+   "asteroid": {
+    "nRF": 0.46,
+    "nQD": 0.2715
+   },
+   "twostage": {
+    "nRF": 0.19,
+    "nQD": 0.122
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.31,
+    "nQD": 0.2672
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 1,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 710,
+  "cells_kept": 7727,
+  "pairs": 49495,
+  "missing_entries": 3911,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.95,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.51,
+    "FN_shared": 0.483
+   },
+   "astrid2cal": {
+    "nRF": 0.43,
+    "FN_shared": 0.404
+   },
+   "calpy": {
+    "nRF": 0.43,
+    "FN_shared": 0.404
+   },
+   "calfill": {
+    "nRF": 0.44,
+    "FN_shared": 0.416
+   },
+   "astral": {
+    "nRF": 0.41,
+    "FN_shared": 0.393
+   },
+   "asteroid": {
+    "nRF": 0.53,
+    "FN_shared": 0.506
+   },
+   "twostage": {
+    "nRF": 0.31,
+    "FN_shared": 0.258
+   }
+  },
+  "secs": {
+   "astrid2": 0.45,
+   "astrid2p": 0.45,
+   "astrid2cal": 0.59,
+   "calpy": 1.14,
+   "calfill": 0.54,
+   "astral": 5.97,
+   "asteroid": 12.81,
+   "twostage": 0.29
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.6,
+    "FN_shared": 0.584
+   },
+   "bionjs": "FAIL",
+   "mvrs": {
+    "nRF": 0.56,
+    "FN_shared": 0.539
+   },
+   "calfill": {
+    "nRF": 0.35,
+    "FN_shared": 0.326
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.48,
+      "FN_shared": 0.438
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.53,
+      "FN_shared": 0.494
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.404
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.46,
+      "nQD": 0.31
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.52,
+      "nQD": 0.3256
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.2494
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.51,
+      "FN_shared": 0.472
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.416
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.49,
+      "nQD": 0.2383
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.45,
+      "nQD": 0.2469
+     }
+    }
+   },
+   "between50": {
+    "masked": 152,
+    "missing_frac": 0.773,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "nQD": 0.2421
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 152,
+    "missing_frac": 0.773,
+    "score": {
+     "njs": {
+      "nRF": 0.55,
+      "FN_shared": 0.517
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.416
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.53,
+      "nQD": 0.2638
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.46,
+      "nQD": 0.2466
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.94,
+    "nQD": 0.4398
+   },
+   "astrid2p": {
+    "nRF": 0.52,
+    "nQD": 0.4053
+   },
+   "astrid2cal": {
+    "nRF": 0.44,
+    "nQD": 0.399
+   },
+   "calpy": {
+    "nRF": 0.44,
+    "nQD": 0.2615
+   },
+   "calfill": {
+    "nRF": 0.46,
+    "nQD": 0.33
+   },
+   "astral": {
+    "nRF": 0.41,
+    "nQD": 0.1772
+   },
+   "asteroid": {
+    "nRF": 0.53,
+    "nQD": 0.374
+   },
+   "twostage": {
+    "nRF": 0.32,
+    "nQD": 0.2532
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.63,
+    "nQD": 0.4643
+   },
+   "bionjs": "FAIL",
+   "mvrs": {
+    "nRF": 0.58,
+    "nQD": 0.4825
+   },
+   "calfill": {
+    "nRF": 0.35,
+    "nQD": 0.2329
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 2,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 729,
+  "cells_kept": 7768,
+  "pairs": 49597,
+  "missing_entries": 3914,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.54,
+    "FN_shared": 0.551
+   },
+   "astrid2cal": {
+    "nRF": 0.46,
+    "FN_shared": 0.461
+   },
+   "calpy": {
+    "nRF": 0.45,
+    "FN_shared": 0.438
+   },
+   "calfill": {
+    "nRF": 0.39,
+    "FN_shared": 0.382
+   },
+   "astral": {
+    "nRF": 0.28,
+    "FN_shared": 0.281
+   },
+   "asteroid": {
+    "nRF": 0.51,
+    "FN_shared": 0.517
+   },
+   "twostage": {
+    "nRF": 0.32,
+    "FN_shared": 0.315
+   }
+  },
+  "secs": {
+   "astrid2": 0.48,
+   "astrid2p": 0.64,
+   "astrid2cal": 0.58,
+   "calpy": 1.25,
+   "calfill": 0.69,
+   "astral": 7.0,
+   "asteroid": 11.58,
+   "twostage": 0.41
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.33,
+    "FN_shared": 0.326
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.46,
+      "FN_shared": 0.449
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.427
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.45,
+      "nQD": 0.2785
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.47,
+      "nQD": 0.2798
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.48,
+      "FN_shared": 0.472
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.51,
+      "FN_shared": 0.494
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.49,
+      "nQD": 0.2368
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.54,
+      "nQD": 0.2764
+     }
+    }
+   },
+   "between50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.42,
+      "FN_shared": 0.427
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.427
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.44,
+      "nQD": 0.2596
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.47,
+      "nQD": 0.3056
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.45,
+      "FN_shared": 0.427
+     },
+     "mvrs": {
+      "nRF": 0.5,
+      "FN_shared": 0.472
+     },
+     "calpy": {
+      "nRF": 0.49,
+      "FN_shared": 0.472
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.46,
+      "nQD": 0.2523
+     },
+     "mvrs": {
+      "nRF": 0.5,
+      "nQD": 0.2553
+     },
+     "calpy": {
+      "nRF": 0.53,
+      "nQD": 0.2703
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.4269
+   },
+   "astrid2p": {
+    "nRF": 0.57,
+    "nQD": 0.271
+   },
+   "astrid2cal": {
+    "nRF": 0.49,
+    "nQD": 0.3063
+   },
+   "calpy": {
+    "nRF": 0.48,
+    "nQD": 0.2818
+   },
+   "calfill": {
+    "nRF": 0.43,
+    "nQD": 0.2378
+   },
+   "astral": {
+    "nRF": 0.28,
+    "nQD": 0.1396
+   },
+   "asteroid": {
+    "nRF": 0.55,
+    "nQD": 0.3429
+   },
+   "twostage": {
+    "nRF": 0.38,
+    "nQD": 0.1524
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.36,
+    "nQD": 0.2558
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 3,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 698,
+  "cells_kept": 7717,
+  "pairs": 52066,
+  "missing_entries": 3919,
+  "missing_frac": 0.746,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.53,
+    "FN_shared": 0.506
+   },
+   "astrid2cal": {
+    "nRF": 0.39,
+    "FN_shared": 0.348
+   },
+   "calpy": {
+    "nRF": 0.44,
+    "FN_shared": 0.404
+   },
+   "calfill": {
+    "nRF": 0.44,
+    "FN_shared": 0.427
+   },
+   "astral": {
+    "nRF": 0.28,
+    "FN_shared": 0.258
+   },
+   "asteroid": {
+    "nRF": 0.51,
+    "FN_shared": 0.494
+   },
+   "twostage": {
+    "nRF": 0.31,
+    "FN_shared": 0.281
+   }
+  },
+  "secs": {
+   "astrid2": 0.45,
+   "astrid2p": 0.5,
+   "astrid2cal": 0.61,
+   "calpy": 1.1,
+   "calfill": 0.53,
+   "astral": 5.8,
+   "asteroid": 13.65,
+   "twostage": 0.37
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.64,
+    "FN_shared": 0.607
+   },
+   "bionjs": {
+    "nRF": 0.6,
+    "FN_shared": 0.562
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.39,
+    "FN_shared": 0.393
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 74,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.5,
+      "FN_shared": 0.472
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.53,
+      "FN_shared": 0.506
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.393
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.51,
+      "nQD": 0.3555
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.53,
+      "nQD": 0.405
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "nQD": 0.4149
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 74,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.52,
+      "FN_shared": 0.494
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.51,
+      "nQD": 0.2886
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.4107
+     }
+    }
+   },
+   "between50": {
+    "masked": 148,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.38,
+      "FN_shared": 0.348
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.38,
+      "nQD": 0.2887
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 148,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.56,
+      "FN_shared": 0.539
+     },
+     "bionjs": {
+      "nRF": 0.55,
+      "FN_shared": 0.528
+     },
+     "mvrs": {
+      "nRF": 0.56,
+      "FN_shared": 0.539
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "FN_shared": 0.427
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.57,
+      "nQD": 0.3785
+     },
+     "bionjs": {
+      "nRF": 0.56,
+      "nQD": 0.3504
+     },
+     "mvrs": {
+      "nRF": 0.57,
+      "nQD": 0.4196
+     },
+     "calpy": {
+      "nRF": 0.48,
+      "nQD": 0.3588
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.3943
+   },
+   "astrid2p": {
+    "nRF": 0.53,
+    "nQD": 0.2677
+   },
+   "astrid2cal": {
+    "nRF": 0.39,
+    "nQD": 0.2385
+   },
+   "calpy": {
+    "nRF": 0.45,
+    "nQD": 0.4069
+   },
+   "calfill": {
+    "nRF": 0.45,
+    "nQD": 0.2513
+   },
+   "astral": {
+    "nRF": 0.28,
+    "nQD": 0.2331
+   },
+   "asteroid": {
+    "nRF": 0.5,
+    "nQD": 0.3157
+   },
+   "twostage": {
+    "nRF": 0.31,
+    "nQD": 0.149
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.64,
+    "nQD": 0.4492
+   },
+   "bionjs": {
+    "nRF": 0.6,
+    "nQD": 0.4512
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.38,
+    "nQD": 0.1543
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 4,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 716,
+  "cells_kept": 7604,
+  "pairs": 47576,
+  "missing_entries": 3917,
+  "missing_frac": 0.746,
+  "score": {
+   "njs": {
+    "nRF": 0.5,
+    "FN_shared": 0.494
+   },
+   "bionjs": {
+    "nRF": 0.47,
+    "FN_shared": 0.461
+   },
+   "mvrs": {
+    "nRF": 0.5,
+    "FN_shared": 0.494
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.53,
+    "FN_shared": 0.528
+   },
+   "astrid2cal": {
+    "nRF": 0.46,
+    "FN_shared": 0.438
+   },
+   "calpy": {
+    "nRF": 0.46,
+    "FN_shared": 0.461
+   },
+   "calfill": {
+    "nRF": 0.41,
+    "FN_shared": 0.416
+   },
+   "astral": {
+    "nRF": 0.45,
+    "FN_shared": 0.427
+   },
+   "asteroid": {
+    "nRF": 0.53,
+    "FN_shared": 0.517
+   },
+   "twostage": {
+    "nRF": 0.32,
+    "FN_shared": 0.315
+   }
+  },
+  "secs": {
+   "njs": 0.04,
+   "bionjs": 0.04,
+   "mvrs": 0.04,
+   "astrid2": 0.5,
+   "astrid2p": 0.58,
+   "astrid2cal": 0.64,
+   "calpy": 1.13,
+   "calfill": 0.55,
+   "astral": 7.88,
+   "asteroid": 13.48,
+   "twostage": 0.42
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.57,
+    "FN_shared": 0.562
+   },
+   "bionjs": {
+    "nRF": 0.59,
+    "FN_shared": 0.584
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.38,
+    "FN_shared": 0.36
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 74,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.5,
+      "FN_shared": 0.494
+     },
+     "bionjs": {
+      "nRF": 0.48,
+      "FN_shared": 0.461
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.506
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.438
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.49,
+      "nQD": 0.2375
+     },
+     "bionjs": {
+      "nRF": 0.48,
+      "nQD": 0.256
+     },
+     "mvrs": {
+      "nRF": 0.51,
+      "nQD": 0.2901
+     },
+     "calpy": {
+      "nRF": 0.49,
+      "nQD": 0.232
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 74,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.51,
+      "FN_shared": 0.483
+     },
+     "bionjs": {
+      "nRF": 0.51,
+      "FN_shared": 0.483
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.438
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.5,
+      "nQD": 0.2187
+     },
+     "bionjs": {
+      "nRF": 0.5,
+      "nQD": 0.2414
+     },
+     "mvrs": {
+      "nRF": 0.51,
+      "nQD": 0.2315
+     },
+     "calpy": {
+      "nRF": 0.48,
+      "nQD": 0.38
+     }
+    }
+   },
+   "between50": {
+    "masked": 149,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.57,
+      "FN_shared": 0.562
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.45,
+      "FN_shared": 0.449
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.57,
+      "nQD": 0.3363
+     },
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.5,
+      "nQD": 0.3037
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 149,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.57,
+      "FN_shared": 0.539
+     },
+     "bionjs": {
+      "nRF": 0.53,
+      "FN_shared": 0.506
+     },
+     "mvrs": {
+      "nRF": 0.56,
+      "FN_shared": 0.539
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.449
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.57,
+      "nQD": 0.3
+     },
+     "bionjs": {
+      "nRF": 0.52,
+      "nQD": 0.2481
+     },
+     "mvrs": {
+      "nRF": 0.55,
+      "nQD": 0.2566
+     },
+     "calpy": {
+      "nRF": 0.46,
+      "nQD": 0.3433
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.49,
+    "nQD": 0.251
+   },
+   "bionjs": {
+    "nRF": 0.46,
+    "nQD": 0.228
+   },
+   "mvrs": {
+    "nRF": 0.49,
+    "nQD": 0.3046
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "nQD": 0.4333
+   },
+   "astrid2p": {
+    "nRF": 0.58,
+    "nQD": 0.3693
+   },
+   "astrid2cal": {
+    "nRF": 0.49,
+    "nQD": 0.3349
+   },
+   "calpy": {
+    "nRF": 0.51,
+    "nQD": 0.3238
+   },
+   "calfill": {
+    "nRF": 0.46,
+    "nQD": 0.343
+   },
+   "astral": {
+    "nRF": 0.45,
+    "nQD": 0.3102
+   },
+   "asteroid": {
+    "nRF": 0.52,
+    "nQD": 0.2821
+   },
+   "twostage": {
+    "nRF": 0.29,
+    "nQD": 0.1016
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.59,
+    "nQD": 0.3838
+   },
+   "bionjs": {
+    "nRF": 0.6,
+    "nQD": 0.3815
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.37,
+    "nQD": 0.2777
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 5,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 702,
+  "cells_kept": 7403,
+  "pairs": 46200,
+  "missing_entries": 3915,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": {
+    "nRF": 0.42,
+    "FN_shared": 0.382
+   },
+   "bionjs": "FAIL",
+   "mvrs": {
+    "nRF": 0.47,
+    "FN_shared": 0.438
+   },
+   "astrid2": {
+    "nRF": 0.93,
+    "FN_shared": 0.921
+   },
+   "astrid2p": {
+    "nRF": 0.57,
+    "FN_shared": 0.551
+   },
+   "astrid2cal": {
+    "nRF": 0.4,
+    "FN_shared": 0.36
+   },
+   "calpy": {
+    "nRF": 0.38,
+    "FN_shared": 0.348
+   },
+   "calfill": {
+    "nRF": 0.37,
+    "FN_shared": 0.326
+   },
+   "astral": {
+    "nRF": 0.25,
+    "FN_shared": 0.191
+   },
+   "asteroid": {
+    "nRF": 0.58,
+    "FN_shared": 0.562
+   },
+   "twostage": {
+    "nRF": 0.33,
+    "FN_shared": 0.303
+   }
+  },
+  "secs": {
+   "njs": 0.04,
+   "mvrs": 0.04,
+   "astrid2": 0.42,
+   "astrid2p": 0.54,
+   "astrid2cal": 0.65,
+   "calpy": 1.08,
+   "calfill": 0.52,
+   "astral": 6.88,
+   "asteroid": 10.96,
+   "twostage": 0.33
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.28,
+    "FN_shared": 0.258
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 75,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.41,
+      "FN_shared": 0.382
+     },
+     "bionjs": {
+      "nRF": 0.42,
+      "FN_shared": 0.382
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.39,
+      "nQD": 0.1675
+     },
+     "bionjs": {
+      "nRF": 0.42,
+      "nQD": 0.2013
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.3235
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 75,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.47,
+      "FN_shared": 0.427
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.51,
+      "FN_shared": 0.483
+     },
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.45,
+      "nQD": 0.2325
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.48,
+      "nQD": 0.2482
+     },
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.35
+     }
+    }
+   },
+   "between50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.42,
+      "FN_shared": 0.382
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "FN_shared": 0.348
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.43,
+      "nQD": 0.3755
+     },
+     "calpy": {
+      "nRF": 0.39,
+      "nQD": 0.3656
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.5,
+      "FN_shared": 0.461
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.4,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.5,
+      "nQD": 0.2635
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "nQD": 0.3065
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.4,
+    "nQD": 0.2103
+   },
+   "bionjs": "FAIL",
+   "mvrs": {
+    "nRF": 0.46,
+    "nQD": 0.2411
+   },
+   "astrid2": {
+    "nRF": 0.93,
+    "nQD": 0.3993
+   },
+   "astrid2p": {
+    "nRF": 0.58,
+    "nQD": 0.3832
+   },
+   "astrid2cal": {
+    "nRF": 0.41,
+    "nQD": 0.3469
+   },
+   "calpy": {
+    "nRF": 0.39,
+    "nQD": 0.3517
+   },
+   "calfill": {
+    "nRF": 0.38,
+    "nQD": 0.3505
+   },
+   "astral": {
+    "nRF": 0.25,
+    "nQD": 0.0728
+   },
+   "asteroid": {
+    "nRF": 0.61,
+    "nQD": 0.3704
+   },
+   "twostage": {
+    "nRF": 0.36,
+    "nQD": 0.318
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.3,
+    "nQD": 0.2253
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 6,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 722,
+  "cells_kept": 7704,
+  "pairs": 48058,
+  "missing_entries": 3914,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.45,
+    "FN_shared": 0.404
+   },
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.95,
+    "FN_shared": 0.955
+   },
+   "astrid2p": {
+    "nRF": 0.44,
+    "FN_shared": 0.404
+   },
+   "astrid2cal": {
+    "nRF": 0.46,
+    "FN_shared": 0.438
+   },
+   "calpy": {
+    "nRF": 0.38,
+    "FN_shared": 0.337
+   },
+   "calfill": {
+    "nRF": 0.42,
+    "FN_shared": 0.382
+   },
+   "astral": {
+    "nRF": 0.37,
+    "FN_shared": 0.315
+   },
+   "asteroid": {
+    "nRF": 0.6,
+    "FN_shared": 0.573
+   },
+   "twostage": {
+    "nRF": 0.3,
+    "FN_shared": 0.258
+   }
+  },
+  "secs": {
+   "bionjs": 0.03,
+   "astrid2": 0.6,
+   "astrid2p": 0.74,
+   "astrid2cal": 0.68,
+   "calpy": 1.17,
+   "calfill": 0.54,
+   "astral": 6.02,
+   "asteroid": 11.45,
+   "twostage": 0.33
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.37,
+    "FN_shared": 0.315
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.51,
+      "FN_shared": 0.483
+     },
+     "mvrs": {
+      "nRF": 0.46,
+      "FN_shared": 0.427
+     },
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.48,
+      "nQD": 0.4065
+     },
+     "mvrs": {
+      "nRF": 0.43,
+      "nQD": 0.3616
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.268
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "bionjs": {
+      "nRF": 0.47,
+      "FN_shared": 0.427
+     },
+     "mvrs": {
+      "nRF": 0.44,
+      "FN_shared": 0.393
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "FN_shared": 0.416
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.48,
+      "nQD": 0.3512
+     },
+     "bionjs": {
+      "nRF": 0.44,
+      "nQD": 0.3649
+     },
+     "mvrs": {
+      "nRF": 0.41,
+      "nQD": 0.317
+     },
+     "calpy": {
+      "nRF": 0.49,
+      "nQD": 0.2571
+     }
+    }
+   },
+   "between50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.51,
+      "FN_shared": 0.472
+     },
+     "bionjs": {
+      "nRF": 0.48,
+      "FN_shared": 0.438
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "calpy": {
+      "nRF": 0.41,
+      "FN_shared": 0.393
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.5,
+      "nQD": 0.4113
+     },
+     "bionjs": {
+      "nRF": 0.45,
+      "nQD": 0.3774
+     },
+     "mvrs": {
+      "nRF": 0.5,
+      "nQD": 0.3681
+     },
+     "calpy": {
+      "nRF": 0.46,
+      "nQD": 0.3298
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.404
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.51,
+      "nQD": 0.3567
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.46,
+      "nQD": 0.4273
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.41,
+    "nQD": 0.3809
+   },
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.96,
+    "nQD": 0.411
+   },
+   "astrid2p": {
+    "nRF": 0.46,
+    "nQD": 0.3422
+   },
+   "astrid2cal": {
+    "nRF": 0.49,
+    "nQD": 0.4034
+   },
+   "calpy": {
+    "nRF": 0.42,
+    "nQD": 0.2987
+   },
+   "calfill": {
+    "nRF": 0.44,
+    "nQD": 0.3407
+   },
+   "astral": {
+    "nRF": 0.37,
+    "nQD": 0.3649
+   },
+   "asteroid": {
+    "nRF": 0.62,
+    "nQD": 0.3188
+   },
+   "twostage": {
+    "nRF": 0.32,
+    "nQD": 0.3367
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.38,
+    "nQD": 0.3416
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 7,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 725,
+  "cells_kept": 7891,
+  "pairs": 52489,
+  "missing_entries": 3912,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.44,
+    "FN_shared": 0.404
+   },
+   "astrid2cal": {
+    "nRF": 0.42,
+    "FN_shared": 0.382
+   },
+   "calpy": {
+    "nRF": 0.41,
+    "FN_shared": 0.371
+   },
+   "calfill": {
+    "nRF": 0.39,
+    "FN_shared": 0.36
+   },
+   "astral": {
+    "nRF": 0.3,
+    "FN_shared": 0.27
+   },
+   "asteroid": {
+    "nRF": 0.58,
+    "FN_shared": 0.562
+   },
+   "twostage": {
+    "nRF": 0.38,
+    "FN_shared": 0.348
+   }
+  },
+  "secs": {
+   "astrid2": 0.47,
+   "astrid2p": 0.59,
+   "astrid2cal": 0.49,
+   "calpy": 1.08,
+   "calfill": 0.55,
+   "astral": 6.07,
+   "asteroid": 12.93,
+   "twostage": 0.55
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.38,
+    "FN_shared": 0.348
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.46,
+      "FN_shared": 0.427
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.404
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.43,
+      "nQD": 0.2285
+     },
+     "mvrs": {
+      "nRF": 0.5,
+      "nQD": 0.3155
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.4198
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.3557
+     }
+    }
+   },
+   "between50": {
+    "masked": 152,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.48,
+      "FN_shared": 0.438
+     },
+     "bionjs": {
+      "nRF": 0.48,
+      "FN_shared": 0.438
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.42,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.47,
+      "nQD": 0.4267
+     },
+     "bionjs": {
+      "nRF": 0.47,
+      "nQD": 0.4401
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.41,
+      "nQD": 0.2864
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 152,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.48,
+      "FN_shared": 0.438
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.49,
+      "FN_shared": 0.461
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.427
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.45,
+      "nQD": 0.3753
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.48,
+      "nQD": 0.2329
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.3175
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.3877
+   },
+   "astrid2p": {
+    "nRF": 0.42,
+    "nQD": 0.3661
+   },
+   "astrid2cal": {
+    "nRF": 0.41,
+    "nQD": 0.3159
+   },
+   "calpy": {
+    "nRF": 0.4,
+    "nQD": 0.4086
+   },
+   "calfill": {
+    "nRF": 0.38,
+    "nQD": 0.3584
+   },
+   "astral": {
+    "nRF": 0.3,
+    "nQD": 0.2233
+   },
+   "asteroid": {
+    "nRF": 0.58,
+    "nQD": 0.3855
+   },
+   "twostage": {
+    "nRF": 0.39,
+    "nQD": 0.2437
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.36,
+    "nQD": 0.3461
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 8,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 720,
+  "cells_kept": 7762,
+  "pairs": 50595,
+  "missing_entries": 3912,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": {
+    "nRF": 0.46,
+    "FN_shared": 0.404
+   },
+   "bionjs": {
+    "nRF": 0.44,
+    "FN_shared": 0.382
+   },
+   "mvrs": {
+    "nRF": 0.46,
+    "FN_shared": 0.404
+   },
+   "astrid2": {
+    "nRF": 0.96,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.54,
+    "FN_shared": 0.494
+   },
+   "astrid2cal": {
+    "nRF": 0.39,
+    "FN_shared": 0.348
+   },
+   "calpy": {
+    "nRF": 0.41,
+    "FN_shared": 0.371
+   },
+   "calfill": {
+    "nRF": 0.41,
+    "FN_shared": 0.371
+   },
+   "astral": {
+    "nRF": 0.23,
+    "FN_shared": 0.191
+   },
+   "asteroid": {
+    "nRF": 0.55,
+    "FN_shared": 0.528
+   },
+   "twostage": {
+    "nRF": 0.3,
+    "FN_shared": 0.27
+   }
+  },
+  "secs": {
+   "njs": 0.04,
+   "bionjs": 0.04,
+   "mvrs": 0.04,
+   "astrid2": 0.43,
+   "astrid2p": 0.64,
+   "astrid2cal": 0.69,
+   "calpy": 1.12,
+   "calfill": 0.54,
+   "astral": 5.52,
+   "asteroid": 11.91,
+   "twostage": 0.56
+  },
+  "score_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.38,
+    "FN_shared": 0.337
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.42,
+      "FN_shared": 0.36
+     },
+     "calpy": {
+      "nRF": 0.38,
+      "FN_shared": 0.326
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.47,
+      "nQD": 0.3666
+     },
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.4445
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 76,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.45,
+      "FN_shared": 0.393
+     },
+     "bionjs": {
+      "nRF": 0.49,
+      "FN_shared": 0.438
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.42,
+      "FN_shared": 0.393
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.47,
+      "nQD": 0.3748
+     },
+     "bionjs": {
+      "nRF": 0.5,
+      "nQD": 0.376
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "nQD": 0.4413
+     }
+    }
+   },
+   "between50": {
+    "masked": 152,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.57,
+      "FN_shared": 0.528
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.38,
+      "FN_shared": 0.337
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.61,
+      "nQD": 0.3906
+     },
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.4,
+      "nQD": 0.4339
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 152,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": {
+      "nRF": 0.44,
+      "FN_shared": 0.393
+     },
+     "bionjs": {
+      "nRF": 0.46,
+      "FN_shared": 0.416
+     },
+     "mvrs": {
+      "nRF": 0.46,
+      "FN_shared": 0.404
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.404
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.46,
+      "nQD": 0.3419
+     },
+     "bionjs": {
+      "nRF": 0.47,
+      "nQD": 0.3456
+     },
+     "mvrs": {
+      "nRF": 0.47,
+      "nQD": 0.2492
+     },
+     "calpy": {
+      "nRF": 0.44,
+      "nQD": 0.4426
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.5,
+    "nQD": 0.3729
+   },
+   "bionjs": {
+    "nRF": 0.48,
+    "nQD": 0.3448
+   },
+   "mvrs": {
+    "nRF": 0.5,
+    "nQD": 0.3858
+   },
+   "astrid2": {
+    "nRF": 0.95,
+    "nQD": 0.3988
+   },
+   "astrid2p": {
+    "nRF": 0.54,
+    "nQD": 0.465
+   },
+   "astrid2cal": {
+    "nRF": 0.41,
+    "nQD": 0.4041
+   },
+   "calpy": {
+    "nRF": 0.43,
+    "nQD": 0.4499
+   },
+   "calfill": {
+    "nRF": 0.41,
+    "nQD": 0.4493
+   },
+   "astral": {
+    "nRF": 0.23,
+    "nQD": 0.2127
+   },
+   "asteroid": {
+    "nRF": 0.57,
+    "nQD": 0.4712
+   },
+   "twostage": {
+    "nRF": 0.33,
+    "nQD": 0.328
+   }
+  },
+  "self_counterfactual": {
+   "njs": "FAIL",
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.42,
+    "nQD": 0.361
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 9,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 705,
+  "cells_kept": 7628,
+  "pairs": 48540,
+  "missing_entries": 3915,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": {
+    "nRF": 0.51,
+    "FN_shared": 0.461
+   },
+   "bionjs": {
+    "nRF": 0.49,
+    "FN_shared": 0.438
+   },
+   "mvrs": {
+    "nRF": 0.49,
+    "FN_shared": 0.438
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "FN_shared": 0.966
+   },
+   "astrid2p": {
+    "nRF": 0.48,
+    "FN_shared": 0.461
+   },
+   "astrid2cal": {
+    "nRF": 0.4,
+    "FN_shared": 0.348
+   },
+   "calpy": {
+    "nRF": 0.48,
+    "FN_shared": 0.438
+   },
+   "calfill": {
+    "nRF": 0.36,
+    "FN_shared": 0.326
+   },
+   "astral": {
+    "nRF": 0.32,
+    "FN_shared": 0.281
+   },
+   "asteroid": {
+    "nRF": 0.47,
+    "FN_shared": 0.449
+   },
+   "twostage": {
+    "nRF": 0.25,
+    "FN_shared": 0.225
+   }
+  },
+  "secs": {
+   "njs": 0.04,
+   "bionjs": 0.04,
+   "mvrs": 0.04,
+   "astrid2": 0.47,
+   "astrid2p": 0.58,
+   "astrid2cal": 0.41,
+   "calpy": 1.19,
+   "calfill": 0.54,
+   "astral": 6.08,
+   "asteroid": 13.02,
+   "twostage": 0.37
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.54,
+    "FN_shared": 0.517
+   },
+   "bionjs": {
+    "nRF": 0.53,
+    "FN_shared": 0.517
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.32,
+    "FN_shared": 0.303
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 75,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": {
+      "nRF": 0.51,
+      "FN_shared": 0.472
+     },
+     "bionjs": {
+      "nRF": 0.51,
+      "FN_shared": 0.472
+     },
+     "mvrs": {
+      "nRF": 0.49,
+      "FN_shared": 0.438
+     },
+     "calpy": {
+      "nRF": 0.49,
+      "FN_shared": 0.449
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.5,
+      "nQD": 0.2421
+     },
+     "bionjs": {
+      "nRF": 0.53,
+      "nQD": 0.2355
+     },
+     "mvrs": {
+      "nRF": 0.51,
+      "nQD": 0.3749
+     },
+     "calpy": {
+      "nRF": 0.5,
+      "nQD": 0.4196
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 75,
+    "missing_frac": 0.76,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.49,
+      "FN_shared": 0.438
+     },
+     "mvrs": {
+      "nRF": 0.48,
+      "FN_shared": 0.427
+     },
+     "calpy": {
+      "nRF": 0.41,
+      "FN_shared": 0.36
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.5,
+      "nQD": 0.2219
+     },
+     "mvrs": {
+      "nRF": 0.51,
+      "nQD": 0.2253
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "nQD": 0.404
+     }
+    }
+   },
+   "between50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.58,
+      "FN_shared": 0.551
+     },
+     "mvrs": {
+      "nRF": 0.57,
+      "FN_shared": 0.528
+     },
+     "calpy": {
+      "nRF": 0.39,
+      "FN_shared": 0.337
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.6,
+      "nQD": 0.3024
+     },
+     "mvrs": {
+      "nRF": 0.59,
+      "nQD": 0.3815
+     },
+     "calpy": {
+      "nRF": 0.41,
+      "nQD": 0.4356
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.46,
+      "FN_shared": 0.404
+     },
+     "mvrs": {
+      "nRF": 0.46,
+      "FN_shared": 0.404
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.49,
+      "nQD": 0.2192
+     },
+     "mvrs": {
+      "nRF": 0.5,
+      "nQD": 0.2435
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "nQD": 0.4545
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.5,
+    "nQD": 0.2253
+   },
+   "bionjs": {
+    "nRF": 0.5,
+    "nQD": 0.224
+   },
+   "mvrs": {
+    "nRF": 0.53,
+    "nQD": 0.2965
+   },
+   "astrid2": {
+    "nRF": 0.97,
+    "nQD": 0.4115
+   },
+   "astrid2p": {
+    "nRF": 0.49,
+    "nQD": 0.3086
+   },
+   "astrid2cal": {
+    "nRF": 0.43,
+    "nQD": 0.4278
+   },
+   "calpy": {
+    "nRF": 0.49,
+    "nQD": 0.4331
+   },
+   "calfill": {
+    "nRF": 0.39,
+    "nQD": 0.3234
+   },
+   "astral": {
+    "nRF": 0.32,
+    "nQD": 0.1973
+   },
+   "asteroid": {
+    "nRF": 0.46,
+    "nQD": 0.3245
+   },
+   "twostage": {
+    "nRF": 0.26,
+    "nQD": 0.1016
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.56,
+    "nQD": 0.4837
+   },
+   "bionjs": {
+    "nRF": 0.55,
+    "nQD": 0.4763
+   },
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.32,
+    "nQD": 0.2022
+   }
+  }
+ },
+ {
+  "cond": "c8",
+  "rep": 10,
+  "groups": [
+   8,
+   17,
+   5,
+   6,
+   14,
+   10,
+   38,
+   5
+  ],
+  "genes_used": 723,
+  "cells_kept": 7521,
+  "pairs": 48882,
+  "missing_entries": 3914,
+  "missing_frac": 0.745,
+  "score": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.46,
+    "FN_shared": 0.427
+   },
+   "mvrs": {
+    "nRF": 0.46,
+    "FN_shared": 0.427
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "FN_shared": 0.978
+   },
+   "astrid2p": {
+    "nRF": 0.51,
+    "FN_shared": 0.494
+   },
+   "astrid2cal": {
+    "nRF": 0.46,
+    "FN_shared": 0.438
+   },
+   "calpy": {
+    "nRF": 0.38,
+    "FN_shared": 0.36
+   },
+   "calfill": {
+    "nRF": 0.42,
+    "FN_shared": 0.393
+   },
+   "astral": {
+    "nRF": 0.34,
+    "FN_shared": 0.292
+   },
+   "asteroid": {
+    "nRF": 0.58,
+    "FN_shared": 0.573
+   },
+   "twostage": {
+    "nRF": 0.36,
+    "FN_shared": 0.326
+   }
+  },
+  "secs": {
+   "bionjs": 0.04,
+   "mvrs": 0.07,
+   "astrid2": 0.53,
+   "astrid2p": 0.56,
+   "astrid2cal": 0.62,
+   "calpy": 1.14,
+   "calfill": 0.61,
+   "astral": 7.25,
+   "asteroid": 11.65,
+   "twostage": 0.45
+  },
+  "score_counterfactual": {
+   "njs": {
+    "nRF": 0.6,
+    "FN_shared": 0.596
+   },
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.35,
+    "FN_shared": 0.337
+   }
+  },
+  "masked": {
+   "between25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.51,
+      "FN_shared": 0.483
+     },
+     "bionjs": {
+      "nRF": 0.49,
+      "FN_shared": 0.472
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.494
+     },
+     "calpy": {
+      "nRF": 0.4,
+      "FN_shared": 0.382
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.47,
+      "nQD": 0.3346
+     },
+     "bionjs": {
+      "nRF": 0.45,
+      "nQD": 0.3386
+     },
+     "mvrs": {
+      "nRF": 0.48,
+      "nQD": 0.2736
+     },
+     "calpy": {
+      "nRF": 0.42,
+      "nQD": 0.3987
+     }
+    }
+   },
+   "uniform25": {
+    "masked": 75,
+    "missing_frac": 0.759,
+    "score": {
+     "njs": {
+      "nRF": 0.45,
+      "FN_shared": 0.416
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.49,
+      "FN_shared": 0.472
+     },
+     "calpy": {
+      "nRF": 0.43,
+      "FN_shared": 0.404
+     }
+    },
+    "self": {
+     "njs": {
+      "nRF": 0.4,
+      "nQD": 0.2349
+     },
+     "bionjs": "FAIL",
+     "mvrs": {
+      "nRF": 0.44,
+      "nQD": 0.327
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "nQD": 0.3802
+     }
+    }
+   },
+   "between50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.44,
+      "FN_shared": 0.416
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": "FAIL",
+     "mvrs": "FAIL",
+     "calpy": {
+      "nRF": 0.46,
+      "nQD": 0.4205
+     }
+    }
+   },
+   "uniform50": {
+    "masked": 150,
+    "missing_frac": 0.774,
+    "score": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.54,
+      "FN_shared": 0.494
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "FN_shared": 0.483
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "FN_shared": 0.427
+     }
+    },
+    "self": {
+     "njs": "FAIL",
+     "bionjs": {
+      "nRF": 0.54,
+      "nQD": 0.4092
+     },
+     "mvrs": {
+      "nRF": 0.52,
+      "nQD": 0.4038
+     },
+     "calpy": {
+      "nRF": 0.45,
+      "nQD": 0.3977
+     }
+    }
+   }
+  },
+  "self": {
+   "njs": "FAIL",
+   "bionjs": {
+    "nRF": 0.42,
+    "nQD": 0.2627
+   },
+   "mvrs": {
+    "nRF": 0.41,
+    "nQD": 0.2602
+   },
+   "astrid2": {
+    "nRF": 0.98,
+    "nQD": 0.4097
+   },
+   "astrid2p": {
+    "nRF": 0.52,
+    "nQD": 0.395
+   },
+   "astrid2cal": {
+    "nRF": 0.47,
+    "nQD": 0.4179
+   },
+   "calpy": {
+    "nRF": 0.4,
+    "nQD": 0.3713
+   },
+   "calfill": {
+    "nRF": 0.43,
+    "nQD": 0.3975
+   },
+   "astral": {
+    "nRF": 0.34,
+    "nQD": 0.3211
+   },
+   "asteroid": {
+    "nRF": 0.59,
+    "nQD": 0.532
+   },
+   "twostage": {
+    "nRF": 0.35,
+    "nQD": 0.3513
+   }
+  },
+  "self_counterfactual": {
+   "njs": {
+    "nRF": 0.61,
+    "nQD": 0.5196
+   },
+   "bionjs": "FAIL",
+   "mvrs": "FAIL",
+   "calfill": {
+    "nRF": 0.35,
+    "nQD": 0.3638
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 1,
+  "groups": null,
+  "genes_used": 851,
+  "cells_kept": 31920,
+  "pairs": 649131,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "fastme": {
+    "nRF": 0.16,
+    "FN_shared": 0.101
+   },
+   "astrid2": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astrid2p": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astrid2cal": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "calpy": {
+    "nRF": 0.16,
+    "FN_shared": 0.101
+   },
+   "calfill": {
+    "nRF": 0.16,
+    "FN_shared": 0.101
+   },
+   "astral": {
+    "nRF": 0.07,
+    "FN_shared": 0.056
+   },
+   "asteroid": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.49,
+   "astrid2p": 0.67,
+   "astrid2cal": 0.72,
+   "calpy": 1.35,
+   "calfill": 0.61,
+   "astral": 40.78,
+   "asteroid": 38.66,
+   "twostage": 1.63
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.09,
+    "nQD": 0.0011
+   },
+   "bionjs": {
+    "nRF": 0.09,
+    "nQD": 0.0115
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "nQD": 0.0117
+   },
+   "fastme": {
+    "nRF": 0.11,
+    "nQD": 0.0147
+   },
+   "astrid2": {
+    "nRF": 0.12,
+    "nQD": 0.0148
+   },
+   "astrid2p": {
+    "nRF": 0.12,
+    "nQD": 0.0148
+   },
+   "astrid2cal": {
+    "nRF": 0.12,
+    "nQD": 0.0148
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "nQD": 0.0147
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0147
+   },
+   "astral": {
+    "nRF": 0.07,
+    "nQD": 0.0338
+   },
+   "asteroid": {
+    "nRF": 0.03,
+    "nQD": 0.0107
+   },
+   "twostage": {
+    "nRF": 0.03,
+    "nQD": 0.0107
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 2,
+  "groups": null,
+  "genes_used": 852,
+  "cells_kept": 31796,
+  "pairs": 643799,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "FN_shared": 0.101
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "fastme": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "astrid2": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "astrid2p": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "astrid2cal": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "calpy": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "astral": {
+    "nRF": 0.12,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "twostage": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.63,
+   "astrid2p": 0.73,
+   "astrid2cal": 0.77,
+   "calpy": 1.32,
+   "calfill": 0.55,
+   "astral": 42.38,
+   "asteroid": 34.03,
+   "twostage": 2.05
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.11,
+    "nQD": 0.0132
+   },
+   "bionjs": {
+    "nRF": 0.11,
+    "nQD": 0.0028
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0012
+   },
+   "fastme": {
+    "nRF": 0.11,
+    "nQD": 0.0176
+   },
+   "astrid2": {
+    "nRF": 0.14,
+    "nQD": 0.0188
+   },
+   "astrid2p": {
+    "nRF": 0.14,
+    "nQD": 0.0188
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "nQD": 0.0188
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "nQD": 0.0176
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0176
+   },
+   "astral": {
+    "nRF": 0.12,
+    "nQD": 0.0126
+   },
+   "asteroid": {
+    "nRF": 0.08,
+    "nQD": 0.0009
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "nQD": 0.0009
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 3,
+  "groups": null,
+  "genes_used": 848,
+  "cells_kept": 31888,
+  "pairs": 646126,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.12,
+    "FN_shared": 0.112
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.124
+   },
+   "mvrs": {
+    "nRF": 0.08,
+    "FN_shared": 0.067
+   },
+   "fastme": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "astrid2": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "astrid2p": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "calpy": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "calfill": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "astral": {
+    "nRF": 0.1,
+    "FN_shared": 0.067
+   },
+   "asteroid": {
+    "nRF": 0.1,
+    "FN_shared": 0.067
+   },
+   "twostage": {
+    "nRF": 0.1,
+    "FN_shared": 0.067
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.52,
+   "astrid2p": 0.69,
+   "astrid2cal": 0.7,
+   "calpy": 1.09,
+   "calfill": 0.54,
+   "astral": 40.93,
+   "asteroid": 33.92,
+   "twostage": 1.62
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.06,
+    "nQD": 0.026
+   },
+   "bionjs": {
+    "nRF": 0.06,
+    "nQD": 0.0158
+   },
+   "mvrs": {
+    "nRF": 0.05,
+    "nQD": 0.0006
+   },
+   "fastme": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "astrid2": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "astrid2p": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "astrid2cal": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "calpy": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "calfill": {
+    "nRF": 0.08,
+    "nQD": 0.0167
+   },
+   "astral": {
+    "nRF": 0.1,
+    "nQD": 0.0322
+   },
+   "asteroid": {
+    "nRF": 0.07,
+    "nQD": 0.0266
+   },
+   "twostage": {
+    "nRF": 0.07,
+    "nQD": 0.0266
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 4,
+  "groups": null,
+  "genes_used": 848,
+  "cells_kept": 31375,
+  "pairs": 626934,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.15,
+    "FN_shared": 0.135
+   },
+   "bionjs": {
+    "nRF": 0.17,
+    "FN_shared": 0.157
+   },
+   "mvrs": {
+    "nRF": 0.14,
+    "FN_shared": 0.124
+   },
+   "fastme": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "astrid2": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "astrid2p": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "astrid2cal": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "FN_shared": 0.09
+   },
+   "astral": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.63,
+   "astrid2p": 0.67,
+   "astrid2cal": 0.68,
+   "calpy": 1.08,
+   "calfill": 0.53,
+   "astral": 40.96,
+   "asteroid": 31.3,
+   "twostage": 1.59
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.11,
+    "nQD": 0.0113
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "nQD": 0.016
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0011
+   },
+   "fastme": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "astrid2": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "astrid2p": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "astrid2cal": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "calpy": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "calfill": {
+    "nRF": 0.1,
+    "nQD": 0.0069
+   },
+   "astral": {
+    "nRF": 0.09,
+    "nQD": 0.0262
+   },
+   "asteroid": {
+    "nRF": 0.05,
+    "nQD": 0.0015
+   },
+   "twostage": {
+    "nRF": 0.05,
+    "nQD": 0.0015
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 5,
+  "groups": null,
+  "genes_used": 851,
+  "cells_kept": 31826,
+  "pairs": 642741,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.13,
+    "FN_shared": 0.124
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.124
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "fastme": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   },
+   "astrid2": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astrid2p": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astrid2cal": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   },
+   "astral": {
+    "nRF": 0.1,
+    "FN_shared": 0.09
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.48,
+   "astrid2p": 0.53,
+   "astrid2cal": 0.61,
+   "calpy": 1.1,
+   "calfill": 0.5,
+   "astral": 38.67,
+   "asteroid": 31.77,
+   "twostage": 1.69
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.07,
+    "nQD": 0.0026
+   },
+   "bionjs": {
+    "nRF": 0.08,
+    "nQD": 0.0131
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0166
+   },
+   "fastme": {
+    "nRF": 0.11,
+    "nQD": 0.0142
+   },
+   "astrid2": {
+    "nRF": 0.1,
+    "nQD": 0.0142
+   },
+   "astrid2p": {
+    "nRF": 0.1,
+    "nQD": 0.0142
+   },
+   "astrid2cal": {
+    "nRF": 0.1,
+    "nQD": 0.0142
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "nQD": 0.0142
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0142
+   },
+   "astral": {
+    "nRF": 0.1,
+    "nQD": 0.0376
+   },
+   "asteroid": {
+    "nRF": 0.08,
+    "nQD": 0.0129
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "nQD": 0.0129
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 6,
+  "groups": null,
+  "genes_used": 849,
+  "cells_kept": 31428,
+  "pairs": 631031,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "bionjs": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "mvrs": {
+    "nRF": 0.09,
+    "FN_shared": 0.067
+   },
+   "fastme": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astrid2": {
+    "nRF": 0.12,
+    "FN_shared": 0.067
+   },
+   "astrid2p": {
+    "nRF": 0.12,
+    "FN_shared": 0.067
+   },
+   "astrid2cal": {
+    "nRF": 0.12,
+    "FN_shared": 0.067
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astral": {
+    "nRF": 0.07,
+    "FN_shared": 0.034
+   },
+   "asteroid": {
+    "nRF": 0.06,
+    "FN_shared": 0.034
+   },
+   "twostage": {
+    "nRF": 0.06,
+    "FN_shared": 0.034
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.61,
+   "astrid2p": 0.74,
+   "astrid2cal": 0.79,
+   "calpy": 1.23,
+   "calfill": 0.5,
+   "astral": 41.97,
+   "asteroid": 33.43,
+   "twostage": 1.88
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.08,
+    "nQD": 0.011
+   },
+   "bionjs": {
+    "nRF": 0.07,
+    "nQD": 0.0005
+   },
+   "mvrs": {
+    "nRF": 0.06,
+    "nQD": 0.0002
+   },
+   "fastme": {
+    "nRF": 0.11,
+    "nQD": 0.0188
+   },
+   "astrid2": {
+    "nRF": 0.1,
+    "nQD": 0.0187
+   },
+   "astrid2p": {
+    "nRF": 0.1,
+    "nQD": 0.0187
+   },
+   "astrid2cal": {
+    "nRF": 0.1,
+    "nQD": 0.0187
+   },
+   "calpy": {
+    "nRF": 0.11,
+    "nQD": 0.0188
+   },
+   "calfill": {
+    "nRF": 0.11,
+    "nQD": 0.0188
+   },
+   "astral": {
+    "nRF": 0.07,
+    "nQD": 0.0047
+   },
+   "asteroid": {
+    "nRF": 0.05,
+    "nQD": 0.0127
+   },
+   "twostage": {
+    "nRF": 0.05,
+    "nQD": 0.0127
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 7,
+  "groups": null,
+  "genes_used": 849,
+  "cells_kept": 31795,
+  "pairs": 643188,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.15,
+    "FN_shared": 0.112
+   },
+   "bionjs": {
+    "nRF": 0.13,
+    "FN_shared": 0.09
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "fastme": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astrid2": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astrid2p": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astrid2cal": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "FN_shared": 0.079
+   },
+   "astral": {
+    "nRF": 0.05,
+    "FN_shared": 0.034
+   },
+   "asteroid": {
+    "nRF": 0.06,
+    "FN_shared": 0.045
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.51,
+   "astrid2p": 0.63,
+   "astrid2cal": 0.71,
+   "calpy": 1.0,
+   "calfill": 0.52,
+   "astral": 37.4,
+   "asteroid": 32.95,
+   "twostage": 1.64
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.11,
+    "nQD": 0.0021
+   },
+   "bionjs": {
+    "nRF": 0.1,
+    "nQD": 0.0123
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0057
+   },
+   "fastme": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "astrid2": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "astrid2p": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "astrid2cal": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "calpy": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "calfill": {
+    "nRF": 0.1,
+    "nQD": 0.0121
+   },
+   "astral": {
+    "nRF": 0.05,
+    "nQD": 0.0044
+   },
+   "asteroid": {
+    "nRF": 0.1,
+    "nQD": 0.0179
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "nQD": 0.0042
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 8,
+  "groups": null,
+  "genes_used": 851,
+  "cells_kept": 31295,
+  "pairs": 622280,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.13,
+    "FN_shared": 0.101
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "FN_shared": 0.112
+   },
+   "mvrs": {
+    "nRF": 0.13,
+    "FN_shared": 0.112
+   },
+   "fastme": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astrid2": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "astrid2p": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "astrid2cal": {
+    "nRF": 0.14,
+    "FN_shared": 0.112
+   },
+   "calpy": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astral": {
+    "nRF": 0.07,
+    "FN_shared": 0.056
+   },
+   "asteroid": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   },
+   "twostage": {
+    "nRF": 0.08,
+    "FN_shared": 0.045
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.47,
+   "astrid2p": 0.52,
+   "astrid2cal": 0.64,
+   "calpy": 1.1,
+   "calfill": 0.5,
+   "astral": 36.71,
+   "asteroid": 31.33,
+   "twostage": 1.3
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.1,
+    "nQD": 0.003
+   },
+   "bionjs": {
+    "nRF": 0.08,
+    "nQD": 0.0011
+   },
+   "mvrs": {
+    "nRF": 0.11,
+    "nQD": 0.0054
+   },
+   "fastme": {
+    "nRF": 0.12,
+    "nQD": 0.0289
+   },
+   "astrid2": {
+    "nRF": 0.12,
+    "nQD": 0.0185
+   },
+   "astrid2p": {
+    "nRF": 0.12,
+    "nQD": 0.0185
+   },
+   "astrid2cal": {
+    "nRF": 0.12,
+    "nQD": 0.0185
+   },
+   "calpy": {
+    "nRF": 0.12,
+    "nQD": 0.0289
+   },
+   "calfill": {
+    "nRF": 0.12,
+    "nQD": 0.0289
+   },
+   "astral": {
+    "nRF": 0.07,
+    "nQD": 0.0025
+   },
+   "asteroid": {
+    "nRF": 0.06,
+    "nQD": 0.0041
+   },
+   "twostage": {
+    "nRF": 0.06,
+    "nQD": 0.0041
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 9,
+  "groups": null,
+  "genes_used": 850,
+  "cells_kept": 31394,
+  "pairs": 625387,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.11,
+    "FN_shared": 0.101
+   },
+   "bionjs": {
+    "nRF": 0.1,
+    "FN_shared": 0.09
+   },
+   "mvrs": {
+    "nRF": 0.09,
+    "FN_shared": 0.079
+   },
+   "fastme": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "astrid2": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astrid2p": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "astrid2cal": {
+    "nRF": 0.12,
+    "FN_shared": 0.079
+   },
+   "calpy": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "calfill": {
+    "nRF": 0.1,
+    "FN_shared": 0.079
+   },
+   "astral": {
+    "nRF": 0.04,
+    "FN_shared": 0.045
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.056
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.056
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.56,
+   "astrid2p": 0.75,
+   "astrid2cal": 0.67,
+   "calpy": 1.15,
+   "calfill": 0.51,
+   "astral": 38.83,
+   "asteroid": 34.0,
+   "twostage": 2.33
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.08,
+    "nQD": 0.0112
+   },
+   "bionjs": {
+    "nRF": 0.07,
+    "nQD": 0.011
+   },
+   "mvrs": {
+    "nRF": 0.08,
+    "nQD": 0.0012
+   },
+   "fastme": {
+    "nRF": 0.09,
+    "nQD": 0.0015
+   },
+   "astrid2": {
+    "nRF": 0.11,
+    "nQD": 0.014
+   },
+   "astrid2p": {
+    "nRF": 0.11,
+    "nQD": 0.014
+   },
+   "astrid2cal": {
+    "nRF": 0.11,
+    "nQD": 0.014
+   },
+   "calpy": {
+    "nRF": 0.09,
+    "nQD": 0.0015
+   },
+   "calfill": {
+    "nRF": 0.09,
+    "nQD": 0.0015
+   },
+   "astral": {
+    "nRF": 0.04,
+    "nQD": 0.0025
+   },
+   "asteroid": {
+    "nRF": 0.07,
+    "nQD": 0.0185
+   },
+   "twostage": {
+    "nRF": 0.07,
+    "nQD": 0.0185
+   }
+  }
+ },
+ {
+  "cond": "u2",
+  "rep": 10,
+  "groups": null,
+  "genes_used": 850,
+  "cells_kept": 31523,
+  "pairs": 632949,
+  "missing_entries": 0,
+  "missing_frac": 0.0,
+  "score": {
+   "njs": {
+    "nRF": 0.14,
+    "FN_shared": 0.09
+   },
+   "bionjs": {
+    "nRF": 0.15,
+    "FN_shared": 0.101
+   },
+   "mvrs": {
+    "nRF": 0.1,
+    "FN_shared": 0.056
+   },
+   "fastme": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astrid2": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astrid2p": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astrid2cal": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "calpy": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "calfill": {
+    "nRF": 0.17,
+    "FN_shared": 0.112
+   },
+   "astral": {
+    "nRF": 0.09,
+    "FN_shared": 0.045
+   },
+   "asteroid": {
+    "nRF": 0.09,
+    "FN_shared": 0.034
+   },
+   "twostage": {
+    "nRF": 0.09,
+    "FN_shared": 0.034
+   }
+  },
+  "secs": {
+   "njs": 0.01,
+   "bionjs": 0.01,
+   "mvrs": 0.01,
+   "fastme": 0.0,
+   "astrid2": 0.46,
+   "astrid2p": 0.54,
+   "astrid2cal": 0.56,
+   "calpy": 1.1,
+   "calfill": 0.49,
+   "astral": 38.42,
+   "asteroid": 32.72,
+   "twostage": 1.58
+  },
+  "self": {
+   "njs": {
+    "nRF": 0.1,
+    "nQD": 0.0011
+   },
+   "bionjs": {
+    "nRF": 0.12,
+    "nQD": 0.0264
+   },
+   "mvrs": {
+    "nRF": 0.12,
+    "nQD": 0.0124
+   },
+   "fastme": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "astrid2": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "astrid2p": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "astrid2cal": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "calpy": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "calfill": {
+    "nRF": 0.13,
+    "nQD": 0.013
+   },
+   "astral": {
+    "nRF": 0.09,
+    "nQD": 0.0339
+   },
+   "asteroid": {
+    "nRF": 0.1,
+    "nQD": 0.0134
+   },
+   "twostage": {
+    "nRF": 0.1,
+    "nQD": 0.0134
+   }
+  }
+ }
+]

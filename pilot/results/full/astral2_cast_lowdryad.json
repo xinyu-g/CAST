@@ -1,0 +1,2702 @@
+[
+ {
+  "run": "lowdryad_1_est_c2",
+  "ils": "low_dryad",
+  "rep": 1,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 930,
+  "pairs": 3453622,
+  "secs_astral": 155.5,
+  "secs_astral4": 291.4,
+  "secs_cast": 45.14,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0657,
+    "nFN": 0.0657,
+    "nFP": 0.0657,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0657,
+    "nFN": 0.0657,
+    "nFP": 0.0657,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_1_est_c4",
+  "ils": "low_dryad",
+  "rep": 1,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1174659,
+  "secs_astral": 44.3,
+  "secs_astral4": 84.9,
+  "secs_cast": 20.69,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.197,
+    "nFN": 0.197,
+    "nFP": 0.197,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_1_est_c8",
+  "ils": "low_dryad",
+  "rep": 1,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 349121,
+  "secs_astral": 22.8,
+  "secs_astral4": 57.3,
+  "secs_cast": 9.15,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2273,
+    "nFN": 0.2273,
+    "nFP": 0.2273,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2071,
+    "nFN": 0.2071,
+    "nFP": 0.2071,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.197,
+    "nFN": 0.197,
+    "nFP": 0.197,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3434,
+    "nFN": 0.3434,
+    "nFP": 0.3434,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_1_est_full",
+  "ils": "low_dryad",
+  "rep": 1,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 316.0,
+  "secs_astral4": 1203.9,
+  "secs_cast": 148.43,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0707,
+    "nFN": 0.0707,
+    "nFP": 0.0707,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0707,
+    "nFN": 0.0707,
+    "nFP": 0.0707,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0707,
+    "nFN": 0.0707,
+    "nFP": 0.0707,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_1_est_u2",
+  "ils": "low_dryad",
+  "rep": 1,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 3433164,
+  "secs_astral": 308.4,
+  "secs_astral4": 280.6,
+  "secs_cast": 35.2,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0707,
+    "nFN": 0.0707,
+    "nFP": 0.0707,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0707,
+    "nFN": 0.0707,
+    "nFP": 0.0707,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_2_est_c2",
+  "ils": "low_dryad",
+  "rep": 2,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 926,
+  "pairs": 3438174,
+  "secs_astral": 78.8,
+  "secs_astral4": 297.3,
+  "secs_cast": 48.95,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0253,
+    "nFN": 0.0253,
+    "nFP": 0.0253,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_2_est_c4",
+  "ils": "low_dryad",
+  "rep": 2,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1076746,
+  "secs_astral": 27.1,
+  "secs_astral4": 122.0,
+  "secs_cast": 19.75,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.096,
+    "nFN": 0.096,
+    "nFP": 0.096,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1263,
+    "nFN": 0.1263,
+    "nFP": 0.1263,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2121,
+    "nFN": 0.2121,
+    "nFP": 0.2121,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_2_est_c8",
+  "ils": "low_dryad",
+  "rep": 2,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 276064,
+  "secs_astral": 16.1,
+  "secs_astral4": 105.2,
+  "secs_cast": 9.79,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1212,
+    "nFN": 0.1212,
+    "nFP": 0.1212,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1212,
+    "nFN": 0.1212,
+    "nFP": 0.1212,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3485,
+    "nFN": 0.3485,
+    "nFP": 0.3485,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3081,
+    "nFN": 0.3081,
+    "nFP": 0.3081,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3788,
+    "nFN": 0.3788,
+    "nFP": 0.3788,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_2_est_full",
+  "ils": "low_dryad",
+  "rep": 2,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 91.0,
+  "secs_astral4": 1081.1,
+  "secs_cast": 150.97,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0253,
+    "nFN": 0.0253,
+    "nFP": 0.0253,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0253,
+    "nFN": 0.0253,
+    "nFP": 0.0253,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0253,
+    "nFN": 0.0253,
+    "nFP": 0.0253,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_2_est_u2",
+  "ils": "low_dryad",
+  "rep": 2,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 3450565,
+  "secs_astral": 129.7,
+  "secs_astral4": 255.0,
+  "secs_cast": 34.86,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0404,
+    "nFN": 0.0404,
+    "nFP": 0.0404,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_3_est_c2",
+  "ils": "low_dryad",
+  "rep": 3,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 940,
+  "pairs": 5463417,
+  "secs_astral": 66.1,
+  "secs_astral4": 222.0,
+  "secs_cast": 63.77,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.096,
+    "nFN": 0.096,
+    "nFP": 0.096,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0253,
+    "nFN": 0.0253,
+    "nFP": 0.0253,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_3_est_c4",
+  "ils": "low_dryad",
+  "rep": 3,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1280113,
+  "secs_astral": 21.3,
+  "secs_astral4": 132.0,
+  "secs_cast": 19.87,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0909,
+    "nFN": 0.0909,
+    "nFP": 0.0909,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0606,
+    "nFN": 0.0606,
+    "nFP": 0.0606,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1667,
+    "nFN": 0.1667,
+    "nFP": 0.1667,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_3_est_c8",
+  "ils": "low_dryad",
+  "rep": 3,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 272739,
+  "secs_astral": 13.5,
+  "secs_astral4": 60.2,
+  "secs_cast": 9.8,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2121,
+    "nFN": 0.2121,
+    "nFP": 0.2121,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3081,
+    "nFN": 0.3081,
+    "nFP": 0.3081,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3586,
+    "nFN": 0.3586,
+    "nFP": 0.3586,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_3_est_full",
+  "ils": "low_dryad",
+  "rep": 3,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 65.9,
+  "secs_astral4": 987.1,
+  "secs_cast": 153.79,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_3_est_u2",
+  "ils": "low_dryad",
+  "rep": 3,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 5461480,
+  "secs_astral": 171.8,
+  "secs_astral4": 359.4,
+  "secs_cast": 52.46,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0303,
+    "nFN": 0.0303,
+    "nFP": 0.0303,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_4_est_c2",
+  "ils": "low_dryad",
+  "rep": 4,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 926,
+  "pairs": 3869362,
+  "secs_astral": 167.3,
+  "secs_astral4": 348.0,
+  "secs_cast": 67.93,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.303,
+    "nFN": 0.303,
+    "nFP": 0.303,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.3333,
+    "nFN": 0.3333,
+    "nFP": 0.3333,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.303,
+    "nFN": 0.303,
+    "nFP": 0.303,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3838,
+    "nFN": 0.3838,
+    "nFP": 0.3838,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2929,
+    "nFN": 0.2929,
+    "nFP": 0.2929,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3232,
+    "nFN": 0.3232,
+    "nFP": 0.3232,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_4_est_c4",
+  "ils": "low_dryad",
+  "rep": 4,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1038050,
+  "secs_astral": 47.3,
+  "secs_astral4": 214.5,
+  "secs_cast": 18.47,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.2677,
+    "nFN": 0.2677,
+    "nFP": 0.2677,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2677,
+    "nFN": 0.2677,
+    "nFP": 0.2677,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.3283,
+    "nFN": 0.3283,
+    "nFP": 0.3283,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3687,
+    "nFN": 0.3687,
+    "nFP": 0.3687,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3586,
+    "nFN": 0.3586,
+    "nFP": 0.3586,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2879,
+    "nFN": 0.2879,
+    "nFP": 0.2879,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3939,
+    "nFN": 0.3939,
+    "nFP": 0.3939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_4_est_c8",
+  "ils": "low_dryad",
+  "rep": 4,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 294032,
+  "secs_astral": 24.8,
+  "secs_astral4": 46.7,
+  "secs_cast": 10.6,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.3232,
+    "nFN": 0.3232,
+    "nFP": 0.3232,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.303,
+    "nFN": 0.303,
+    "nFP": 0.303,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.3232,
+    "nFN": 0.3232,
+    "nFP": 0.3232,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3636,
+    "nFN": 0.3636,
+    "nFP": 0.3636,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3838,
+    "nFN": 0.3838,
+    "nFP": 0.3838,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2778,
+    "nFN": 0.2778,
+    "nFP": 0.2778,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.5202,
+    "nFN": 0.5202,
+    "nFP": 0.5202,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_4_est_full",
+  "ils": "low_dryad",
+  "rep": 4,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 357.9,
+  "secs_astral4": 2271.5,
+  "secs_cast": 147.61,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.2778,
+    "nFN": 0.2778,
+    "nFP": 0.2778,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.2778,
+    "nFN": 0.2778,
+    "nFP": 0.2778,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.2778,
+    "nFN": 0.2778,
+    "nFP": 0.2778,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2677,
+    "nFN": 0.2677,
+    "nFP": 0.2677,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.298,
+    "nFN": 0.298,
+    "nFP": 0.298,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_4_est_u2",
+  "ils": "low_dryad",
+  "rep": 4,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 3896341,
+  "secs_astral": 428.3,
+  "secs_astral4": 542.9,
+  "secs_cast": 42.3,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.3283,
+    "nFN": 0.3283,
+    "nFP": 0.3283,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.3081,
+    "nFN": 0.3081,
+    "nFP": 0.3081,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_5_est_c2",
+  "ils": "low_dryad",
+  "rep": 5,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 939,
+  "pairs": 4683951,
+  "secs_astral": 129.4,
+  "secs_astral4": 587.9,
+  "secs_cast": 65.32,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1818,
+    "nFN": 0.1818,
+    "nFP": 0.1818,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2475,
+    "nFN": 0.2475,
+    "nFP": 0.2475,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2222,
+    "nFN": 0.2222,
+    "nFP": 0.2222,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.202,
+    "nFN": 0.202,
+    "nFP": 0.202,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_5_est_c4",
+  "ils": "low_dryad",
+  "rep": 5,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1235109,
+  "secs_astral": 44.6,
+  "secs_astral4": 126.0,
+  "secs_cast": 19.95,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2576,
+    "nFN": 0.2576,
+    "nFP": 0.2576,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_5_est_c8",
+  "ils": "low_dryad",
+  "rep": 5,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 272482,
+  "secs_astral": 17.9,
+  "secs_astral4": 65.1,
+  "secs_cast": 9.02,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.2576,
+    "nFN": 0.2576,
+    "nFP": 0.2576,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2071,
+    "nFN": 0.2071,
+    "nFP": 0.2071,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2576,
+    "nFN": 0.2576,
+    "nFP": 0.2576,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2576,
+    "nFN": 0.2576,
+    "nFP": 0.2576,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2222,
+    "nFN": 0.2222,
+    "nFP": 0.2222,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4444,
+    "nFN": 0.4444,
+    "nFP": 0.4444,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_5_est_full",
+  "ils": "low_dryad",
+  "rep": 5,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 181.9,
+  "secs_astral4": 1153.5,
+  "secs_cast": 150.77,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1515,
+    "nFN": 0.1515,
+    "nFP": 0.1515,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1515,
+    "nFN": 0.1515,
+    "nFP": 0.1515,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_5_est_u2",
+  "ils": "low_dryad",
+  "rep": 5,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 4694447,
+  "secs_astral": 330.5,
+  "secs_astral4": 376.8,
+  "secs_cast": 49.03,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1667,
+    "nFN": 0.1667,
+    "nFP": 0.1667,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1667,
+    "nFN": 0.1667,
+    "nFP": 0.1667,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.202,
+    "nFN": 0.202,
+    "nFP": 0.202,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1566,
+    "nFN": 0.1566,
+    "nFP": 0.1566,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1566,
+    "nFN": 0.1566,
+    "nFP": 0.1566,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_6_est_c2",
+  "ils": "low_dryad",
+  "rep": 6,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 938,
+  "pairs": 5990047,
+  "secs_astral": 102.9,
+  "secs_astral4": 325.0,
+  "secs_cast": 69.13,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1414,
+    "nFN": 0.1414,
+    "nFP": 0.1414,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_6_est_c4",
+  "ils": "low_dryad",
+  "rep": 6,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1176594,
+  "secs_astral": 42.2,
+  "secs_astral4": 206.6,
+  "secs_cast": 21.36,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2778,
+    "nFN": 0.2778,
+    "nFP": 0.2778,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.202,
+    "nFN": 0.202,
+    "nFP": 0.202,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1515,
+    "nFN": 0.1515,
+    "nFP": 0.1515,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_6_est_c8",
+  "ils": "low_dryad",
+  "rep": 6,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 318641,
+  "secs_astral": 18.2,
+  "secs_astral4": 63.1,
+  "secs_cast": 9.7,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2273,
+    "nFN": 0.2273,
+    "nFP": 0.2273,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2828,
+    "nFN": 0.2828,
+    "nFP": 0.2828,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3131,
+    "nFN": 0.3131,
+    "nFP": 0.3131,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2222,
+    "nFN": 0.2222,
+    "nFP": 0.2222,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3838,
+    "nFN": 0.3838,
+    "nFP": 0.3838,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_6_est_full",
+  "ils": "low_dryad",
+  "rep": 6,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 172.7,
+  "secs_astral4": 1052.0,
+  "secs_cast": 142.42,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_6_est_u2",
+  "ils": "low_dryad",
+  "rep": 6,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 5981321,
+  "secs_astral": 362.2,
+  "secs_astral4": 419.4,
+  "secs_cast": 55.5,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0657,
+    "nFN": 0.0657,
+    "nFP": 0.0657,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0657,
+    "nFN": 0.0657,
+    "nFP": 0.0657,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_7_est_c2",
+  "ils": "low_dryad",
+  "rep": 7,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 934,
+  "pairs": 3654240,
+  "secs_astral": 162.0,
+  "secs_astral4": 460.9,
+  "secs_cast": 67.62,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.2475,
+    "nFN": 0.2475,
+    "nFP": 0.2475,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2475,
+    "nFN": 0.2475,
+    "nFP": 0.2475,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.298,
+    "nFN": 0.298,
+    "nFP": 0.298,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2525,
+    "nFN": 0.2525,
+    "nFP": 0.2525,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1162,
+    "nFN": 0.1162,
+    "nFP": 0.1162,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.197,
+    "nFN": 0.197,
+    "nFP": 0.197,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_7_est_c4",
+  "ils": "low_dryad",
+  "rep": 7,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 925243,
+  "secs_astral": 53.1,
+  "secs_astral4": 162.7,
+  "secs_cast": 17.79,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2071,
+    "nFN": 0.2071,
+    "nFP": 0.2071,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3182,
+    "nFN": 0.3182,
+    "nFP": 0.3182,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_7_est_c8",
+  "ils": "low_dryad",
+  "rep": 7,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 298965,
+  "secs_astral": 23.4,
+  "secs_astral4": 66.9,
+  "secs_cast": 10.78,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2273,
+    "nFN": 0.2273,
+    "nFP": 0.2273,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.3232,
+    "nFN": 0.3232,
+    "nFP": 0.3232,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3182,
+    "nFN": 0.3182,
+    "nFP": 0.3182,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.399,
+    "nFN": 0.399,
+    "nFP": 0.399,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_7_est_full",
+  "ils": "low_dryad",
+  "rep": 7,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 349.2,
+  "secs_astral4": 1209.3,
+  "secs_cast": 150.2,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1162,
+    "nFN": 0.1162,
+    "nFP": 0.1162,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1162,
+    "nFN": 0.1162,
+    "nFP": 0.1162,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_7_est_u2",
+  "ils": "low_dryad",
+  "rep": 7,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 3661079,
+  "secs_astral": 347.1,
+  "secs_astral4": 331.4,
+  "secs_cast": 39.65,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1263,
+    "nFN": 0.1263,
+    "nFP": 0.1263,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1263,
+    "nFN": 0.1263,
+    "nFP": 0.1263,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_8_est_c2",
+  "ils": "low_dryad",
+  "rep": 8,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 931,
+  "pairs": 3725352,
+  "secs_astral": 53.4,
+  "secs_astral4": 311.3,
+  "secs_cast": 53.48,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1162,
+    "nFN": 0.1162,
+    "nFP": 0.1162,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1263,
+    "nFN": 0.1263,
+    "nFP": 0.1263,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_8_est_c4",
+  "ils": "low_dryad",
+  "rep": 8,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 999,
+  "pairs": 1191509,
+  "secs_astral": 19.8,
+  "secs_astral4": 198.1,
+  "secs_cast": 20.53,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0404,
+    "nFN": 0.0404,
+    "nFP": 0.0404,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.096,
+    "nFN": 0.096,
+    "nFP": 0.096,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.101,
+    "nFN": 0.101,
+    "nFP": 0.101,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_8_est_c8",
+  "ils": "low_dryad",
+  "rep": 8,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 290160,
+  "secs_astral": 13.2,
+  "secs_astral4": 44.1,
+  "secs_cast": 10.92,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.0859,
+    "nFN": 0.0859,
+    "nFP": 0.0859,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0859,
+    "nFN": 0.0859,
+    "nFP": 0.0859,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2172,
+    "nFN": 0.2172,
+    "nFP": 0.2172,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1465,
+    "nFN": 0.1465,
+    "nFP": 0.1465,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3333,
+    "nFN": 0.3333,
+    "nFP": 0.3333,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_8_est_full",
+  "ils": "low_dryad",
+  "rep": 8,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 41.1,
+  "secs_astral4": 1022.9,
+  "secs_cast": 148.35,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0101,
+    "nFN": 0.0101,
+    "nFP": 0.0101,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0101,
+    "nFN": 0.0101,
+    "nFP": 0.0101,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_8_est_u2",
+  "ils": "low_dryad",
+  "rep": 8,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 3732314,
+  "secs_astral": 92.6,
+  "secs_astral4": 238.3,
+  "secs_cast": 36.68,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0202,
+    "nFN": 0.0202,
+    "nFP": 0.0202,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0152,
+    "nFN": 0.0152,
+    "nFP": 0.0152,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_9_est_c2",
+  "ils": "low_dryad",
+  "rep": 9,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 919,
+  "pairs": 4731013,
+  "secs_astral": 154.2,
+  "secs_astral4": 233.9,
+  "secs_cast": 58.05,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.0859,
+    "nFN": 0.0859,
+    "nFP": 0.0859,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.0556,
+    "nFN": 0.0556,
+    "nFP": 0.0556,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0354,
+    "nFN": 0.0354,
+    "nFP": 0.0354,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_9_est_c4",
+  "ils": "low_dryad",
+  "rep": 9,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1370194,
+  "secs_astral": 48.4,
+  "secs_astral4": 127.5,
+  "secs_cast": 21.68,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1111,
+    "nFN": 0.1111,
+    "nFP": 0.1111,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1061,
+    "nFN": 0.1061,
+    "nFP": 0.1061,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_9_est_c8",
+  "ils": "low_dryad",
+  "rep": 9,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 304955,
+  "secs_astral": 22.9,
+  "secs_astral4": 84.0,
+  "secs_cast": 10.3,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1768,
+    "nFN": 0.1768,
+    "nFP": 0.1768,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1566,
+    "nFN": 0.1566,
+    "nFP": 0.1566,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2879,
+    "nFN": 0.2879,
+    "nFP": 0.2879,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.2828,
+    "nFN": 0.2828,
+    "nFP": 0.2828,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2172,
+    "nFN": 0.2172,
+    "nFP": 0.2172,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.3939,
+    "nFN": 0.3939,
+    "nFP": 0.3939,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_9_est_full",
+  "ils": "low_dryad",
+  "rep": 9,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 281.5,
+  "secs_astral4": 1113.6,
+  "secs_cast": 148.95,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0455,
+    "nFN": 0.0455,
+    "nFP": 0.0455,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_9_est_u2",
+  "ils": "low_dryad",
+  "rep": 9,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 4722361,
+  "secs_astral": 353.5,
+  "secs_astral4": 366.8,
+  "secs_cast": 48.77,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.0556,
+    "nFN": 0.0556,
+    "nFP": 0.0556,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.0556,
+    "nFN": 0.0556,
+    "nFP": 0.0556,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.0808,
+    "nFN": 0.0808,
+    "nFP": 0.0808,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.0505,
+    "nFN": 0.0505,
+    "nFP": 0.0505,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_10_est_c2",
+  "ils": "low_dryad",
+  "rep": 10,
+  "gt": "est",
+  "cond": "c2",
+  "genes_used": 939,
+  "pairs": 4361624,
+  "secs_astral": 134.3,
+  "secs_astral4": 403.7,
+  "secs_cast": 58.64,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1869,
+    "nFN": 0.1869,
+    "nFP": 0.1869,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2374,
+    "nFN": 0.2374,
+    "nFP": 0.2374,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1515,
+    "nFN": 0.1515,
+    "nFP": 0.1515,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1414,
+    "nFN": 0.1414,
+    "nFP": 0.1414,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_10_est_c4",
+  "ils": "low_dryad",
+  "rep": 10,
+  "gt": "est",
+  "cond": "c4",
+  "genes_used": 1000,
+  "pairs": 1507523,
+  "secs_astral": 39.1,
+  "secs_astral4": 191.5,
+  "secs_cast": 22.43,
+  "fail": null,
+  "pick": "sp",
+  "score": {
+   "cast": {
+    "nRF": 0.1566,
+    "nFN": 0.1566,
+    "nFP": 0.1566,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1566,
+    "nFN": 0.1566,
+    "nFP": 0.1566,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.1667,
+    "nFN": 0.1667,
+    "nFP": 0.1667,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.298,
+    "nFN": 0.298,
+    "nFP": 0.298,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_10_est_c8",
+  "ils": "low_dryad",
+  "rep": 10,
+  "gt": "est",
+  "cond": "c8",
+  "genes_used": 1000,
+  "pairs": 315691,
+  "secs_astral": 19.5,
+  "secs_astral4": 78.2,
+  "secs_cast": 9.77,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.2273,
+    "nFN": 0.2273,
+    "nFP": 0.2273,
+    "resolved": 1.0
+   },
+   "cast_sp": {
+    "nRF": 0.1919,
+    "nFN": 0.1919,
+    "nFP": 0.1919,
+    "resolved": 1.0
+   },
+   "cast_cal": {
+    "nRF": 0.2273,
+    "nFN": 0.2273,
+    "nFP": 0.2273,
+    "resolved": 1.0
+   },
+   "astrid_sp": {
+    "nRF": 0.2323,
+    "nFN": 0.2323,
+    "nFP": 0.2323,
+    "resolved": 1.0
+   },
+   "astrid_cal": {
+    "nRF": 0.3232,
+    "nFN": 0.3232,
+    "nFP": 0.3232,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.2828,
+    "nFN": 0.2828,
+    "nFP": 0.2828,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.4141,
+    "nFN": 0.4141,
+    "nFP": 0.4141,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_10_est_full",
+  "ils": "low_dryad",
+  "rep": 10,
+  "gt": "est",
+  "cond": "full",
+  "genes_used": 1000,
+  "pairs": 20100000,
+  "secs_astral": 192.8,
+  "secs_astral4": 1088.4,
+  "secs_cast": 145.44,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1364,
+    "nFN": 0.1364,
+    "nFP": 0.1364,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   }
+  }
+ },
+ {
+  "run": "lowdryad_10_est_u2",
+  "ils": "low_dryad",
+  "rep": 10,
+  "gt": "est",
+  "cond": "u2",
+  "genes_used": 1000,
+  "pairs": 4359092,
+  "secs_astral": 313.7,
+  "secs_astral4": 266.1,
+  "secs_cast": 45.63,
+  "fail": null,
+  "pick": "cal",
+  "score": {
+   "cast": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "cast_sp": "FAIL",
+   "cast_cal": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "astrid_sp": "FAIL",
+   "astrid_cal": {
+    "nRF": 0.1717,
+    "nFN": 0.1717,
+    "nFP": 0.1717,
+    "resolved": 1.0
+   },
+   "astral": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   },
+   "astral4": {
+    "nRF": 0.1313,
+    "nFN": 0.1313,
+    "nFP": 0.1313,
+    "resolved": 1.0
+   }
+  }
+ }
+]

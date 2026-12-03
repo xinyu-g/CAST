@@ -1,0 +1,1082 @@
+[
+ {
+  "run": "10M_10_est_c2",
+  "true": -8905.56,
+  "true_searched": -8897.05,
+  "asteroid": -8923.28,
+  "ast_r0": -8930.32,
+  "cast": -8897.05,
+  "nrf_true_searched": 0.041
+ },
+ {
+  "run": "10M_10_est_c4",
+  "true": -4441.83,
+  "true_searched": -4438.63,
+  "asteroid": -4476.9,
+  "ast_r0": -4745.24,
+  "cast": -4438.63,
+  "nrf_true_searched": 0.041
+ },
+ {
+  "run": "10M_10_est_c8",
+  "true": -2641.07,
+  "true_searched": -2634.8,
+  "asteroid": -2670.55,
+  "ast_r0": -2770.38,
+  "cast": -2634.8,
+  "nrf_true_searched": 0.102
+ },
+ {
+  "run": "10M_10_true_c2",
+  "true": -7530.0,
+  "true_searched": -7528.0,
+  "asteroid": -7547.5,
+  "ast_r0": -7666.41,
+  "cast": -7528.0,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_10_true_c4",
+  "true": -3954.44,
+  "true_searched": -3953.44,
+  "asteroid": -3967.16,
+  "ast_r0": -4194.27,
+  "cast": -3953.44,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_10_true_c8",
+  "true": -2423.75,
+  "true_searched": -2421.88,
+  "asteroid": -2449.5,
+  "ast_r0": -2512.53,
+  "cast": -2421.88,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_1_est_c2",
+  "true": -8874.45,
+  "true_searched": -8847.94,
+  "asteroid": -8847.94,
+  "ast_r0": -8894.85,
+  "cast": -8847.94,
+  "nrf_true_searched": 0.051
+ },
+ {
+  "run": "10M_1_est_c4",
+  "true": -4498.51,
+  "true_searched": -4493.24,
+  "asteroid": -4502.62,
+  "ast_r0": -4777.51,
+  "cast": -4493.24,
+  "nrf_true_searched": 0.041
+ },
+ {
+  "run": "10M_1_est_c8",
+  "true": -2628.42,
+  "true_searched": -2619.72,
+  "asteroid": -2630.37,
+  "ast_r0": -2699.01,
+  "cast": -2619.72,
+  "nrf_true_searched": 0.082
+ },
+ {
+  "run": "10M_1_true_c2",
+  "true": -7503.56,
+  "true_searched": -7502.56,
+  "asteroid": -7507.06,
+  "ast_r0": -7710.33,
+  "cast": -7502.56,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_1_true_c4",
+  "true": -3981.94,
+  "true_searched": -3981.69,
+  "asteroid": -4032.81,
+  "ast_r0": -4395.16,
+  "cast": -3981.69,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_1_true_c8",
+  "true": -2404.38,
+  "true_searched": -2404.38,
+  "asteroid": -2434.28,
+  "ast_r0": -2558.77,
+  "cast": -2408.88,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_2_est_c2",
+  "true": -8803.88,
+  "true_searched": -8786.82,
+  "asteroid": -8793.54,
+  "ast_r0": -9139.59,
+  "cast": -8786.82,
+  "nrf_true_searched": 0.071
+ },
+ {
+  "run": "10M_2_est_c4",
+  "true": -4492.89,
+  "true_searched": -4486.82,
+  "asteroid": -4500.16,
+  "ast_r0": -4670.71,
+  "cast": -4486.82,
+  "nrf_true_searched": 0.051
+ },
+ {
+  "run": "10M_2_est_c8",
+  "true": -2631.53,
+  "true_searched": -2621.83,
+  "asteroid": -2638.21,
+  "ast_r0": -2708.24,
+  "cast": -2621.83,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "10M_2_true_c2",
+  "true": -7576.31,
+  "true_searched": -7572.06,
+  "asteroid": -7572.06,
+  "ast_r0": -8142.18,
+  "cast": -7572.06,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_2_true_c4",
+  "true": -4016.53,
+  "true_searched": -4014.09,
+  "asteroid": -4026.22,
+  "ast_r0": -4121.67,
+  "cast": -4014.09,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_2_true_c8",
+  "true": -2427.88,
+  "true_searched": -2427.88,
+  "asteroid": -2457.25,
+  "ast_r0": -2583.95,
+  "cast": -2427.88,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_3_est_c2",
+  "true": -8950.13,
+  "true_searched": -8938.58,
+  "asteroid": -8967.95,
+  "ast_r0": -9038.96,
+  "cast": -8938.58,
+  "nrf_true_searched": 0.031
+ },
+ {
+  "run": "10M_3_est_c4",
+  "true": -4414.8,
+  "true_searched": -4407.38,
+  "asteroid": -4470.05,
+  "ast_r0": -4678.22,
+  "cast": -4407.38,
+  "nrf_true_searched": 0.092
+ },
+ {
+  "run": "10M_3_est_c8",
+  "true": -2616.75,
+  "true_searched": -2613.47,
+  "asteroid": -2630.75,
+  "ast_r0": -2710.47,
+  "cast": -2613.47,
+  "nrf_true_searched": 0.071
+ },
+ {
+  "run": "10M_3_true_c2",
+  "true": -7519.5,
+  "true_searched": -7516.75,
+  "asteroid": -7564.88,
+  "ast_r0": -7685.31,
+  "cast": -7516.75,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_3_true_c4",
+  "true": -3979.62,
+  "true_searched": -3977.75,
+  "asteroid": -3991.0,
+  "ast_r0": -4286.2,
+  "cast": -3983.62,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_3_true_c8",
+  "true": -2454.56,
+  "true_searched": -2450.94,
+  "asteroid": -2477.38,
+  "ast_r0": -2571.33,
+  "cast": -2455.69,
+  "nrf_true_searched": 0.041
+ },
+ {
+  "run": "10M_4_est_c2",
+  "true": -9660.92,
+  "true_searched": -9621.56,
+  "asteroid": -9634.22,
+  "ast_r0": -10039.4,
+  "cast": -9621.56,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "10M_4_est_c4",
+  "true": -4750.71,
+  "true_searched": -4716.3,
+  "asteroid": -4753.06,
+  "ast_r0": -4883.57,
+  "cast": -4724.69,
+  "nrf_true_searched": 0.153
+ },
+ {
+  "run": "10M_4_est_c8",
+  "true": -2756.51,
+  "true_searched": -2745.46,
+  "asteroid": -2762.29,
+  "ast_r0": -2851.36,
+  "cast": -2745.46,
+  "nrf_true_searched": 0.133
+ },
+ {
+  "run": "10M_4_true_c2",
+  "true": -7612.81,
+  "true_searched": -7609.92,
+  "asteroid": -7625.55,
+  "ast_r0": -7909.91,
+  "cast": -7609.92,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_4_true_c4",
+  "true": -4054.72,
+  "true_searched": -4054.69,
+  "asteroid": -4113.28,
+  "ast_r0": -4353.54,
+  "cast": -4054.69,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_4_true_c8",
+  "true": -2421.03,
+  "true_searched": -2419.64,
+  "asteroid": -2439.95,
+  "ast_r0": -2504.81,
+  "cast": -2423.89,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_5_est_c2",
+  "true": -9821.22,
+  "true_searched": -9571.18,
+  "asteroid": -9579.76,
+  "ast_r0": -9860.25,
+  "cast": -9577.83,
+  "nrf_true_searched": 0.235
+ },
+ {
+  "run": "10M_5_est_c4",
+  "true": -4841.22,
+  "true_searched": -4728.63,
+  "asteroid": -4728.63,
+  "ast_r0": -4808.62,
+  "cast": -4728.63,
+  "nrf_true_searched": 0.204
+ },
+ {
+  "run": "10M_5_est_c8",
+  "true": -2864.49,
+  "true_searched": -2821.21,
+  "asteroid": -2850.61,
+  "ast_r0": -2917.26,
+  "cast": -2821.21,
+  "nrf_true_searched": 0.245
+ },
+ {
+  "run": "10M_5_true_c2",
+  "true": -7535.0,
+  "true_searched": -7533.75,
+  "asteroid": -7626.55,
+  "ast_r0": -7895.45,
+  "cast": -7533.75,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_5_true_c4",
+  "true": -3990.69,
+  "true_searched": -3990.62,
+  "asteroid": -4016.0,
+  "ast_r0": -4112.75,
+  "cast": -3990.62,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_5_true_c8",
+  "true": -2449.19,
+  "true_searched": -2447.19,
+  "asteroid": -2488.66,
+  "ast_r0": -2621.65,
+  "cast": -2447.19,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_6_est_c2",
+  "true": -9108.52,
+  "true_searched": -9106.85,
+  "asteroid": -9176.86,
+  "ast_r0": -9426.26,
+  "cast": -9106.85,
+  "nrf_true_searched": 0.031
+ },
+ {
+  "run": "10M_6_est_c4",
+  "true": -4448.92,
+  "true_searched": -4446.53,
+  "asteroid": -4496.36,
+  "ast_r0": -4702.28,
+  "cast": -4446.64,
+  "nrf_true_searched": 0.031
+ },
+ {
+  "run": "10M_6_est_c8",
+  "true": -2655.16,
+  "true_searched": -2652.35,
+  "asteroid": -2694.79,
+  "ast_r0": -2821.88,
+  "cast": -2652.35,
+  "nrf_true_searched": 0.082
+ },
+ {
+  "run": "10M_6_true_c2",
+  "true": -7504.66,
+  "true_searched": -7504.66,
+  "asteroid": -7514.18,
+  "ast_r0": -7591.73,
+  "cast": -7504.66,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_6_true_c4",
+  "true": -3941.23,
+  "true_searched": -3941.23,
+  "asteroid": -4012.91,
+  "ast_r0": -4207.22,
+  "cast": -3948.23,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_6_true_c8",
+  "true": -2428.19,
+  "true_searched": -2428.19,
+  "asteroid": -2461.84,
+  "ast_r0": -2532.39,
+  "cast": -2428.19,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_7_est_c2",
+  "true": -9597.4,
+  "true_searched": -9555.34,
+  "asteroid": -9559.4,
+  "ast_r0": -9807.79,
+  "cast": -9555.34,
+  "nrf_true_searched": 0.092
+ },
+ {
+  "run": "10M_7_est_c4",
+  "true": -4771.06,
+  "true_searched": -4744.4,
+  "asteroid": -4759.12,
+  "ast_r0": -4920.58,
+  "cast": -4745.46,
+  "nrf_true_searched": 0.102
+ },
+ {
+  "run": "10M_7_est_c8",
+  "true": -2779.78,
+  "true_searched": -2767.39,
+  "asteroid": -2793.62,
+  "ast_r0": -2821.84,
+  "cast": -2767.39,
+  "nrf_true_searched": 0.133
+ },
+ {
+  "run": "10M_7_true_c2",
+  "true": -7471.34,
+  "true_searched": -7463.22,
+  "asteroid": -7470.84,
+  "ast_r0": -8014.94,
+  "cast": -7463.22,
+  "nrf_true_searched": 0.031
+ },
+ {
+  "run": "10M_7_true_c4",
+  "true": -3987.38,
+  "true_searched": -3987.38,
+  "asteroid": -4049.66,
+  "ast_r0": -4332.96,
+  "cast": -3987.38,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_7_true_c8",
+  "true": -2408.25,
+  "true_searched": -2407.25,
+  "asteroid": -2453.38,
+  "ast_r0": -2566.34,
+  "cast": -2407.25,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_8_est_c2",
+  "true": -9556.1,
+  "true_searched": -9428.88,
+  "asteroid": -9435.4,
+  "ast_r0": -9658.44,
+  "cast": -9428.88,
+  "nrf_true_searched": 0.163
+ },
+ {
+  "run": "10M_8_est_c4",
+  "true": -4832.28,
+  "true_searched": -4761.18,
+  "asteroid": -4761.87,
+  "ast_r0": -4820.53,
+  "cast": -4761.18,
+  "nrf_true_searched": 0.245
+ },
+ {
+  "run": "10M_8_est_c8",
+  "true": -2760.58,
+  "true_searched": -2748.07,
+  "asteroid": -2770.64,
+  "ast_r0": -2806.97,
+  "cast": -2748.07,
+  "nrf_true_searched": 0.184
+ },
+ {
+  "run": "10M_8_true_c2",
+  "true": -7494.52,
+  "true_searched": -7493.77,
+  "asteroid": -7548.95,
+  "ast_r0": -7918.74,
+  "cast": -7493.77,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_8_true_c4",
+  "true": -3988.88,
+  "true_searched": -3988.88,
+  "asteroid": -4009.31,
+  "ast_r0": -4224.22,
+  "cast": -3988.88,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_8_true_c8",
+  "true": -2435.94,
+  "true_searched": -2435.94,
+  "asteroid": -2460.19,
+  "ast_r0": -2583.99,
+  "cast": -2435.94,
+  "nrf_true_searched": 0.0
+ },
+ {
+  "run": "10M_9_est_c2",
+  "true": -9548.99,
+  "true_searched": -9519.13,
+  "asteroid": -9526.47,
+  "ast_r0": -9919.51,
+  "cast": -9524.26,
+  "nrf_true_searched": 0.102
+ },
+ {
+  "run": "10M_9_est_c4",
+  "true": -4716.58,
+  "true_searched": -4695.61,
+  "asteroid": -4727.45,
+  "ast_r0": -5009.81,
+  "cast": -4695.61,
+  "nrf_true_searched": 0.194
+ },
+ {
+  "run": "10M_9_est_c8",
+  "true": -2699.97,
+  "true_searched": -2688.63,
+  "asteroid": -2698.02,
+  "ast_r0": -2775.43,
+  "cast": -2688.63,
+  "nrf_true_searched": 0.122
+ },
+ {
+  "run": "10M_9_true_c2",
+  "true": -7649.67,
+  "true_searched": -7648.25,
+  "asteroid": -7726.28,
+  "ast_r0": -8316.72,
+  "cast": -7648.25,
+  "nrf_true_searched": 0.01
+ },
+ {
+  "run": "10M_9_true_c4",
+  "true": -4011.12,
+  "true_searched": -4008.62,
+  "asteroid": -4100.72,
+  "ast_r0": -4262.09,
+  "cast": -4008.62,
+  "nrf_true_searched": 0.02
+ },
+ {
+  "run": "10M_9_true_c8",
+  "true": -2443.84,
+  "true_searched": -2441.47,
+  "asteroid": -2468.47,
+  "ast_r0": -2503.94,
+  "cast": -2441.47,
+  "nrf_true_searched": 0.041
+ },
+ {
+  "run": "500K_10_est_c2",
+  "true": -14015.1,
+  "true_searched": -13922.1,
+  "asteroid": -13927.4,
+  "ast_r0": -13962.9,
+  "cast": -13922.1,
+  "nrf_true_searched": 0.235
+ },
+ {
+  "run": "500K_10_est_c4",
+  "true": -6064.12,
+  "true_searched": -6030.64,
+  "asteroid": -6047.01,
+  "ast_r0": -6127.99,
+  "cast": -6030.73,
+  "nrf_true_searched": 0.245
+ },
+ {
+  "run": "500K_10_est_c8",
+  "true": -3339.18,
+  "true_searched": -3295.66,
+  "asteroid": -3306.63,
+  "ast_r0": -3348.74,
+  "cast": -3295.5,
+  "nrf_true_searched": 0.388
+ },
+ {
+  "run": "500K_10_true_c2",
+  "true": -12453.4,
+  "true_searched": -12389.2,
+  "asteroid": -12389.5,
+  "ast_r0": -12487.3,
+  "cast": -12389.2,
+  "nrf_true_searched": 0.173
+ },
+ {
+  "run": "500K_10_true_c4",
+  "true": -5635.83,
+  "true_searched": -5608.78,
+  "asteroid": -5623.4,
+  "ast_r0": -5775.06,
+  "cast": -5632.3,
+  "nrf_true_searched": 0.163
+ },
+ {
+  "run": "500K_10_true_c8",
+  "true": -3162.19,
+  "true_searched": -3144.68,
+  "asteroid": -3173.67,
+  "ast_r0": -3186.72,
+  "cast": -3144.6,
+  "nrf_true_searched": 0.255
+ },
+ {
+  "run": "500K_1_est_c2",
+  "true": -14201.0,
+  "true_searched": -14148.7,
+  "asteroid": -14149.3,
+  "ast_r0": -14165.8,
+  "cast": -14149.1,
+  "nrf_true_searched": 0.194
+ },
+ {
+  "run": "500K_1_est_c4",
+  "true": -6060.29,
+  "true_searched": -6020.8,
+  "asteroid": -6027.22,
+  "ast_r0": -6064.16,
+  "cast": -6020.9,
+  "nrf_true_searched": 0.204
+ },
+ {
+  "run": "500K_1_est_c8",
+  "true": -3366.19,
+  "true_searched": -3321.44,
+  "asteroid": -3336.97,
+  "ast_r0": -3349.8,
+  "cast": -3320.58,
+  "nrf_true_searched": 0.357
+ },
+ {
+  "run": "500K_1_true_c2",
+  "true": -11964.8,
+  "true_searched": -11925.7,
+  "asteroid": -11925.7,
+  "ast_r0": -11944.0,
+  "cast": -11926.3,
+  "nrf_true_searched": 0.102
+ },
+ {
+  "run": "500K_1_true_c4",
+  "true": -5408.6,
+  "true_searched": -5387.39,
+  "asteroid": -5395.58,
+  "ast_r0": -5438.29,
+  "cast": -5387.38,
+  "nrf_true_searched": 0.173
+ },
+ {
+  "run": "500K_1_true_c8",
+  "true": -3081.17,
+  "true_searched": -3054.75,
+  "asteroid": -3070.92,
+  "ast_r0": -3114.42,
+  "cast": -3056.35,
+  "nrf_true_searched": 0.296
+ },
+ {
+  "run": "500K_2_est_c2",
+  "true": -13870.0,
+  "true_searched": -13842.2,
+  "asteroid": -13852.2,
+  "ast_r0": -13881.3,
+  "cast": -13842.2,
+  "nrf_true_searched": 0.102
+ },
+ {
+  "run": "500K_2_est_c4",
+  "true": -5946.27,
+  "true_searched": -5918.55,
+  "asteroid": -5929.09,
+  "ast_r0": -6061.43,
+  "cast": -5917.16,
+  "nrf_true_searched": 0.214
+ },
+ {
+  "run": "500K_2_est_c8",
+  "true": -3280.62,
+  "true_searched": -3254.92,
+  "asteroid": -3275.06,
+  "ast_r0": -3322.78,
+  "cast": -3254.63,
+  "nrf_true_searched": 0.286
+ },
+ {
+  "run": "500K_2_true_c2",
+  "true": -12488.2,
+  "true_searched": -12451.2,
+  "asteroid": -12451.2,
+  "ast_r0": -12484.3,
+  "cast": -12451.2,
+  "nrf_true_searched": 0.092
+ },
+ {
+  "run": "500K_2_true_c4",
+  "true": -5553.21,
+  "true_searched": -5530.19,
+  "asteroid": -5547.29,
+  "ast_r0": -5661.65,
+  "cast": -5530.19,
+  "nrf_true_searched": 0.122
+ },
+ {
+  "run": "500K_2_true_c8",
+  "true": -3114.76,
+  "true_searched": -3082.13,
+  "asteroid": -3094.82,
+  "ast_r0": -3138.95,
+  "cast": -3082.13,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_3_est_c2",
+  "true": -13688.2,
+  "true_searched": -13590.5,
+  "asteroid": -13599.6,
+  "ast_r0": -13666.1,
+  "cast": -13590.5,
+  "nrf_true_searched": 0.255
+ },
+ {
+  "run": "500K_3_est_c4",
+  "true": -5944.65,
+  "true_searched": -5889.15,
+  "asteroid": -5910.39,
+  "ast_r0": -5953.25,
+  "cast": -5889.59,
+  "nrf_true_searched": 0.316
+ },
+ {
+  "run": "500K_3_est_c8",
+  "true": -3270.87,
+  "true_searched": -3241.12,
+  "asteroid": -3245.96,
+  "ast_r0": -3294.09,
+  "cast": -3242.43,
+  "nrf_true_searched": 0.296
+ },
+ {
+  "run": "500K_3_true_c2",
+  "true": -12161.5,
+  "true_searched": -12126.2,
+  "asteroid": -12140.9,
+  "ast_r0": -12263.7,
+  "cast": -12126.2,
+  "nrf_true_searched": 0.153
+ },
+ {
+  "run": "500K_3_true_c4",
+  "true": -5545.88,
+  "true_searched": -5519.46,
+  "asteroid": -5527.08,
+  "ast_r0": -5600.54,
+  "cast": -5522.21,
+  "nrf_true_searched": 0.173
+ },
+ {
+  "run": "500K_3_true_c8",
+  "true": -3157.07,
+  "true_searched": -3138.82,
+  "asteroid": -3149.06,
+  "ast_r0": -3213.58,
+  "cast": -3141.09,
+  "nrf_true_searched": 0.245
+ },
+ {
+  "run": "500K_4_est_c2",
+  "true": -13941.1,
+  "true_searched": -13871.5,
+  "asteroid": -13871.5,
+  "ast_r0": -14001.6,
+  "cast": -13872.2,
+  "nrf_true_searched": 0.245
+ },
+ {
+  "run": "500K_4_est_c4",
+  "true": -6440.84,
+  "true_searched": -6376.26,
+  "asteroid": -6379.63,
+  "ast_r0": -6454.18,
+  "cast": -6376.26,
+  "nrf_true_searched": 0.316
+ },
+ {
+  "run": "500K_4_est_c8",
+  "true": -3370.52,
+  "true_searched": -3342.57,
+  "asteroid": -3349.42,
+  "ast_r0": -3392.92,
+  "cast": -3343.08,
+  "nrf_true_searched": 0.327
+ },
+ {
+  "run": "500K_4_true_c2",
+  "true": -11930.5,
+  "true_searched": -11905.4,
+  "asteroid": -11908.0,
+  "ast_r0": -12188.1,
+  "cast": -11905.4,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "500K_4_true_c4",
+  "true": -5767.9,
+  "true_searched": -5719.27,
+  "asteroid": -5731.58,
+  "ast_r0": -5838.24,
+  "cast": -5719.27,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_4_true_c8",
+  "true": -3269.7,
+  "true_searched": -3241.02,
+  "asteroid": -3265.71,
+  "ast_r0": -3324.22,
+  "cast": -3241.01,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_5_est_c2",
+  "true": -12776.1,
+  "true_searched": -12736.7,
+  "asteroid": -12736.4,
+  "ast_r0": -12883.4,
+  "cast": -12736.4,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "500K_5_est_c4",
+  "true": -5811.44,
+  "true_searched": -5783.95,
+  "asteroid": -5794.64,
+  "ast_r0": -5873.52,
+  "cast": -5784.07,
+  "nrf_true_searched": 0.214
+ },
+ {
+  "run": "500K_5_est_c8",
+  "true": -3196.67,
+  "true_searched": -3164.77,
+  "asteroid": -3185.41,
+  "ast_r0": -3229.46,
+  "cast": -3164.77,
+  "nrf_true_searched": 0.337
+ },
+ {
+  "run": "500K_5_true_c2",
+  "true": -11258.4,
+  "true_searched": -11217.9,
+  "asteroid": -11233.8,
+  "ast_r0": -11362.4,
+  "cast": -11217.9,
+  "nrf_true_searched": 0.153
+ },
+ {
+  "run": "500K_5_true_c4",
+  "true": -5375.35,
+  "true_searched": -5355.51,
+  "asteroid": -5379.33,
+  "ast_r0": -5514.99,
+  "cast": -5355.51,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "500K_5_true_c8",
+  "true": -3106.59,
+  "true_searched": -3078.29,
+  "asteroid": -3097.13,
+  "ast_r0": -3176.79,
+  "cast": -3078.29,
+  "nrf_true_searched": 0.276
+ },
+ {
+  "run": "500K_6_est_c2",
+  "true": -15089.7,
+  "true_searched": -14940.3,
+  "asteroid": -14939.0,
+  "ast_r0": -14938.9,
+  "cast": -14939.3,
+  "nrf_true_searched": 0.296
+ },
+ {
+  "run": "500K_6_est_c4",
+  "true": -6113.85,
+  "true_searched": -6029.94,
+  "asteroid": -6030.11,
+  "ast_r0": -6059.99,
+  "cast": -6028.03,
+  "nrf_true_searched": 0.388
+ },
+ {
+  "run": "500K_6_est_c8",
+  "true": -3342.29,
+  "true_searched": -3267.12,
+  "asteroid": -3277.64,
+  "ast_r0": -3302.6,
+  "cast": -3268.48,
+  "nrf_true_searched": 0.48
+ },
+ {
+  "run": "500K_6_true_c2",
+  "true": -11982.4,
+  "true_searched": -11935.1,
+  "asteroid": -11935.1,
+  "ast_r0": -11935.1,
+  "cast": -11935.1,
+  "nrf_true_searched": 0.143
+ },
+ {
+  "run": "500K_6_true_c4",
+  "true": -5467.2,
+  "true_searched": -5442.95,
+  "asteroid": -5445.29,
+  "ast_r0": -5482.76,
+  "cast": -5443.15,
+  "nrf_true_searched": 0.224
+ },
+ {
+  "run": "500K_6_true_c8",
+  "true": -3088.05,
+  "true_searched": -3063.52,
+  "asteroid": -3082.85,
+  "ast_r0": -3130.02,
+  "cast": -3064.02,
+  "nrf_true_searched": 0.235
+ },
+ {
+  "run": "500K_7_est_c2",
+  "true": -12831.2,
+  "true_searched": -12780.6,
+  "asteroid": -12784.3,
+  "ast_r0": -12834.7,
+  "cast": -12779.8,
+  "nrf_true_searched": 0.163
+ },
+ {
+  "run": "500K_7_est_c4",
+  "true": -5826.76,
+  "true_searched": -5800.32,
+  "asteroid": -5810.55,
+  "ast_r0": -5884.63,
+  "cast": -5800.32,
+  "nrf_true_searched": 0.173
+ },
+ {
+  "run": "500K_7_est_c8",
+  "true": -3321.24,
+  "true_searched": -3291.11,
+  "asteroid": -3302.08,
+  "ast_r0": -3320.17,
+  "cast": -3291.11,
+  "nrf_true_searched": 0.316
+ },
+ {
+  "run": "500K_7_true_c2",
+  "true": -11343.3,
+  "true_searched": -11317.8,
+  "asteroid": -11317.8,
+  "ast_r0": -11525.5,
+  "cast": -11317.8,
+  "nrf_true_searched": 0.133
+ },
+ {
+  "run": "500K_7_true_c4",
+  "true": -5476.57,
+  "true_searched": -5452.53,
+  "asteroid": -5472.27,
+  "ast_r0": -5636.13,
+  "cast": -5452.53,
+  "nrf_true_searched": 0.122
+ },
+ {
+  "run": "500K_7_true_c8",
+  "true": -3098.97,
+  "true_searched": -3075.61,
+  "asteroid": -3092.75,
+  "ast_r0": -3170.82,
+  "cast": -3077.66,
+  "nrf_true_searched": 0.255
+ },
+ {
+  "run": "500K_8_est_c2",
+  "true": -13710.7,
+  "true_searched": -13605.4,
+  "asteroid": -13610.4,
+  "ast_r0": -13660.8,
+  "cast": -13605.4,
+  "nrf_true_searched": 0.276
+ },
+ {
+  "run": "500K_8_est_c4",
+  "true": -5878.6,
+  "true_searched": -5831.05,
+  "asteroid": -5841.31,
+  "ast_r0": -5909.2,
+  "cast": -5833.45,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_8_est_c8",
+  "true": -3234.08,
+  "true_searched": -3185.44,
+  "asteroid": -3201.82,
+  "ast_r0": -3217.05,
+  "cast": -3185.54,
+  "nrf_true_searched": 0.429
+ },
+ {
+  "run": "500K_8_true_c2",
+  "true": -12282.9,
+  "true_searched": -12232.6,
+  "asteroid": -12237.7,
+  "ast_r0": -12284.9,
+  "cast": -12232.6,
+  "nrf_true_searched": 0.163
+ },
+ {
+  "run": "500K_8_true_c4",
+  "true": -5600.11,
+  "true_searched": -5573.32,
+  "asteroid": -5588.72,
+  "ast_r0": -5693.5,
+  "cast": -5576.04,
+  "nrf_true_searched": 0.224
+ },
+ {
+  "run": "500K_8_true_c8",
+  "true": -3130.23,
+  "true_searched": -3106.11,
+  "asteroid": -3131.05,
+  "ast_r0": -3159.65,
+  "cast": -3107.6,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_9_est_c2",
+  "true": -12934.3,
+  "true_searched": -12892.0,
+  "asteroid": -12893.0,
+  "ast_r0": -12946.3,
+  "cast": -12895.1,
+  "nrf_true_searched": 0.235
+ },
+ {
+  "run": "500K_9_est_c4",
+  "true": -5978.65,
+  "true_searched": -5916.96,
+  "asteroid": -5930.13,
+  "ast_r0": -6003.52,
+  "cast": -5915.08,
+  "nrf_true_searched": 0.265
+ },
+ {
+  "run": "500K_9_est_c8",
+  "true": -3314.13,
+  "true_searched": -3271.62,
+  "asteroid": -3280.04,
+  "ast_r0": -3332.32,
+  "cast": -3271.48,
+  "nrf_true_searched": 0.357
+ },
+ {
+  "run": "500K_9_true_c2",
+  "true": -11558.2,
+  "true_searched": -11517.9,
+  "asteroid": -11523.3,
+  "ast_r0": -11607.8,
+  "cast": -11518.0,
+  "nrf_true_searched": 0.092
+ },
+ {
+  "run": "500K_9_true_c4",
+  "true": -5461.98,
+  "true_searched": -5443.91,
+  "asteroid": -5460.49,
+  "ast_r0": -5614.61,
+  "cast": -5443.91,
+  "nrf_true_searched": 0.173
+ },
+ {
+  "run": "500K_9_true_c8",
+  "true": -3064.66,
+  "true_searched": -3048.6,
+  "asteroid": -3063.56,
+  "ast_r0": -3122.38,
+  "cast": -3051.29,
+  "nrf_true_searched": 0.235
+ }
+]

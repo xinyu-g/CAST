@@ -1,0 +1,29 @@
+diff --git a/WORKSPACE b/WORKSPACE
+index f6eb835..cdaa6bb 100644
+--- a/WORKSPACE
++++ b/WORKSPACE
+@@ -1,4 +1,11 @@
+ load("@bazel_tools//tools/build_defs/repo:git.bzl", "git_repository")
++load("@bazel_tools//tools/build_defs/repo:http.bzl", "http_archive")
++
++http_archive(
++    name = "bazel_skylib",
++    urls = ["https://github.com/bazelbuild/bazel-skylib/releases/download/1.0.3/bazel-skylib-1.0.3.tar.gz"],
++)
++
+ 
+ git_repository(
+     name = "com_github_nelhage_rules_boost",
+diff --git a/src/astrid.cpp b/src/astrid.cpp
+index db80d16..58d3d6c 100644
+--- a/src/astrid.cpp
++++ b/src/astrid.cpp
+@@ -194,7 +194,7 @@ int main(int argc, char **argv) {
+     bool delete_filledDM = false;
+     // fill in missing elements on second and later iterations
+     if (iter > 1 && missing) {
+-      filledDM = new DistanceMatrix(ts);
++      filledDM = new DistanceMatrix(dm);  // patched: keep observed entries
+       fill_in(*filledDM, *species_ts, dm, tree);
+       delete_filledDM = true;
+     } else if (args.constant != 0) {
