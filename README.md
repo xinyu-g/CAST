@@ -42,6 +42,15 @@ cp build/bin/asteroid <path to CAST>/pilot/bin/asteroid_v1.0_start
 
 `cast.py` expects the binary at `pilot/bin/asteroid_v1.0_start`.
 
+## Running the gene-tree pipeline
+
+```sh
+pilot/run_castpipe.sh <gene trees> <output prefix> [--two-study] [--seed NAME] [--bl-genes FILE] [--height H] [--cast-tree FILE]
+```
+
+The script checks the tools listed in `pilot/DEPENDENCIES.md` (Python packages, R with `ape`, the Asteroid binaries in
+`pilot/bin`) and runs `pilot/castpipe7q.py`. It writes `<prefix>.tree`, `<prefix>.pipe.json` and `<prefix>.partial.json`.
+
 ## Running CAST
 
 ```sh

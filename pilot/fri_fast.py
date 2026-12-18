@@ -6,7 +6,7 @@ giving the same node masks and branch lengths; (2) patristic with broadcast inde
 additions in the same order, so D is bit-identical). P3 scoring, order keys and tree building are the originals."""
 import re, random
 import numpy as np
-from screen_FBL import dtree, node_masks as _node_masks, patristic as _patristic, lab2idx, pc
+from castlib import dtree, node_masks as _node_masks, patristic as _patristic, lab2idx, pc
 
 _TOK = re.compile(r"[(),;]|:[^(),;:]*|[^(),;:\s][^(),;:]*")
 
@@ -104,9 +104,8 @@ def patristic(t, idx, n):
 
 
 def fri(genes, cast_nw, name, bl_genes=None):
-    import screen_FRI as FR
-    from screen_FBL import splits_restricted, restrict
-    from screen_FPL import Backbone, pick, build_tree
+    import castlib as FR
+    from castlib import splits_restricted, restrict, Backbone, pick, build_tree
     from castpipe import THRESH, TOK, to_newick
     lines = [l.strip() for l in open(genes) if l.strip()]
     labs = sorted(set().union(*[frozenset(TOK.findall(l)) for l in lines]))

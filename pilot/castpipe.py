@@ -118,9 +118,8 @@ def to_newick(C, taxa, r0, full, pc):
 # ---------------------------------------------------------------- (b) FRI (screen_FRI.fri_core without the truth)
 def fri(genes, cast_nw, name, bl_genes=None):
     """Returns a dict: tree (Newick of the FRI tree), taxa, F (indices), r0, bb, sc (|F| x K P3 scores), fi_i, place, edge info."""
-    import screen_FRI as FR
-    from screen_FBL import dtree, node_masks, rclades, restrict, patristic, splits_restricted, pc
-    from screen_FPL import Backbone, pick, build_tree
+    import castlib as FR
+    from castlib import dtree, node_masks, rclades, restrict, patristic, splits_restricted, pc, Backbone, pick, build_tree
     lines = [l.strip() for l in open(genes) if l.strip()]
     labs = sorted(set().union(*[frozenset(TOK.findall(l)) for l in lines]))
     idx = {x: i for i, x in enumerate(labs)}

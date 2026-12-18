@@ -241,25 +241,9 @@ def patristic_fast(t, idx, n):
 
 
 # ------------------------------------------------------------------ FRI (castpipe4.fri4 on the shared parse)
-def _gene_split_set(masks, K, rg):
-    """screen_FPL.gene_split_set with int.bit_count (same set)."""
-    out = set()
-    k = K.bit_count()
-    for mm in masks:
-        mm &= K
-        if (mm >> rg) & 1:
-            mm = K ^ mm
-        if 2 <= mm.bit_count() <= k - 2:
-            out.add(mm)
-    return out
-
-
 def fri4f(GN, cast_nw, name, bl_genes=None, F_sel=None):
-    import screen_FRI as FR
-    import screen_FPL as FPL
-    FR.gene_split_set = FPL.gene_split_set = _gene_split_set          # process-local; the files are untouched
-    from screen_FBL import splits_restricted, restrict, attach_edge, dtree
-    from screen_FPL import Backbone, pick, build_tree
+    import castlib as FR
+    from castlib import splits_restricted, restrict, attach_edge, dtree, Backbone, pick, build_tree
     labs, idx, n, G = GN.labs, GN.idx, GN.n, GN.G
     gm = GN.all()
     gsets = [Lg for _, Lg in gm]

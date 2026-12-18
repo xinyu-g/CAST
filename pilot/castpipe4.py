@@ -25,9 +25,8 @@ def set_rule(**kw):
 
 
 def fri4(genes, cast_nw, name, bl_genes=None, F_sel=None, feats=False):
-    import screen_FRI as FR
-    from screen_FBL import splits_restricted, restrict, attach_edge
-    from screen_FPL import Backbone, pick, build_tree
+    import castlib as FR
+    from castlib import splits_restricted, restrict, attach_edge, Backbone, pick, build_tree
     lines = [l.strip() for l in open(genes) if l.strip()]
     labs = sorted(set().union(*[frozenset(CP.TOK.findall(l)) for l in lines]))
     idx = {x: i for i, x in enumerate(labs)}
@@ -200,7 +199,7 @@ def hybrid_p3(R, thr):
 
 def agree_scores(R, newicks):
     """castpipe3's split-agreement score (mode dS)."""
-    from screen_FPL import gene_split_set
+    from castlib import gene_split_set
     idx = R["idx"]
     Fm = 0
     for x in R["Fall"]:

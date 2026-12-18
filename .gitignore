@@ -42,3 +42,6 @@ Data_S2_geneTree_files.zip
 # large run logs (2026-11-28)
 pilot/logs_*.txt
 
+
+# Build products of fast_weights.py
+pilot/_build_fast_weights/
